@@ -1,0 +1,2 @@
+10 JSON schemas validate against Draft 2020-12 metaschema
+5 schema fixture checks passed; cross-field runtime checks also covered in Node

@@ -1,0 +1,164 @@
+
+> @h0d/shared@1.0.0-rc.1 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: version stable: same major, minimum, no prerelease
+ok 1 - version stable: same major, minimum, no prerelease
+  ---
+  duration_ms: 0.982128
+  type: 'test'
+  ...
+# Subtest: status contract rejects overlap, invalid state and false-ready
+ok 2 - status contract rejects overlap, invalid state and false-ready
+  ---
+  duration_ms: 0.293551
+  type: 'test'
+  ...
+# Subtest: result partial retains created UUID and requires explicit error
+ok 3 - result partial retains created UUID and requires explicit error
+  ---
+  duration_ms: 1.035378
+  type: 'test'
+  ...
+# Subtest: error data copied and unknown code rejected
+ok 4 - error data copied and unknown code rejected
+  ---
+  duration_ms: 0.155104
+  type: 'test'
+  ...
+# Subtest: numeric values preserve absence, null, empty, zero, 1+
+ok 5 - numeric values preserve absence, null, empty, zero, 1+
+  ---
+  duration_ms: 0.377849
+  type: 'test'
+  ...
+# Subtest: profile identities keep exact existing keys
+ok 6 - profile identities keep exact existing keys
+  ---
+  duration_ms: 0.280412
+  type: 'test'
+  ...
+# Subtest: aliases explicit; canonical key precedence and ambiguity
+ok 7 - aliases explicit; canonical key precedence and ambiguity
+  ---
+  duration_ms: 0.170567
+  type: 'test'
+  ...
+# Subtest: tuple keys avoid delimiter collision and duplicates
+ok 8 - tuple keys avoid delimiter collision and duplicates
+  ---
+  duration_ms: 0.302035
+  type: 'test'
+  ...
+# Subtest: items map by stable identity, not returned order
+ok 9 - items map by stable identity, not returned order
+  ---
+  duration_ms: 0.457047
+  type: 'test'
+  ...
+# Subtest: resume preserves verified and inspects ambiguous partials
+ok 10 - resume preserves verified and inspects ambiguous partials
+  ---
+  duration_ms: 0.501054
+  type: 'test'
+  ...
+# Subtest: dependency absent, disabled, unavailable and optional
+ok 11 - dependency absent, disabled, unavailable and optional
+  ---
+  duration_ms: 0.340212
+  type: 'test'
+  ...
+# Subtest: provider checks actual method and declared capability
+ok 12 - provider checks actual method and declared capability
+  ---
+  duration_ms: 0.184157
+  type: 'test'
+  ...
+# Subtest: degraded provider serves only implemented capabilities
+ok 13 - degraded provider serves only implemented capabilities
+  ---
+  duration_ms: 0.149444
+  type: 'test'
+  ...
+# Subtest: legacy API explicit adapter, original unchanged
+ok 14 - legacy API explicit adapter, original unchanged
+  ---
+  duration_ms: 0.190577
+  type: 'test'
+  ...
+# Subtest: invalid contractual status fails closed
+ok 15 - invalid contractual status fails closed
+  ---
+  duration_ms: 0.892884
+  type: 'test'
+  ...
+# Subtest: wait for actual readiness; deadline error blocks
+ok 16 - wait for actual readiness; deadline error blocks
+  ---
+  duration_ms: 0.462716
+  type: 'test'
+  ...
+# Subtest: legacy readiness rejection never reports available
+ok 17 - legacy readiness rejection never reports available
+  ---
+  duration_ms: 0.158729
+  type: 'test'
+  ...
+# Subtest: presence snapshot distinguishes missing and null, three-way compare
+ok 18 - presence snapshot distinguishes missing and null, three-way compare
+  ---
+  duration_ms: 0.619271
+  type: 'test'
+  ...
+# Subtest: cleanup defaults deny and unknown references block
+ok 19 - cleanup defaults deny and unknown references block
+  ---
+  duration_ms: 0.26581
+  type: 'test'
+  ...
+# Subtest: interrupted transactions never automatically replayed
+ok 20 - interrupted transactions never automatically replayed
+  ---
+  duration_ms: 0.111558
+  type: 'test'
+  ...
+# Subtest: shared flag patch gated by BAC, targets only one section
+ok 21 - shared flag patch gated by BAC, targets only one section
+  ---
+  duration_ms: 0.238089
+  type: 'test'
+  ...
+# Subtest: provider status only advertises implemented methods; never mutates legacy
+ok 22 - provider status only advertises implemented methods; never mutates legacy
+  ---
+  duration_ms: 0.214653
+  type: 'test'
+  ...
+# Subtest: cancelled or unrecognized historical entries are not automatically regenerated
+ok 23 - cancelled or unrecognized historical entries are not automatically regenerated
+  ---
+  duration_ms: 0.227883
+  type: 'test'
+  ...
+# Subtest: snapshots reject lossy or cyclic JSON, retain null
+ok 24 - snapshots reject lossy or cyclic JSON, retain null
+  ---
+  duration_ms: 0.316636
+  type: 'test'
+  ...
+# Subtest: vendor deterministic from immutable commit; mutation, extra file and branch rejected
+ok 25 - vendor deterministic from immutable commit; mutation, extra file and branch rejected
+  ---
+  duration_ms: 279.710704
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 331.028725
