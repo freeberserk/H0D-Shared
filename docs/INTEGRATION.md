@@ -42,7 +42,7 @@ Catalogue (H0D-02) : adopter d'abord les utilitaires d'identification, de normal
 Créer un dépôt vide sur GitHub (ne pas initialiser avec README). Une fois le fichier `.bundle` téléchargé :
 
 ```sh
-git clone H0D-Shared-1.0.0-rc.1.bundle H0D-Shared
+git clone --branch main H0D-Shared-1.0.0-rc.1.bundle H0D-Shared
 cd H0D-Shared
 git remote set-url origin https://github.com/freeberserk/H0D-Shared.git
 git log -1 --oneline
