@@ -48,3 +48,7 @@ Doc Foundry officielle : https://foundryvtt.com/api/v14/classes/foundry.document
 ## Candidats de stabilisation (14/12)
 
 TM 1.7.47 [#39](https://github.com/freeberserk/H0D-template-manager/pull/39) c39646baf7c592b8dc9544c348ef5934c9363bf6 expose deux méthodes additives. Faction 0.6.17 [#27](https://github.com/freeberserk/h0d-faction-builder/pull/27) 65963920248ced338e67d658a331296cd50b8213 requiert la capacité planEquipmentImprovementDefaults à l'exécution pour les armes/armures ; parent P0 #26. CI vertes, BAC candidat restant. Pas de modification des minima historiques ou de nouvelle version publiée. Les autres consommateurs n'utilisent pas encore l'API. Pas de modification Shared ni de certification flags/contrat ; [transmission](transmissions/2026-12-14-H0D-01B-stabilisation.md).
+
+## BAC-06R — actualisation
+
+Sur TM #39 c39646ba et Faction #27 65963920, API et génération générique validées (CSB 6.1.2, Foundry 14.368), Conseil non validé. Nouveau head Faction 42831e73a68d4cbc5b649faf3c6d2dfa1b3ec53a, CI completed; success, non testé en BAC ; TM inchangé. [Transmission](transmissions/2026-12-15-H0D-01B-conseil.md).

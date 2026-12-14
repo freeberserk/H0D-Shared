@@ -1,6 +1,6 @@
 # H0D-Shared — fondations techniques
 
-**Point d'entrée documentaire H0D V2** (actualisé le 14/12/2026). Pour reprendre une conversation, commencer par [AVANCEMENT.md](docs/AVANCEMENT.md), puis la [dernière transmission](docs/transmissions/README.md). Le chantier 01B reste ouvert, reprise BAC-06R (TM #39 et Faction #27, CI vertes, BAC restant). Ce dépôt n'est pas un module Foundry.
+**Point d'entrée documentaire H0D V2** (actualisé le 14/12/2026). Pour reprendre une conversation, commencer par [AVANCEMENT.md](docs/AVANCEMENT.md), puis la [dernière transmission](docs/transmissions/README.md). Le chantier 01B reste ouvert, reprise BAC-06R étape 6 (générique validé, correctif Conseil à retester). Ce dépôt n'est pas un module Foundry.
 
 | Registre | Rôle |
 |---|---|

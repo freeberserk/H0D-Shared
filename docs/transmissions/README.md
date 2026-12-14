@@ -10,6 +10,8 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 | 2026-12-14 H0D-01B | [Bilan actualisé et reprise BAC-06F](2026-12-14-H0D-01B.md) | Historique avant diagnostic CSB 6.1.2 |
 | 2026-12-14 H0D-01B | [Stabilisation CSB et reprise BAC-06R](2026-12-14-H0D-01B-stabilisation.md) | Deux PR candidates, CI vertes, BAC restant |
 
+| 2026-12-15 H0D-01B | [BAC-06R et correctif Conseil](2026-12-15-H0D-01B-conseil.md) | Générique réussi ; Conseil à retester |
+
 ## Format pour les prochains bilans
 
 Nom : AAAA-MM-JJ-H0D-XX[-suffixe].md. Inclure :

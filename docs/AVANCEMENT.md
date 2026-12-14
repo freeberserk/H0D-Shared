@@ -1,6 +1,6 @@
 # Avancement H0D V2 — point de reprise
 
-État arrêté au 14 décembre 2026. **H0D-01B en cours. Reprendre à BAC-06R (candidats TM + Faction)**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans le monde local h0d-test, pas des tests sur Forge.
+État arrêté au 14 décembre 2026. **H0D-01B en cours. Reprendre à BAC-06R étape 6 (correctif association Conseil)**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans le monde local h0d-test, pas des tests sur Forge.
 
 ## Statuts et preuves
 
@@ -16,7 +16,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | Bibliothèque importée ; 25 tests ; pilote et 3 P0 en brouillons, CI vertes, recette locale ciblée réussie ; stabilisation CSB : diagnostic 06F–Q achevé dans son périmètre, deux PR candidates #39/#27 CI vertes ; BAC-06R non exécuté et décisions finales ouvertes |
+| H0D-01B | Bibliothèque importée ; 25 tests ; pilote et 3 P0 en brouillons, CI vertes, recette locale ciblée réussie ; stabilisation CSB : diagnostic 06F–Q achevé dans son périmètre, deux PR candidates #39/#27 ; BAC générique réussi sur ancien head, Conseil en échec, nouveau head #27 à retester et décisions finales ouvertes |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |
@@ -37,7 +37,7 @@
 ## Prochaines étapes ordonnées (plan de reprise, pas modification de ROADMAP)
 
 1. Lire [bilan initial](transmissions/2026-12-14-H0D-01B.md) et [suite stabilisation](transmissions/2026-12-14-H0D-01B-stabilisation.md). CSB 6.1.2 installé selon MJ ; sauvegarde préalable non attestée. 06F–Q montrent que génération reste défectueuse mais réparation explicite permet DEF/ATK/DMG, jets indépendants et combinés testés. Ne pas répéter ces essais sans raison de non-régression.
-2. BAC-06R : sauvegarder monde local et modules ; installer uniquement TM #39 et Faction #27 aux SHA de la transmission. Les CI sont vertes, pas encore de BAC sur ces commits. #27 est cumulatif de P0 #26, qui reste intact ; ne pas fusionner. Tester nouvelle création, persistance, Conseil, refus P0 et fournisseur absent, sans toucher aux anciennes fiches.
+2. BAC-06R : [résultats et reprise Conseil](transmissions/2026-12-15-H0D-01B-conseil.md). Sauvegarde et installation initiale, API, génération et persistance génériques réussies. Kael : association erronée d'Items. Correctif sur #27 head 42831e73a68d4cbc5b649faf3c6d2dfa1b3ec53a ; vérifier CI, sauvegarder état actuel, installer seulement Faction et tester conseiller absent sans modifier Kael. P0 restant. #26 reste intacte ; ne pas fusionner.
 3. Si BAC-06R concluant, intégrer l'API dans Creature et Equipment ; examiner Machine avant changement (pas présumer les templates humains). Vérifier cas de génération, préflight, non-régression. Maintenir les versions candidates, fixer minima avant publication.
 4. Développer réparation historique ciblée (snapshot source, prévisualisation, validation, relecture, vérification, restauration), jamais recréer les Items, ni remplacer une valeur existante. Traiter les 41 visibilityFormula suspectes, affichage Armure/dégâts, chat sombre/doré et HTML brut, 55 avertissements Catalogue, libellé Adapter. Aucune de ces corrections n'est encore implémentée. Refaire les tests pertinents sur CSB 6.1.2.
 5. Arbitrage MJ sur flags.h0d et Tokens ; garder bacValidated:false et contractCertified:false jusqu'à validation explicite. Risques P0 transactions, concurrence et autres tests résiduels restent ouverts.

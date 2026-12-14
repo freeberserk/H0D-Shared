@@ -62,3 +62,8 @@ Références : [ticket CSB #541](https://gitlab.com/custom-system-builder/custom
 | BAC-ANO-08 | Contraste, largeur carte et HTML brut dans infobulle observés dans chat ; ouvert. |
 
 Le compteur 116 erreurs au reload n'est pas attribué exhaustivement. Les défauts résiduels des autres PNJ ne sont pas corrigés par le test local. Aucune A01–A20 clôturée. Voir [preuves et PR](transmissions/2026-12-14-H0D-01B-stabilisation.md).
+
+## BAC-06R — association Conseil (15/12)
+
+- BAC-ANO-01/02 : génération générique initiale validée pour slots et persistance (DEF11, PV18), mais erreurs CSB à la création ; pas de clôture globale.
+- BAC-ANO-09 (nouveau suivi) : équipement Conseil mal associé (Bouclier de conseil avec propriétés Kit de garde). Défaut constaté sur Kael ; code par index remplacé par identité kind/entryKey dans Faction #27, head 42831e73a68d4cbc5b649faf3c6d2dfa1b3ec53a. CI completed; success ; BAC restant. Ne pas réparer Kael automatiquement. Voir [transmission](transmissions/2026-12-15-H0D-01B-conseil.md).
