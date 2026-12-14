@@ -1,3 +1,5 @@
+> **Archive du 11 décembre 2026.** Les statuts d'exécution de ce document sont historiques. Le dépôt a été importé, le pilote et les PR ont été testés localement. Pour l'état courant et les limites, lire [AVANCEMENT](AVANCEMENT.md) et [transmission 14/12](transmissions/2026-12-14-H0D-01B.md).
+
 # H0D-01B — Bloc de transmission pour « Prompts »
 
 Statut : implémentation partielle, validation technique locale et CI réussie, validation réelle Foundry absente, aucune production. Dépôt cible freeberserk/H0D-Shared inaccessible (404 ; ne prouve pas l'absence). L'action GitHub de création de dépôt n'est pas exposée malgré les permissions de push sur les onze existants. Livraison en dépôt Git local importable (bundle) + ZIP de sources, version 1.0.0-rc.1, spécification de contrats 1.0.0. Le SHA local exact est à relever dans le bundle/rapport de livraison, aucun SHA distant H0D-Shared. Visibilité et licence à choisir par le propriétaire ; public recommandé pour les consommateurs publics si acceptable. Ne pas publier de release stable.

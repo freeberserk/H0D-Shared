@@ -1,0 +1,23 @@
+# Transmissions de chantier H0D
+
+Journal chronologique append-only : conserver les versions successives et leurs preuves, sans remplacer rétroactivement un bilan historique. Ce dossier et les six registres dans docs/ constituent le point d'entrée de toute nouvelle conversation de développement.
+
+| Date / chantier | Document | Limite |
+|---|---|---|
+| 2026-12-11 H0D-00 | [Note de récupération](2026-12-11-H0D-00.md) | Source originale incomplète |
+| 2026-12-11 H0D-01A | [Synthèse des décisions attestées](2026-12-11-H0D-01A.md) | Pas de transcription intégrale |
+| 2026-12-11 H0D-01B livraison initiale | [Transmission originale](https://github.com/freeberserk/H0D-Shared/blob/70d96d083dc9cff47df9000d70f6b55f0de62531/docs/TRANSMISSION.md) ; [bilan original conservé](../../H0D-01B-Bilan.md) | Historique, antérieur à import/pilote/BAC |
+| 2026-12-14 H0D-01B | [Bilan actualisé et reprise BAC-06F](2026-12-14-H0D-01B.md) | Chantier ouvert |
+
+## Format pour les prochains bilans
+
+Nom : AAAA-MM-JJ-H0D-XX[-suffixe].md. Inclure :
+1. Objectif, périmètre, position dans ROADMAP et sources exactes.
+2. Décisions MJ (date, preuve), arbitrages retenus, propositions et exclusions.
+3. État de chaque fonctionnalité : proposé / validé MJ / implémenté / testé / validé BAC / publié ; distinguer FAIL, BLOCKED, NOT RUN.
+4. Dépôts, branche, base/head SHA complets, PR, fichiers/fonctions, CI avec lien et résultats, releases/tags réellement publiés.
+5. Environnement BAC, cas et résultats, preuves avant/après, limites ; sauvegarde, restauration et nettoyage.
+6. Anomalies nouvelles/anciennes, risques, solutions rejetées et justification ; ne clore qu'avec preuve.
+7. Travail incomplet et ordre précis de reprise, prérequis, autorisations, interdictions.
+
+Actualiser les registres concernés dans le même commit documentaire. Uniquement des informations techniques publiques dans Shared ; ne pas joindre de sauvegardes de campagne, données personnelles ou mots de passe. Les captures restent dans les conversations de test ou un emplacement privé approuvé ; décrire leur résultat et date ici. Aucune exécution automatique de cette procédure hors intervention.

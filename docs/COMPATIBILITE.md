@@ -1,3 +1,17 @@
+# Mise à jour opérationnelle — 14 décembre 2026
+
+La matrice historique du 11/12 ci-dessous est conservée. Ses mentions « BAC non fait » décrivent cette date et sont remplacées, pour l'état courant, par les observations suivantes. Voir [AVANCEMENT](AVANCEMENT.md) et [transmission 01B](transmissions/2026-12-14-H0D-01B.md).
+
+- Les onze main ont été revérifiés dans GitHub au cours de la préparation du bilan 14/12 : mêmes SHA que la matrice. Versions de référence = celles de la matrice, non promesse de compatibilité future.
+- Shared 1.0.0-rc.1, contrat spécifié 1.0.0. Source vendor immuable 70d96d083dc9cff47df9000d70f6b55f0de62531 ; main technique avant actualisation documentaire 430849254052879952ea0298640514d08d8a0d88 (fix Windows tests/outils uniquement). Pas de release Shared ; package private.
+- BAC local : Foundry 14.368, CSB 6.0.2, monde h0d-test. Les sept modules actifs : Catalogue 0.1.37 PR #28, Machine 0.14.0 PR #10, Creature 0.3.3 PR #7, Faction 0.6.17 PR #26, Template Manager 1.7.47, Equipment 0.2.9, Visuels 0.2.3. SHA exacts dans la transmission. Les quatre PR gardent leurs versions manifestes historiques.
+- Catalogue : game.h0dCatalogueSharedPilot.getStatus() retourne libraryVersion 1.0.0-rc.1, specificationVersion 1.0.0, contractCertified:false ; candidate ready, getDefinition/resolveDefinition/getDefinitions. Pas de certification fournisseur 1.0.0. Equipment désactivé : Catalogue ready, 285 références, 150 protégées, bridge non_execute. Les dépendances incompatibles/indispensables absentes et échecs de données réels restent non testés sur Foundry.
+- Flags : accès direct et update ciblé, persistance, isolation et témoin validés sur Actor mondial, Item mondial/embarqué, RollTable, Tokens lié/non lié et Actors correspondants. getFlag/setFlag('h0d',...) refusés par Foundry. Second client : propriétaire peut écrire, observateur ne peut pas ; serveur confirme. Ne pas considérer flags comme preuve d'autorité ; ne pas activer sharedFlagPatch en production. Arbitrage final et tests de liaison métier encore à consigner.
+- CSB 6.1.2 : candidat de comparaison uniquement ; installation et compatibilité effective H0D non démontrées. Voir [ticket 541](https://gitlab.com/custom-system-builder/custom-system-builder/-/work_items/541) et [changelog](https://gitlab.com/custom-system-builder/custom-system-builder/-/blob/main/CHANGELOG.md).
+- Les autres consommateurs et API métier de contrat 1.0.0 ne sont pas intégrés ; pas de nouveaux minima. Les contrats et méthodes cibles sont dans [CONTRATS](CONTRATS.md). Les observations n'autorisent ni publication ni migration.
+
+---
+
 # Matrice de compatibilité — 11 décembre 2026
 
 Baselines des onze main et tags latest vérifiées par GitHub. Les SHA concordent avec H0D-01A ; le manifeste à chaque SHA est celui examiné dans 01A, donc inchangé. Les versions déclarées ne sont pas des minima garantis par H0D-01B. Foundry 14 déclaré, CSB 6.0.2 minimum déclaré lorsqu'une relation système existe. Loot déclare Catalogue 0.1.16 et Equipment 0.2.8 ; pas de nouvelle dépendance. Template Manager minimum déclaré : Machine 1.7.16, Creature 1.7.22, Faction et Equipment 0.3.0, Health 1.3.0. Catalogue minimum déclaré Faction 0.1.25, Equipment 0.1.13. Pas de changement de manifestes dans ce chantier.

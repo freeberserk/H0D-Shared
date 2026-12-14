@@ -1,3 +1,5 @@
+> **Archive du 11 décembre 2026.** Les statuts d'exécution de ce document sont historiques. Le dépôt a été importé, le pilote et les PR ont été testés localement. Pour l'état courant et les limites, lire [AVANCEMENT](AVANCEMENT.md) et [transmission 14/12](transmissions/2026-12-14-H0D-01B.md).
+
 # Protocole BAC-à-SABLES — H0D-01B
 
 Aucun test réel Foundry n'a été exécuté. À réaliser sur une copie de test, pas sur le monde de campagne. Ne pas fusionner/publier les PR P0 avant résultat et validation MJ. Consigner build Foundry, version CSB, module/version/SHA, identité du testeur, date, résultats, logs et captures avant/après. Installer localement les branches de test selon la procédure existante, sans publier un ZIP de production. Vérifier dépendances et version des templates du monde de test. Sauvegarder et vérifier l'accès à une restauration avant tests.
