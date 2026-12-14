@@ -1,6 +1,6 @@
 # Avancement H0D V2 — point de reprise
 
-État arrêté au 14 décembre 2026. **H0D-01B en cours. Reprendre à BAC-06F**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans le monde local h0d-test, pas des tests sur Forge.
+État arrêté au 14 décembre 2026. **H0D-01B en cours. Reprendre à BAC-06R (candidats TM + Faction)**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans le monde local h0d-test, pas des tests sur Forge.
 
 ## Statuts et preuves
 
@@ -16,7 +16,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | Bibliothèque importée ; 25 tests ; pilote et 3 P0 en brouillons, CI vertes, recette locale ciblée réussie ; stabilisation CSB et décisions finales ouvertes |
+| H0D-01B | Bibliothèque importée ; 25 tests ; pilote et 3 P0 en brouillons, CI vertes, recette locale ciblée réussie ; stabilisation CSB : diagnostic 06F–Q achevé dans son périmètre, deux PR candidates #39/#27 CI vertes ; BAC-06R non exécuté et décisions finales ouvertes |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |
@@ -36,14 +36,14 @@
 
 ## Prochaines étapes ordonnées (plan de reprise, pas modification de ROADMAP)
 
-1. Lire [transmission 01B](transmissions/2026-12-14-H0D-01B.md) et relever versions réellement installées. L'utilisateur n'a pas encore confirmé la sauvegarde ou mise à jour CSB. Vérifier snapshot/restauration du monde local, CSB 6.0.2 ; conserver Foundry 14.368 et sept modules aux SHA indiqués. Pas d'Update All.
-2. BAC-06F : tester CSB 6.1.2 sur copie locale après sauvegarde, si compatible au manifeste ; relever version et comparer sans modifier les fiches. Aucun changement Forge. Vérifier Brok (armure initialisée), Eron, Rat, Sang-neuf et une nouvelle création jetable ; mesurer champs bruts, calculés, lignes de conteneur, agrégats, attaques et console. Ne pas confondre absence en source d'un total calculé avec anomalie. Si échec, diagnostiquer ordre/calcul et initialisation séparément ; ne pas injecter de zéro dans une valeur inconnue.
-3. Démontrer les améliorations actives/non actives, les valeurs non nulles documentées ou de test, conservation de traits, PV, inventaire et Token. Vérifier les 41 formules de visibilité séparément ; traiter les anomalies résiduelles via correctif isolé si autorisé, tests avant/après, aucune refonte H0D-03.
-4. Examiner les 55 avertissements du Catalogue et préparer le libellé Adapter ; ne pas modifier la mécanique ou l'API historique. Vérifier tests restants du protocole BAC (voir transmission et BAC.md) selon leur périmètre ; documenter les risques différés plutôt que prétendre tout testé.
-5. Arbitrage MJ sur accès directs flags.h0d, politique Tokens et correctifs éventuels ; conserver bacValidated:false jusqu'à décision et portée de validation explicite. Refaire les tests pertinents après changement de CSB ou de code. Ne pas considérer les tests sur 6.0.2 comme preuve de compatibilité 6.1.2.
-6. Consolider le bilan de clôture H0D-01B, faire valider par le MJ les résultats et limites et transmettre à Prompts. Rapprocher les sources manquantes de ROADMAP et ANOMALIES.
+1. Lire [bilan initial](transmissions/2026-12-14-H0D-01B.md) et [suite stabilisation](transmissions/2026-12-14-H0D-01B-stabilisation.md). CSB 6.1.2 installé selon MJ ; sauvegarde préalable non attestée. 06F–Q montrent que génération reste défectueuse mais réparation explicite permet DEF/ATK/DMG, jets indépendants et combinés testés. Ne pas répéter ces essais sans raison de non-régression.
+2. BAC-06R : sauvegarder monde local et modules ; installer uniquement TM #39 et Faction #27 aux SHA de la transmission. Les CI sont vertes, pas encore de BAC sur ces commits. #27 est cumulatif de P0 #26, qui reste intact ; ne pas fusionner. Tester nouvelle création, persistance, Conseil, refus P0 et fournisseur absent, sans toucher aux anciennes fiches.
+3. Si BAC-06R concluant, intégrer l'API dans Creature et Equipment ; examiner Machine avant changement (pas présumer les templates humains). Vérifier cas de génération, préflight, non-régression. Maintenir les versions candidates, fixer minima avant publication.
+4. Développer réparation historique ciblée (snapshot source, prévisualisation, validation, relecture, vérification, restauration), jamais recréer les Items, ni remplacer une valeur existante. Traiter les 41 visibilityFormula suspectes, affichage Armure/dégâts, chat sombre/doré et HTML brut, 55 avertissements Catalogue, libellé Adapter. Aucune de ces corrections n'est encore implémentée. Refaire les tests pertinents sur CSB 6.1.2.
+5. Arbitrage MJ sur flags.h0d et Tokens ; garder bacValidated:false et contractCertified:false jusqu'à validation explicite. Risques P0 transactions, concurrence et autres tests résiduels restent ouverts.
+6. Consolider le bilan de clôture H0D-01B, faire valider les résultats et limites, transmettre à Prompts. Rapprocher les sources manquantes de ROADMAP et ANOMALIES.
 7. Fusion des PR fonctionnelles uniquement sur autorisation explicite et preuves suffisantes ; main déclenche une release pour les consommateurs. Vérifier CI, ZIP, versions/manifeste, restauration et rollback avant toute publication.
-8. Sauvegarder sur Forge, vérifier sur BAC-à-SABLES hébergé avant campagne ; jamais de migration automatique. Le test local n'est pas une validation Forge. Ne lancer H0D-02 qu'après clôture/autorisations adéquates.
+8. Sauvegarder sur Forge, vérifier sur BAC-à-SABLES hébergé avant campagne ; jamais de migration automatique. Ne lancer H0D-02 qu'après clôture/autorisations adéquates.
 
 ## Entretien de la documentation
 

@@ -32,8 +32,12 @@ Mise à jour : 2026-12-14. Les décisions ci-dessous proviennent du prompt utili
 1. Confirmer explicitement l'usage de flags.h0d via lecture directe et update ciblé (getFlag/setFlag refusés en BAC), portée des écritures autorisées et maintien des garde-fous. Les « ok » de poursuite ne constituent pas une autorisation de fusion, de publication ou d'activation en production.
 2. Choisir la politique de liaison générique et vérifier uniques/marchands dans leurs usages réels.
 3. Définir les conditions du nettoyage (H0D-12), le stockage physique du journal (H0D-10), la compatibilité effective et les versions minimales futures.
-4. Arbitrer le traitement des anomalies CSB avant production. Test comparatif CSB 6.1.2 proposé, non réalisé.
+4. Arbitrer le traitement des anomalies CSB avant production. Test comparatif CSB 6.1.2 réalisé sur BAC local ; voir décision de stabilisation et limites ci-dessous.
 5. Validation MJ finale des P0, du pilote et des releases. Licence de Shared non retrouvée comme arbitrée ; dépôt public constaté, package privé, pas de release.
 6. Rapprocher le texte exact de la roadmap et les vingt anomalies de l'audit original dans Prompts/H0D-00.
 
 Toute nouvelle décision doit porter date, demandeur/validateur, formulation, source, impact et état. Une proposition reste une proposition jusqu'à accord explicite. Ne jamais corriger silencieusement une décision antérieure.
+
+## Arbitrage de stabilisation du 14/12/2026 — validé MJ
+
+Le MJ a répondu « c'est tout bon de mon coté » à la demande explicite de validation des principes : initialisation structurelle centralisée dans Template Manager ; appel commun des Builders concernés ; réparation ciblée sauvegardée sans recréer ; conservation intégrale des améliorations et personnalisations ; aucune modification mécanique ; affichage de la formule effective des dégâts et cartes chat sombres/dorées lisibles sans HTML parasite. Autorisation de développement en branches dédiées et PR brouillons, pas de fusion/release/Forge. Implémentation partielle : TM #39 et Faction #27, CI success, BAC candidat restant. Voir [transmission](transmissions/2026-12-14-H0D-01B-stabilisation.md). Ce n'est pas une validation finale de flags.h0d ni une ouverture des chantiers suivants.

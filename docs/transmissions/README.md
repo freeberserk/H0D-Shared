@@ -7,7 +7,8 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 | 2026-12-11 H0D-00 | [Note de récupération](2026-12-11-H0D-00.md) | Source originale incomplète |
 | 2026-12-11 H0D-01A | [Synthèse des décisions attestées](2026-12-11-H0D-01A.md) | Pas de transcription intégrale |
 | 2026-12-11 H0D-01B livraison initiale | [Transmission originale](https://github.com/freeberserk/H0D-Shared/blob/70d96d083dc9cff47df9000d70f6b55f0de62531/docs/TRANSMISSION.md) ; [bilan original conservé](../../H0D-01B-Bilan.md) | Historique, antérieur à import/pilote/BAC |
-| 2026-12-14 H0D-01B | [Bilan actualisé et reprise BAC-06F](2026-12-14-H0D-01B.md) | Chantier ouvert |
+| 2026-12-14 H0D-01B | [Bilan actualisé et reprise BAC-06F](2026-12-14-H0D-01B.md) | Historique avant diagnostic CSB 6.1.2 |
+| 2026-12-14 H0D-01B | [Stabilisation CSB et reprise BAC-06R](2026-12-14-H0D-01B-stabilisation.md) | Deux PR candidates, CI vertes, BAC restant |
 
 ## Format pour les prochains bilans
 

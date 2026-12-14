@@ -33,8 +33,8 @@ Voir preuves de code et fonctions dans [P0.md](P0.md). Suppressions prématurée
 
 | ID | Observation / preuve | État et action |
 |---|---|---|
-| BAC-ANO-01 | DEF calculée ERROR sur cinq Actors ; huit équipements sans H0D_Armure_Amelioration_Defense_Total ; Brok : conteneur DEF=3, agrégat et DEF totale ERROR | Ouvert, priorité haute ; BAC-06F |
-| BAC-ANO-02 | addScalar avec undefined dans les calculs attaque / armure ; 42 emplacements de 14 Items sans champs d'amélioration | Ouvert, priorité haute ; distinguer initialisation et ordre de calcul |
+| BAC-ANO-01 | DEF calculée ERROR sur cinq Actors ; huit équipements sans H0D_Armure_Amelioration_Defense_Total ; Brok : conteneur DEF=3, agrégat et DEF totale ERROR | Ouvert, priorité haute ; réparation expérimentale réussie, candidat TM/Faction, BAC-06R restant |
+| BAC-ANO-02 | addScalar avec undefined dans les calculs attaque / armure ; 42 emplacements de 14 Items sans champs d'amélioration | Ouvert, priorité haute ; initialisation manuelle validée sur un PNJ, correctif candidat non BAC |
 | BAC-ANO-03 | 41 visibilityFormula contenant le délimiteur de formule dynamique, erreurs Unexpected operator { observées ; 7 templates | Ouvert ; vérifier syntaxe CSB et corriger isolément après diagnostic |
 | BAC-ANO-04 | 55 warnings dans le Catalogue 0.1.37 avec Equipment Builder désactivé ; contenu non inspecté | Ouvert, priorité à établir |
 | BAC-ANO-05 | Libellé Conseil « Adopter » ; MJ demande « Adapter » | Demandé, non modifié ; garder API historique |
@@ -51,3 +51,14 @@ Détail BAC-ANO-03 : Arme 7 ; Armure 3 ; Don/Talent 19 ; Objet 1 ; Ressource 1 ;
 - Brok : neuf propriétés d'amélioration ajoutées sur un Item jetable et persistées ; total calculé=0 et colonne conteneur=3. DEF agrégée toujours ERROR. Correction expérimentale insuffisante ; ne pas fermer BAC-ANO-01/02.
 
 Références : [ticket CSB #541](https://gitlab.com/custom-system-builder/custom-system-builder/-/work_items/541) ; [changelog](https://gitlab.com/custom-system-builder/custom-system-builder/-/blob/main/CHANGELOG.md). Les fixes 6.1.0 (ordre/initialisation), 6.1.1 (colonnes cachées), 6.1.2 (formules non textuelles) sont des indices pertinents, pas la preuve que notre cas est résolu.
+
+## Actualisation après BAC-06F–Q (14/12)
+
+| ID | Nouvelle preuve / état |
+|---|---|
+| BAC-ANO-01/02 | Sous CSB 6.1.2, Brok réparé DEF15 ; nouveau Sang-neuf reproduit erreur. Armure native initialise les inputs, Builder non. 45 champs ajoutés et persistés : DEF11, +2 DEF→13, +2 ATK→6, désactivation→11/4, jet dégâts indépendant et combiné (+10 test) corrects. Candidats TM #39 et Faction #27 CI vertes ; aucune clôture sans BAC du code durable. |
+| BAC-ANO-06 | Affichage du champ H0D_Creature_DEF_Armure_Aff incohérent (0 malgré agrégat 3 ou 2) ; ouvert, diagnostic à poursuivre. |
+| BAC-ANO-07 | H0D_Creature_Arme_Degats_Aff affiche la base seule ; rollMessage indépendant et combiné incluent améliorations, testés. Améliorer affichage effectif, sans changer règles. Ouvert. |
+| BAC-ANO-08 | Contraste, largeur carte et HTML brut dans infobulle observés dans chat ; ouvert. |
+
+Le compteur 116 erreurs au reload n'est pas attribué exhaustivement. Les défauts résiduels des autres PNJ ne sont pas corrigés par le test local. Aucune A01–A20 clôturée. Voir [preuves et PR](transmissions/2026-12-14-H0D-01B-stabilisation.md).
