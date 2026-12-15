@@ -1,6 +1,6 @@
 # Avancement H0D V2 — point de reprise
 
-État arrêté au 15 décembre 2026. **H0D-01B en cours. Reprendre à l’intégration Equipment Builder après recette PNJ v1.29**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans les mondes locaux h0d-test et h0d-test-v129, pas des tests sur Forge.
+État arrêté au 15 décembre 2026. **H0D-01B en cours. Reprendre à BAC-06T (Equipment #8, CI verte, installation et BAC restants)**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans les mondes locaux h0d-test et h0d-test-v129, pas des tests sur Forge.
 
 ## Statuts et preuves
 
@@ -16,7 +16,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | Bibliothèque importée ; 25 tests ; pilote et 3 P0 en brouillons, CI vertes, recette locale ciblée réussie ; stabilisation CSB : diagnostic 06F–Q achevé dans son périmètre, deux PR candidates #39/#27 ; BAC-06R ciblé réussi : générique sur head initial, Conseil Maela et P0 sur head 42831e73 ; Creature #8 BAC-06S ciblé réussi ; TM #41 révision panneaux 1531778b installée sur copie h0d-test-v129, recette ciblée Maela réussie ; limites fonctionnelles et divergence macro/fiche ouvertes ; erreurs de génération, réparation historique et décisions finales ouvertes |
+| H0D-01B | Bibliothèque importée ; 25 tests ; pilote et 3 P0 en brouillons, CI vertes, recette locale ciblée réussie ; stabilisation CSB : diagnostic 06F–Q achevé dans son périmètre, deux PR candidates #39/#27 ; BAC-06R ciblé réussi : générique sur head initial, Conseil Maela et P0 sur head 42831e73 ; Creature #8 BAC-06S ciblé réussi ; TM #41 révision panneaux 1531778b installée sur copie h0d-test-v129, recette ciblée Maela réussie ; limites fonctionnelles et divergence macro/fiche ouvertes ; Equipment #8 implémentée, CI verte, BAC-06T restant ; erreurs de génération, réparation historique et décisions finales ouvertes |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |
@@ -38,7 +38,7 @@
 
 1. Lire [bilan initial](transmissions/2026-12-14-H0D-01B.md) et [suite stabilisation](transmissions/2026-12-14-H0D-01B-stabilisation.md). CSB 6.1.2 installé selon MJ ; sauvegarde préalable non attestée. 06F–Q montrent que génération reste défectueuse mais réparation explicite permet DEF/ATK/DMG, jets indépendants et combinés testés. Ne pas répéter ces essais sans raison de non-régression.
 2. BAC-06R : recette ciblée réalisée, [bilan BAC-06R](transmissions/2026-12-15-H0D-01B-BAC-06R.md). Maela conforme après F5, doublons 7/7 et non-régression P0 12/12 (un Token). Générique validé au head initial ; Conseil et protections au head 42831e73a68d4cbc5b649faf3c6d2dfa1b3ec53a. Erreurs CSB de création et tests complémentaires restent ouverts. Kael conservé comme témoin. Ne pas fusionner.
-3. BAC-06S ciblé réussi (Creature #8). [bilan ciblé PNJ v1.29](transmissions/2026-12-15-H0D-01B-BAC-PNJ-bilan.md) : TM #41 head 1531778b installé ; révision Maela et conservation Actor/Token 7/7, simulations verdict 6/6 et portée 10/10. Prochaine étape : intégrer Equipment, puis vérifier Machine. Divergence macro/fiche, tests complémentaires et politique Tokens restent ouverts. Ne pas refaire les recettes ciblées sans raison de non-régression.
+3. BAC-06S ciblé réussi (Creature #8). [bilan ciblé PNJ v1.29](transmissions/2026-12-15-H0D-01B-BAC-PNJ-bilan.md) : TM #41 head 1531778b installé ; révision Maela et conservation Actor/Token 7/7, simulations verdict 6/6 et portée 10/10. Retour TM #39 confirmé par MJ. [candidat Equipment / BAC-06T](transmissions/2026-12-15-H0D-01B-equipment.md) : PR #8 head 89779e19, CI verte, installation et BAC à faire ; garde P0 Items monde candidat à valider MJ. Puis vérifier Machine. Divergence macro/fiche, tests complémentaires et politique Tokens restent ouverts. Ne pas refaire les recettes ciblées sans raison de non-régression.
 4. Développer réparation historique ciblée (snapshot source, prévisualisation, validation, relecture, vérification, restauration), jamais recréer les Items, ni remplacer une valeur existante. Traiter les 41 visibilityFormula suspectes, affichage Armure/dégâts, chat sombre/doré et HTML brut, 55 avertissements Catalogue, libellé Adapter. Aucune de ces corrections n'est encore implémentée. Refaire les tests pertinents sur CSB 6.1.2.
 5. Arbitrage MJ sur flags.h0d et Tokens ; garder bacValidated:false et contractCertified:false jusqu'à validation explicite. Risques P0 transactions, concurrence et autres tests résiduels restent ouverts.
 6. Consolider le bilan de clôture H0D-01B, faire valider les résultats et limites, transmettre à Prompts. Rapprocher les sources manquantes de ROADMAP et ANOMALIES.

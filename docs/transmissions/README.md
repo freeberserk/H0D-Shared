@@ -22,6 +22,8 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 
 | 2026-12-15 H0D-01B | [Bilan ciblé PNJ v1.29](2026-12-15-H0D-01B-BAC-PNJ-bilan.md) | Reprise Equipment ; anomalies et arbitrage Tokens ouverts |
 
+| 2026-12-15 H0D-01B | [Equipment et BAC-06T](2026-12-15-H0D-01B-equipment.md) | PR #8 CI verte, BAC restant |
+
 ## Format pour les prochains bilans
 
 Nom : AAAA-MM-JJ-H0D-XX[-suffixe].md. Inclure :

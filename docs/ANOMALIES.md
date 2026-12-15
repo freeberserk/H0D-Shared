@@ -96,3 +96,9 @@ Creature #8 : arme et deux mutations du serpent conformes, neuf inputs persisté
 - BAC-ANO-10 : divergence macro/fiche ouverte ; simulations verdict/portée réussies sur fiche, aucune convergence implémentée.
 - Échec de recette actor.sheet.close() (hasAttribute null) avant reload ; contourné sans fermeture automatique, synchronisation 7/7. Défaut CSB de fermeture non résolu.
 - Stocks Actor19/Token15 distincts préservés ; pas d'anomalie de perte de données constatée. Liaison par défaut proposée, aucun relink. [bilan ciblé PNJ v1.29](transmissions/2026-12-15-H0D-01B-BAC-PNJ-bilan.md).
+
+## Extension Equipment (15/12)
+
+- BAC-ANO-01/02 : préparation des slots et réinjection dans Equipment #8, CI verte après correction du banc de test ; BAC réel restant.
+- Association par index dans buildStock détectée et remplacée par identité stable dans candidat ; test de retour inversé réussi, pas de corruption réelle observée ni de clôture Axx.
+- Reconstruction de références existantes : garde conservatoire candidate (à valider MJ), pas de maintenance historique ; risques de concurrence et échec partiel monde ouverts. [candidat Equipment / BAC-06T](transmissions/2026-12-15-H0D-01B-equipment.md).

@@ -1,6 +1,6 @@
 # H0D-Shared — fondations techniques
 
-**Point d'entrée documentaire H0D V2** (actualisé le 15/12/2026). Pour reprendre une conversation, commencer par [AVANCEMENT.md](docs/AVANCEMENT.md), puis la [dernière transmission](docs/transmissions/README.md). Le chantier 01B reste ouvert, reprise Equipment après recette PNJ v1.29 (ciblée réussie ; anomalies et arbitrage Tokens ouverts). Ce dépôt n'est pas un module Foundry.
+**Point d'entrée documentaire H0D V2** (actualisé le 15/12/2026). Pour reprendre une conversation, commencer par [AVANCEMENT.md](docs/AVANCEMENT.md), puis la [dernière transmission](docs/transmissions/README.md). Le chantier 01B reste ouvert, reprise BAC-06T (Equipment #8 CI verte ; installation et BAC restants). Ce dépôt n'est pas un module Foundry.
 
 | Registre | Rôle |
 |---|---|

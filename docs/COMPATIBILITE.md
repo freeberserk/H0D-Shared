@@ -72,3 +72,7 @@ TM #41 7719ce10 installé dans environnement local 14.368 / 6.1.2, copie h0d-tes
 ## BAC PNJ v1.29 — révision panneaux
 
 TM #41 1531778b790d35b20209fea67aa5ec3b9adcbc18, template 3034657912, CI success, installé BAC local ; synchronisation Actor Maela 7/7, Token non lié préservé. Version synthétique et synchronisation directe non certifiées ; pas de release. [bilan ciblé PNJ v1.29](transmissions/2026-12-15-H0D-01B-BAC-PNJ-bilan.md).
+
+## Candidat Equipment — BAC-06T
+
+Retour TM #39 c39646ba vérifié localement. Equipment 0.2.9 [#8](https://github.com/freeberserk/h0d-equipment-builder/pull/8) head 89779e190d36f4e128464837f43129a24b9cc5a0, requiert capacité planEquipmentImprovementDefaults pour armes/armures. [CI 49527920405](https://github.com/freeberserk/h0d-equipment-builder/actions/runs/49527920405) success, non installé, BAC et compatibilité usages Catalogue/Loot restants. Pas de release ni de minima modifiés. [candidat Equipment / BAC-06T](transmissions/2026-12-15-H0D-01B-equipment.md).
