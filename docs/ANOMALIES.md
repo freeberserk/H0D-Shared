@@ -89,3 +89,10 @@ Creature #8 : arme et deux mutations du serpent conformes, neuf inputs persisté
 
 - BAC-ANO-10 : divergence historique du lanceur H0D Attaques et de la fiche CSB. Trois tirs macro stock19 inchangé, bonus munition absent, DEF9/marges correctes ; tir fiche à24m bonus munition+1, malus -2, stock19→18. Source confirme limitation volontaire de la macro ; pas de correction implémentée. Convergence vers résolution commune proposée, à arbitrer. Pas de clôture Axx.
 - BAC-ANO-08 : contraste du titre Perception toujours faible ; erreurs addScalar de synchronisation non résolues. [recette PNJ v1.29 et divergence Attaques](transmissions/2026-12-15-H0D-01B-BAC-PNJ-v129.md).
+
+## BAC PNJ v1.29 — bilan ciblé
+
+- BAC-ANO-08 : HTML brut confirmé après critique et raté, contraste ouvert ; dégâts affichés malgré RATÉ, application effective non démontrée. Correction non implémentée.
+- BAC-ANO-10 : divergence macro/fiche ouverte ; simulations verdict/portée réussies sur fiche, aucune convergence implémentée.
+- Échec de recette actor.sheet.close() (hasAttribute null) avant reload ; contourné sans fermeture automatique, synchronisation 7/7. Défaut CSB de fermeture non résolu.
+- Stocks Actor19/Token15 distincts préservés ; pas d'anomalie de perte de données constatée. Liaison par défaut proposée, aucun relink. [bilan ciblé PNJ v1.29](transmissions/2026-12-15-H0D-01B-BAC-PNJ-bilan.md).

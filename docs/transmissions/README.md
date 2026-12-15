@@ -20,6 +20,8 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 
 | 2026-12-15 H0D-01B | [BAC PNJ v1.29, état intermédiaire](2026-12-15-H0D-01B-BAC-PNJ-v129.md) | Ergonomie appréciée, divergence Attaques et tests restants |
 
+| 2026-12-15 H0D-01B | [Bilan ciblé PNJ v1.29](2026-12-15-H0D-01B-BAC-PNJ-bilan.md) | Reprise Equipment ; anomalies et arbitrage Tokens ouverts |
+
 ## Format pour les prochains bilans
 
 Nom : AAAA-MM-JJ-H0D-XX[-suffixe].md. Inclure :

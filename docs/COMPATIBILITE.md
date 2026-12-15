@@ -68,3 +68,7 @@ Creature #8 8e50aa21 : BAC ciblé serpent et P0 réussi sous 14.368 / 6.1.2 avec
 ## BAC ergonomique v1.29 — état intermédiaire
 
 TM #41 7719ce10 installé dans environnement local 14.368 / 6.1.2, copie h0d-test-v129, template 3034657911. Maela synchronisée, conservation ciblée et persistance validées ; tirs depuis fiche et macro distincts. Nouveau head 1531778b (3034657912), [CI 49515140073](https://github.com/freeberserk/H0D-template-manager/actions/runs/49515140073) success, non installé. Aucune release. [recette PNJ v1.29 et divergence Attaques](transmissions/2026-12-15-H0D-01B-BAC-PNJ-v129.md).
+
+## BAC PNJ v1.29 — révision panneaux
+
+TM #41 1531778b790d35b20209fea67aa5ec3b9adcbc18, template 3034657912, CI success, installé BAC local ; synchronisation Actor Maela 7/7, Token non lié préservé. Version synthétique et synchronisation directe non certifiées ; pas de release. [bilan ciblé PNJ v1.29](transmissions/2026-12-15-H0D-01B-BAC-PNJ-bilan.md).
