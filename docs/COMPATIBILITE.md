@@ -64,3 +64,7 @@ Creature 0.3.3 [#8](https://github.com/freeberserk/h0d-creature-builder/pull/8),
 ## BAC-06S et candidat ergonomique
 
 Creature #8 8e50aa21 : BAC ciblé serpent et P0 réussi sous 14.368 / 6.1.2 avec TM #39. TM #41 7719ce10 combine #39 et template v1.29 de #40 ; CI 49507581720: completed, success ; non installé, non validé BAC, non publié. Manifestes inchangés. [bilan BAC-06S et candidat v1.29](transmissions/2026-12-15-H0D-01B-BAC-06S.md).
+
+## BAC ergonomique v1.29 — état intermédiaire
+
+TM #41 7719ce10 installé dans environnement local 14.368 / 6.1.2, copie h0d-test-v129, template 3034657911. Maela synchronisée, conservation ciblée et persistance validées ; tirs depuis fiche et macro distincts. Nouveau head 1531778b (3034657912), [CI 49515140073](https://github.com/freeberserk/H0D-template-manager/actions/runs/49515140073) success, non installé. Aucune release. [recette PNJ v1.29 et divergence Attaques](transmissions/2026-12-15-H0D-01B-BAC-PNJ-v129.md).

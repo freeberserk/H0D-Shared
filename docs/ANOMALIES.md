@@ -84,3 +84,8 @@ Voir [bilan BAC-06R](transmissions/2026-12-15-H0D-01B-BAC-06R.md).
 ## BAC-06S — bilan ciblé
 
 Creature #8 : arme et deux mutations du serpent conformes, neuf inputs persistés, cooldown0 après reload ; erreurs larger/cooldown pendant création restent ouvertes. P0 16/16 avec un Token. Pas de clôture globale BAC-ANO-01/02 ou Axx. [bilan BAC-06S et candidat v1.29](transmissions/2026-12-15-H0D-01B-BAC-06S.md).
+
+## BAC PNJ v1.29 — résultats intermédiaires
+
+- BAC-ANO-10 : divergence historique du lanceur H0D Attaques et de la fiche CSB. Trois tirs macro stock19 inchangé, bonus munition absent, DEF9/marges correctes ; tir fiche à24m bonus munition+1, malus -2, stock19→18. Source confirme limitation volontaire de la macro ; pas de correction implémentée. Convergence vers résolution commune proposée, à arbitrer. Pas de clôture Axx.
+- BAC-ANO-08 : contraste du titre Perception toujours faible ; erreurs addScalar de synchronisation non résolues. [recette PNJ v1.29 et divergence Attaques](transmissions/2026-12-15-H0D-01B-BAC-PNJ-v129.md).
