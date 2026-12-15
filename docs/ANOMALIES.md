@@ -108,3 +108,6 @@ Creature #8 : arme et deux mutations du serpent conformes, neuf inputs persisté
 - Initialisation slots, garde P0, association de stock et livraison/refus ciblés réussis localement sur Equipment #8 ; aucune clôture Axx ni certification générale.
 - Stockage ressource absent malgré select default PJ : défaut de préparation structurelle confirmé, correction expérimentale sur un seul témoin ; pas de correctif permanent.
 - Perte persistante des PV actuels 18→0 confirmée sur deux Actors, moment et chemin exact à déterminer ; blocage BAC-06T et Forge. Hypothèse borne dynamique CSB non confirmée. Erreurs addScalar et visibilityFormula ouvertes. [diagnostic BAC-06T](transmissions/2026-12-15-H0D-01B-BAC-06T-diagnostic.md).
+
+### Rectification du diagnostic PV
+La sauvegarde avant correction du stockage contient déjà 0 PV (11 Items). L'écriture du stockage n'est donc pas le déclencheur de cette perte. Lecture locale NumberField.js : fallback max 0 et validation sur mouseleave sans modification volontaire possible ; causalité runtime encore à démontrer. Voir [diagnostic BAC-06T](transmissions/2026-12-15-H0D-01B-BAC-06T-diagnostic.md).
