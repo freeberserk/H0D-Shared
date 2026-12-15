@@ -102,3 +102,9 @@ Creature #8 : arme et deux mutations du serpent conformes, neuf inputs persisté
 - BAC-ANO-01/02 : préparation des slots et réinjection dans Equipment #8, CI verte après correction du banc de test ; BAC réel restant.
 - Association par index dans buildStock détectée et remplacée par identité stable dans candidat ; test de retour inversé réussi, pas de corruption réelle observée ni de clôture Axx.
 - Reconstruction de références existantes : garde conservatoire candidate (à valider MJ), pas de maintenance historique ; risques de concurrence et échec partiel monde ouverts. [candidat Equipment / BAC-06T](transmissions/2026-12-15-H0D-01B-equipment.md).
+
+## BAC-06T — résultats ciblés et blocage
+
+- Initialisation slots, garde P0, association de stock et livraison/refus ciblés réussis localement sur Equipment #8 ; aucune clôture Axx ni certification générale.
+- Stockage ressource absent malgré select default PJ : défaut de préparation structurelle confirmé, correction expérimentale sur un seul témoin ; pas de correctif permanent.
+- Perte persistante des PV actuels 18→0 confirmée sur deux Actors, moment et chemin exact à déterminer ; blocage BAC-06T et Forge. Hypothèse borne dynamique CSB non confirmée. Erreurs addScalar et visibilityFormula ouvertes. [diagnostic BAC-06T](transmissions/2026-12-15-H0D-01B-BAC-06T-diagnostic.md).
