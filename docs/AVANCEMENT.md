@@ -1,6 +1,6 @@
 # Avancement H0D V2 — point de reprise
 
-État arrêté au 15 décembre 2026. **H0D-01B en cours. Reprendre à BAC-06S (candidat Creature PR #8, CI réussie, BAC restant)**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans le monde local h0d-test, pas des tests sur Forge.
+État arrêté au 15 décembre 2026. **H0D-01B en cours. Reprendre au BAC ergonomique v1.29 après BAC-06S**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans le monde local h0d-test, pas des tests sur Forge.
 
 ## Statuts et preuves
 
@@ -16,7 +16,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | Bibliothèque importée ; 25 tests ; pilote et 3 P0 en brouillons, CI vertes, recette locale ciblée réussie ; stabilisation CSB : diagnostic 06F–Q achevé dans son périmètre, deux PR candidates #39/#27 ; BAC-06R ciblé réussi : générique sur head initial, Conseil Maela et P0 sur head 42831e73 ; Creature #8 implémentée et CI verte, BAC-06S restant ; erreurs de génération, réparation historique et décisions finales ouvertes |
+| H0D-01B | Bibliothèque importée ; 25 tests ; pilote et 3 P0 en brouillons, CI vertes, recette locale ciblée réussie ; stabilisation CSB : diagnostic 06F–Q achevé dans son périmètre, deux PR candidates #39/#27 ; BAC-06R ciblé réussi : générique sur head initial, Conseil Maela et P0 sur head 42831e73 ; Creature #8 BAC-06S ciblé réussi ; candidat ergonomique TM #41 préparé, BAC restant ; erreurs de génération, réparation historique et décisions finales ouvertes |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |
@@ -38,7 +38,7 @@
 
 1. Lire [bilan initial](transmissions/2026-12-14-H0D-01B.md) et [suite stabilisation](transmissions/2026-12-14-H0D-01B-stabilisation.md). CSB 6.1.2 installé selon MJ ; sauvegarde préalable non attestée. 06F–Q montrent que génération reste défectueuse mais réparation explicite permet DEF/ATK/DMG, jets indépendants et combinés testés. Ne pas répéter ces essais sans raison de non-régression.
 2. BAC-06R : recette ciblée réalisée, [bilan BAC-06R](transmissions/2026-12-15-H0D-01B-BAC-06R.md). Maela conforme après F5, doublons 7/7 et non-régression P0 12/12 (un Token). Générique validé au head initial ; Conseil et protections au head 42831e73a68d4cbc5b649faf3c6d2dfa1b3ec53a. Erreurs CSB de création et tests complémentaires restent ouverts. Kael conservé comme témoin. Ne pas fusionner.
-3. BAC-06S : [transmission Creature / BAC-06S](transmissions/2026-12-15-H0D-01B-creature.md). Creature #8 head 8e50aa21fd08c92178a6a311873c4da777d95dd3 implémentée et CI réussie ; sauvegarder et installer uniquement Creature, tester profil absent avec arme/mutation, persistance et P0. Ensuite intégrer Equipment, examiner Machine avant changement. Maintenir les versions candidates, fixer minima avant publication.
+3. BAC-06S : recette ciblée réussie (Creature #8, génération et persistance du serpent, P0 16/16 dont un Token). [bilan BAC-06S et candidat v1.29](transmissions/2026-12-15-H0D-01B-BAC-06S.md). À la demande du MJ, préparer le BAC ergonomique v1.29 local avant Equipment : TM #41 head 7719ce10fe042afd0a90074f95ad1831d2f69c85, vérifier CI puis copie isolée et procédure ciblée, conserver API #39 et données. Ensuite Equipment et vérification Machine. Maintenir les versions candidates, fixer minima avant publication.
 4. Développer réparation historique ciblée (snapshot source, prévisualisation, validation, relecture, vérification, restauration), jamais recréer les Items, ni remplacer une valeur existante. Traiter les 41 visibilityFormula suspectes, affichage Armure/dégâts, chat sombre/doré et HTML brut, 55 avertissements Catalogue, libellé Adapter. Aucune de ces corrections n'est encore implémentée. Refaire les tests pertinents sur CSB 6.1.2.
 5. Arbitrage MJ sur flags.h0d et Tokens ; garder bacValidated:false et contractCertified:false jusqu'à validation explicite. Risques P0 transactions, concurrence et autres tests résiduels restent ouverts.
 6. Consolider le bilan de clôture H0D-01B, faire valider les résultats et limites, transmettre à Prompts. Rapprocher les sources manquantes de ROADMAP et ANOMALIES.

@@ -80,3 +80,7 @@ Voir [bilan BAC-06R](transmissions/2026-12-15-H0D-01B-BAC-06R.md).
 
 - BAC-ANO-01/02 : intégration TM dans Creature PR #8, CI verte ; BAC-06S restant.
 - Association par index détectée aussi dans le code Creature ; remplacée par kind/entryKey dans #8, test simulé d'ordre inversé réussi. Aucune corruption Creature observée attribuée à ce défaut, aucune clôture historique. [transmission Creature / BAC-06S](transmissions/2026-12-15-H0D-01B-creature.md).
+
+## BAC-06S — bilan ciblé
+
+Creature #8 : arme et deux mutations du serpent conformes, neuf inputs persistés, cooldown0 après reload ; erreurs larger/cooldown pendant création restent ouvertes. P0 16/16 avec un Token. Pas de clôture globale BAC-ANO-01/02 ou Axx. [bilan BAC-06S et candidat v1.29](transmissions/2026-12-15-H0D-01B-BAC-06S.md).

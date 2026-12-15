@@ -16,6 +16,8 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 
 | 2026-12-15 H0D-01B | [Creature et BAC-06S](2026-12-15-H0D-01B-creature.md) | PR #8 CI verte, BAC restant |
 
+| 2026-12-15 H0D-01B | [Bilan BAC-06S et fiche v1.29](2026-12-15-H0D-01B-BAC-06S.md) | Recette Creature ciblée réussie ; candidat ergonomique à tester |
+
 ## Format pour les prochains bilans
 
 Nom : AAAA-MM-JJ-H0D-XX[-suffixe].md. Inclure :

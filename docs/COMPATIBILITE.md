@@ -60,3 +60,7 @@ TM c39646ba + Faction 65963920 : générique et defaults persistés. TM inchang�
 ## Candidat Creature — BAC-06S
 
 Creature 0.3.3 [#8](https://github.com/freeberserk/h0d-creature-builder/pull/8), 8e50aa21fd08c92178a6a311873c4da777d95dd3, parent P0 #7. Requiert capacité TM planEquipmentImprovementDefaults pour arme/armure, TM #39 déjà testé. CI [49501697996](https://github.com/freeberserk/h0d-creature-builder/actions/runs/49501697996) success, BAC restant, aucune release. [transmission Creature / BAC-06S](transmissions/2026-12-15-H0D-01B-creature.md).
+
+## BAC-06S et candidat ergonomique
+
+Creature #8 8e50aa21 : BAC ciblé serpent et P0 réussi sous 14.368 / 6.1.2 avec TM #39. TM #41 7719ce10 combine #39 et template v1.29 de #40 ; CI 49507581720: completed, success ; non installé, non validé BAC, non publié. Manifestes inchangés. [bilan BAC-06S et candidat v1.29](transmissions/2026-12-15-H0D-01B-BAC-06S.md).
