@@ -26,6 +26,8 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 
 | 2026-12-15 H0D-01B | [BAC-06T diagnostic PV et stockage](2026-12-15-H0D-01B-BAC-06T-diagnostic.md) | PASS ciblés, blocage persistant PV |
 
+| 2026-12-15 H0D-01B | [BAC-06T addScalar et agrégation DEF](2026-12-15-H0D-01B-BAC-06T-addScalar.md) | Stockage PASS ciblé ; DEF +2 non agrégée après F5, BAC ouvert |
+
 ## Format pour les prochains bilans
 
 Nom : AAAA-MM-JJ-H0D-XX[-suffixe].md. Inclure :

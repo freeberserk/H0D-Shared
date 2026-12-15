@@ -83,3 +83,7 @@ Equipment #8 89779e19 et TM #39 c39646ba installés sous 14.368 / 6.1.2 ; contr�
 
 ### Candidat stockage BAC-06T
 Equipment #8 815d486d59275c3283c03f1c6f8d02389b5d09ee, CI 49583841062 success, non installé ; TM #39 inchangé. Clamp NumberField confirmé sous CSB6.1.2, risque potentiel sur 22 champs audités. Pas de certification générale, release ou migration. [diagnostic BAC-06T](transmissions/2026-12-15-H0D-01B-BAC-06T-diagnostic.md).
+
+## BAC-06T — actualisation locale après pilote PV
+
+Foundry 14.368 / CSB 6.1.2, h0d-test-pv-pilot, TM #41 4696063e, révision 3034657913 observée. Equipment #8 815d486d CI success ; stockage/persistance ciblés positifs, contrôle SHA local exact non reproduit dans la conversation de reprise. addScalar reproduit ; attaque +2 effective et persistante, DEF +2 non agrégée malgré valeurs individuelles conformes après F5. Compatibilité générale non validée. [Transmission](transmissions/2026-12-15-H0D-01B-BAC-06T-addScalar.md).

@@ -2,6 +2,11 @@
 
 État arrêté au 15 décembre 2026. **H0D-01B en cours. Reprendre au correctif BAC-06T : clamp PV démontré, candidat stockage CI verte, protection expérimentale qualifiée sur PNJ, intégration permanente à concevoir**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans les mondes locaux h0d-test et h0d-test-v129, pas des tests sur Forge.
 
+
+## Actualisation — reprise BAC-06T (15/12, après diagnostic PV)
+
+[Transmission addScalar et DEF](transmissions/2026-12-15-H0D-01B-BAC-06T-addScalar.md) : pilote TM #41 4696063e intégré et recette ciblée positive selon transmission précédente ; stockage PJ et quantité5 des deux piles, PV12 et inventaire12 conservés après F5, redémarrage conforme (contrôle SHA Equipment installé à rapprocher). Erreur addScalar reproduite, total amélioration attaque absent sur Item malgré 9 inputs présents, puis calculs finaux conformes à bonus nul. Test +2 attaque : 4→6, persistant. **Nouveau blocage : amélioration DEF +2 calculée sur Item et lignes DEF_Aff/Hid, mais agrégat0 et DEF11 au lieu de 2/13, défaut persistant après F5.** Prochaine action : inspecter lookup local CSB6.1.2 et son contexte d'évaluation ; arbitrer avant correctif. BAC-06T ouvert, aucun nouveau chantier, Forge bloqué.
+
 ## Statuts et preuves
 
 - PROPOSÉ : idée/spécification sans autorisation ou sans réalisation.

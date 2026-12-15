@@ -1,0 +1,30 @@
+# H0D-01B — BAC-06T : stockage, addScalar et agrégation DEF (15/12/2026)
+
+Suite du [diagnostic PV](2026-12-15-H0D-01B-BAC-06T-diagnostic.md). Recettes rapportées par captures du MJ dans la conversation de reprise « Structuration ». Foundry 14.368 / CSB 6.1.2, monde local isolé h0d-test-pv-pilot. Aucun changement de code fonctionnel, merge, release, migration ou Forge. Les preuves locales ne constituent pas une certification globale.
+
+## Références et limites
+
+- TM #41, branche h0d-01b/bac-creature-v129, 4696063efba790c92aaeda746d8b74439fbd2cfe, CI 49619881568 success (revérifiée à la reprise). Créature v1.29, révision 3034657913 observée sur JSON candidat, template installé et témoins.
+- Equipment #8, branche h0d-01b/csb-equipment-defaults, 815d486d59275c3283c03f1c6f8d02389b5d09ee, CI 49583841062 success (revérifiée à la reprise). Le résultat stockage est attribué au candidat dans les échanges de reprise ; le contrôle local du SHA installé n'est pas reproduit dans les captures de cette reprise. Ne pas assimiler manifeste ou comportement à une preuve d'installation bit à bit.
+- Stockage après F5 : témoin Verrouillage, PV12, 12 Items, deux piles Batterie vide distinctes de quantité5 et stockage PJ. PASS ciblé de persistance et conservation des PV ; pas de comparaison exhaustive avant/après livraison dans les captures de reprise. Après arrêt complet et sauvegarde comparée par diff -qr (PASS, restauration non testée), redémarrage : PV source/runtime12, 12 Items, versions attendues.
+- Nomenclature armure : clé canonique H0D_Armure_Bonus_Defense, aucune occurrence de H0D_Armure_Bonus_Def dans candidat, template installé, Actor et template Armure examinés ; quatre armures, trois opérandes DEF disponibles au runtime. Cinq armes, 35 valeurs observées (29 nombres, 6 chaînes numériques, aucune undefined), dix totaux d'amélioration disponibles après calcul. Hétérogénéité non démontrée causale ; aucune conversion de données. Health Estimate signale ponctuellement HP undefined sur Watcher standard ; cause non déterminée, distincte d'addScalar. Réouverture isolée du PNJ sans addScalar visible.
+
+## Diagnostic contrôlé addScalar
+
+- Création d'un seul nouveau témoin expérimental à partir de Verrouillage, conservation des identifiants embarqués. Arrêt dans Formula.js L523 : UncomputableError, H0D_Creature_PV_Max_Calc absent, source H0D_Creature_PV_Max_Aff pendant _prepareEntityData. Pas de preuve de nouvelle perte de PV.
+- Point d'arrêt conditionnel Formula.js L551, message addScalar : H0D_Creature_Armes_Container.<id>.H0D_Creature_Arme_Attaque_Aff. Bonus arme0, H0D_Arme_Amelioration_Attaque_Total undefined dans props/mathTokens et sur l'Item lié Lame courte de fosse du nouveau témoin. Les neuf inputs des trois slots sont présents (false/Aucun/'0'). Cause immédiate démontrée ; ordre précis de préparation/calcul ou cause interne du total absent encore à déterminer.
+- Après reprise, erreurs addScalar également sur DEF_Aff/DEF_Hid des armures ; CSB annonce 3 boucles, 343 propriétés calculées. Création 11/12 initialement (comparaison JSON Items échouée) ; comparaison récursive indépendante de l'ordre des clés : 12/12 IDs, zéro différence détectée hors _stats, anciens Actors, Items monde et scènes intacts selon contrôles initiaux. Faux négatif de comparaison initiale, cause exacte de la différence de sérialisation non démontrée.
+- Comparaison finale Actor/Items 19/19, puis 13/13 calculs par équipement (5 attaques à4 et 8 valeurs DEF_Aff/Hid à0) : indisponibilité transitoire démontrée pour les calculs contrôlés à bonus nul, pas toutes les erreurs.
+- Test expérimental slot1 Attaque +2 sur Lame courte de fosse du nouveau témoin uniquement : total Item2, attaque individuelle4→6, trois propriétés source conformes ; PV12/max18, DEF11, 12 Items, autres Actors/Items intacts selon snapshots. 11/11 puis contrôle du bonus effectif PASS. Erreurs addScalar persistent, trois boucles/343 propriétés.
+
+## Nouvelle anomalie fonctionnelle : agrégation DEF
+
+- Test expérimental slot1 Defense +2 sur Armure rouge incomplète active du seul témoin addScalar, sans changer l'amélioration d'attaque : total Item2, DEF_Aff2, DEF_Hid2, stockage PJ ; les trois autres armures contribuent individuellement 0. Attendu agrégat2/DEF13 ; obtenu agrégat0/DEF11. Test initial 11/13. Attaque6, PV12/max18, 12 Items, autres Actors et autres Items intacts selon contrôles.
+- F5 : source amélioration2, runtime2, DEF_Aff2, DEF_Hid2, agrégat0, DEF11, attaque6, PV source/runtime12, max18, inventaire12. 9/11, défaut persistant. Aucune perte de l'amélioration enregistrée. Lien causal exact avec addScalar non démontré. Le scénario à zéro masquait cette divergence ; ne pas classer l'ensemble des erreurs comme bénignes.
+- Formule candidate H0D_Creature_Armure_DEF_Total_Calc : `${sum(lookup('H0D_Creature_Armures_Container','H0D_Creature_Armure_DEF_Hid'))}$`. Examiner implémentation locale exacte de lookup, contexte et moment d'évaluation ; distinguer agrégation trop précoce, filtrage/lecture ou autre mécanisme. Aucun remplacement par 0 ni modification mécanique.
+
+## Reprise
+
+1. Lire FormulaFunctionImporter.js local CSB6.1.2 (lookup et dépendances) et tracer l'agrégat au débogueur si nécessaire. Conserver le témoin addScalar avec deux améliorations expérimentales +2 et le témoin Verrouillage intact ; ne pas relancer création, ne pas réinitialiser les données. Les valeurs expérimentales ne sont pas des décisions mécaniques.
+2. Proposer le correctif étroit après preuve, arbitrage MJ avant changement de formule/comportement ; tests à bonus nul/non nul, armures actives/inactives, conservation et F5. Qualifier addScalar et autres erreurs séparément ; aucune suppression globale des logs ni valeur inconnue remplacée par zéro.
+3. Qualifier les limites du pilote PV (bornes capturées, source invalide, concurrence) puis extension contrôlée aux 21 champs restants après validation. Compléter BAC-06T, Machine, réparation historique, anomalies résiduelles et recette transversale. H0D-01B ouvert, H0D-02 non lancé ; Forge bloqué. Aucun merge, publication ou migration autorisé. ROADMAP inchangée.

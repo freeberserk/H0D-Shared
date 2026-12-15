@@ -117,3 +117,9 @@ Clamp 18→0 démontré au débogueur sur témoin PNJ : max0, maximum calculé u
 
 ### Qualification expérimentale des bornes
 Validation de type 15/15, double borne 11/11 en simulation, interception temporaire ciblée d'un PNJ réel : verrouillage signalé par CSB pendant panne simulée puis retour min0/max18 et PV source/runtime12 après dégâts. Pas de validation globale des 22 champs, des bornes capturées au rendu, des sources invalides ou des tableaux dynamiques. Erreurs addScalar et stockage toujours visibles. Aucun correctif permanent des bornes. Voir [diagnostic BAC-06T](transmissions/2026-12-15-H0D-01B-BAC-06T-diagnostic.md).
+
+## BAC-06T — diagnostic addScalar et agrégation DEF (15/12)
+
+- addScalar : cause immédiate démontrée sur attaque (total amélioration undefined sur Item et contexte malgré 9 inputs présents) ; valeurs finales à zéro et attaque +2 conformes, mais erreurs persistantes. Ne pas généraliser à toutes les formules.
+- Nouveau défaut fonctionnel : DEF +2 d'armure active enregistrée/calculée, DEF_Aff/Hid2, agrégat0 et DEF11 au lieu de13, persistant après F5. Cause exacte ouverte ; ne pas inventer d'identifiant Axx ni de lien causal avec addScalar. Examiner lookup/contexte et ordre de calcul.
+- Health Estimate : HP undefined sur Watcher standard, observation ponctuelle, cause ouverte. Types numériques hétérogènes observés, causalité non démontrée. Aucune clôture historique. [Transmission](transmissions/2026-12-15-H0D-01B-BAC-06T-addScalar.md).
