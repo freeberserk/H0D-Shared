@@ -56,3 +56,7 @@ Sur TM #39 c39646ba et Faction #27 65963920, API et génération générique val
 ## BAC-06R — résultats ciblés définitifs de cette série
 
 TM c39646ba + Faction 65963920 : générique et defaults persistés. TM inchangé + Faction 42831e73 : Maela conforme après F5, doublon 7/7, P0 12/12 dont un Token. Foundry 14.368 / CSB 6.1.2. Non-certification générale, erreurs de génération ouvertes, aucune release. [bilan BAC-06R](transmissions/2026-12-15-H0D-01B-BAC-06R.md).
+
+## Candidat Creature — BAC-06S
+
+Creature 0.3.3 [#8](https://github.com/freeberserk/h0d-creature-builder/pull/8), 8e50aa21fd08c92178a6a311873c4da777d95dd3, parent P0 #7. Requiert capacité TM planEquipmentImprovementDefaults pour arme/armure, TM #39 déjà testé. CI [49501697996](https://github.com/freeberserk/h0d-creature-builder/actions/runs/49501697996) success, BAC restant, aucune release. [transmission Creature / BAC-06S](transmissions/2026-12-15-H0D-01B-creature.md).

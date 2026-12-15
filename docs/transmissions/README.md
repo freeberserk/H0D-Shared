@@ -14,6 +14,8 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 
 | 2026-12-15 H0D-01B | [Bilan BAC-06R](2026-12-15-H0D-01B-BAC-06R.md) | Recette ciblée réussie ; autres consommateurs et anomalies ouverts |
 
+| 2026-12-15 H0D-01B | [Creature et BAC-06S](2026-12-15-H0D-01B-creature.md) | PR #8 CI verte, BAC restant |
+
 ## Format pour les prochains bilans
 
 Nom : AAAA-MM-JJ-H0D-XX[-suffixe].md. Inclure :

@@ -75,3 +75,8 @@ Le compteur 116 erreurs au reload n'est pas attribué exhaustivement. Les défau
 - Erreur de recette game.scenes.flatMap corrigée par Array.from ; échec avant appel Builder, aucun correctif produit nécessaire.
 
 Voir [bilan BAC-06R](transmissions/2026-12-15-H0D-01B-BAC-06R.md).
+
+## Extension Creature (15/12)
+
+- BAC-ANO-01/02 : intégration TM dans Creature PR #8, CI verte ; BAC-06S restant.
+- Association par index détectée aussi dans le code Creature ; remplacée par kind/entryKey dans #8, test simulé d'ordre inversé réussi. Aucune corruption Creature observée attribuée à ce défaut, aucune clôture historique. [transmission Creature / BAC-06S](transmissions/2026-12-15-H0D-01B-creature.md).
