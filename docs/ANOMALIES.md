@@ -114,3 +114,6 @@ La sauvegarde avant correction du stockage contient déjà 0 PV (11 Items). L'é
 
 ### Confirmation NumberField
 Clamp 18→0 démontré au débogueur sur témoin PNJ : max0, maximum calculé undefined, puis source/runtime0. Audit TM #39 : 22 bornes dynamiques potentiellement exposées (20 PJ, 1 PNJ, 1 machine). Correction stockage candidate Equipment #8 815d486d, CI verte, non installée. Protection des bornes et erreurs de calcul ouvertes ; aucune clôture Axx. [diagnostic BAC-06T](transmissions/2026-12-15-H0D-01B-BAC-06T-diagnostic.md).
+
+### Qualification expérimentale des bornes
+Validation de type 15/15, double borne 11/11 en simulation, interception temporaire ciblée d'un PNJ réel : verrouillage signalé par CSB pendant panne simulée puis retour min0/max18 et PV source/runtime12 après dégâts. Pas de validation globale des 22 champs, des bornes capturées au rendu, des sources invalides ou des tableaux dynamiques. Erreurs addScalar et stockage toujours visibles. Aucun correctif permanent des bornes. Voir [diagnostic BAC-06T](transmissions/2026-12-15-H0D-01B-BAC-06T-diagnostic.md).

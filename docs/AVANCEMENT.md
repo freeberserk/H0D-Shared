@@ -1,6 +1,6 @@
 # Avancement H0D V2 — point de reprise
 
-État arrêté au 15 décembre 2026. **H0D-01B en cours. Reprendre au correctif BAC-06T : clamp PV démontré, candidat stockage CI verte, protection des bornes à concevoir**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans les mondes locaux h0d-test et h0d-test-v129, pas des tests sur Forge.
+État arrêté au 15 décembre 2026. **H0D-01B en cours. Reprendre au correctif BAC-06T : clamp PV démontré, candidat stockage CI verte, protection expérimentale qualifiée sur PNJ, intégration permanente à concevoir**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans les mondes locaux h0d-test et h0d-test-v129, pas des tests sur Forge.
 
 ## Statuts et preuves
 
