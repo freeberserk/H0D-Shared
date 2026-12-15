@@ -52,3 +52,7 @@ TM 1.7.47 [#39](https://github.com/freeberserk/H0D-template-manager/pull/39) c39
 ## BAC-06R — actualisation
 
 Sur TM #39 c39646ba et Faction #27 65963920, API et génération générique validées (CSB 6.1.2, Foundry 14.368), Conseil non validé. Nouveau head Faction 42831e73a68d4cbc5b649faf3c6d2dfa1b3ec53a, CI completed; success, non testé en BAC ; TM inchangé. [Transmission](transmissions/2026-12-15-H0D-01B-conseil.md).
+
+## BAC-06R — résultats ciblés définitifs de cette série
+
+TM c39646ba + Faction 65963920 : générique et defaults persistés. TM inchangé + Faction 42831e73 : Maela conforme après F5, doublon 7/7, P0 12/12 dont un Token. Foundry 14.368 / CSB 6.1.2. Non-certification générale, erreurs de génération ouvertes, aucune release. [bilan BAC-06R](transmissions/2026-12-15-H0D-01B-BAC-06R.md).

@@ -67,3 +67,11 @@ Le compteur 116 erreurs au reload n'est pas attribué exhaustivement. Les défau
 
 - BAC-ANO-01/02 : génération générique initiale validée pour slots et persistance (DEF11, PV18), mais erreurs CSB à la création ; pas de clôture globale.
 - BAC-ANO-09 (nouveau suivi) : équipement Conseil mal associé (Bouclier de conseil avec propriétés Kit de garde). Défaut constaté sur Kael ; code par index remplacé par identité kind/entryKey dans Faction #27, head 42831e73a68d4cbc5b649faf3c6d2dfa1b3ec53a. CI completed; success ; BAC restant. Ne pas réparer Kael automatiquement. Voir [transmission](transmissions/2026-12-15-H0D-01B-conseil.md).
+
+## BAC-06R — bilan ciblé du 15/12
+
+- BAC-ANO-09 : correction d'association testée sur Maela au head 42831e73, 6/6 Items conformes, zéro écart après F5 ; doublon refusé 7/7. Correctif candidat validé dans ce périmètre, pas publié ; Kael et fiches historiques non réparés.
+- BAC-ANO-01/02 : persistance des defaults et calculs de DEF validés sur deux créations de test aux SHA respectifs ; erreurs addScalar pendant création restent ouvertes. P0 skip/update/replace 12/12 avec un Token sur dernier head. Pas de clôture globale.
+- Erreur de recette game.scenes.flatMap corrigée par Array.from ; échec avant appel Builder, aucun correctif produit nécessaire.
+
+Voir [bilan BAC-06R](transmissions/2026-12-15-H0D-01B-BAC-06R.md).

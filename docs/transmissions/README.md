@@ -12,6 +12,8 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 
 | 2026-12-15 H0D-01B | [BAC-06R et correctif Conseil](2026-12-15-H0D-01B-conseil.md) | Générique réussi ; Conseil à retester |
 
+| 2026-12-15 H0D-01B | [Bilan BAC-06R](2026-12-15-H0D-01B-BAC-06R.md) | Recette ciblée réussie ; autres consommateurs et anomalies ouverts |
+
 ## Format pour les prochains bilans
 
 Nom : AAAA-MM-JJ-H0D-XX[-suffixe].md. Inclure :
