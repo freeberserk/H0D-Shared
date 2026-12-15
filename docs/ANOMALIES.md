@@ -111,3 +111,6 @@ Creature #8 : arme et deux mutations du serpent conformes, neuf inputs persisté
 
 ### Rectification du diagnostic PV
 La sauvegarde avant correction du stockage contient déjà 0 PV (11 Items). L'écriture du stockage n'est donc pas le déclencheur de cette perte. Lecture locale NumberField.js : fallback max 0 et validation sur mouseleave sans modification volontaire possible ; causalité runtime encore à démontrer. Voir [diagnostic BAC-06T](transmissions/2026-12-15-H0D-01B-BAC-06T-diagnostic.md).
+
+### Confirmation NumberField
+Clamp 18→0 démontré au débogueur sur témoin PNJ : max0, maximum calculé undefined, puis source/runtime0. Audit TM #39 : 22 bornes dynamiques potentiellement exposées (20 PJ, 1 PNJ, 1 machine). Correction stockage candidate Equipment #8 815d486d, CI verte, non installée. Protection des bornes et erreurs de calcul ouvertes ; aucune clôture Axx. [diagnostic BAC-06T](transmissions/2026-12-15-H0D-01B-BAC-06T-diagnostic.md).

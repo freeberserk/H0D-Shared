@@ -80,3 +80,6 @@ Retour TM #39 c39646ba vérifié localement. Equipment 0.2.9 [#8](https://github
 ## BAC-06T — blocage runtime
 
 Equipment #8 89779e19 et TM #39 c39646ba installés sous 14.368 / 6.1.2 ; contrôles ciblés réussis mais perte persistante des PV et stockage ressource absent. Compatibilité générale non validée ; pas de release. [diagnostic BAC-06T](transmissions/2026-12-15-H0D-01B-BAC-06T-diagnostic.md).
+
+### Candidat stockage BAC-06T
+Equipment #8 815d486d59275c3283c03f1c6f8d02389b5d09ee, CI 49583841062 success, non installé ; TM #39 inchangé. Clamp NumberField confirmé sous CSB6.1.2, risque potentiel sur 22 champs audités. Pas de certification générale, release ou migration. [diagnostic BAC-06T](transmissions/2026-12-15-H0D-01B-BAC-06T-diagnostic.md).
