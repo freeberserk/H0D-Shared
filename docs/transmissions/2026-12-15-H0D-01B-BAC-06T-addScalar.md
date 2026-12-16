@@ -66,3 +66,19 @@ Export MJ `BAC-06T-validation-F5.json`, après correction expérimentale enregis
 Comparaison avec `BAC-06T-addScalar-avant-correction.json` : 12/12 IDs identiques, aucune différence sur les propriétés system.props exportées des 12 Items (comparaison JSON structurelle indépendante de l'ordre des clés). Témoin Verrouillage : agrégat0, DEF11, PV12/18, 12 Items, attaques individuelles4. Témoin PV : agrégat0, DEF11, PV0/18, 11 Items ; NumberField : préparation toujours incomplète dans l'export, à traiter séparément (erreur compareText précédemment attestée). Cet export ne prouve pas l'absence de toutes les erreurs console ni l'absence de différence sur des champs non exportés. La formule candidate avait été vérifiée enregistrée avant F5 ; le nouvel export atteste le résultat mais ne réexporte pas sa définition.
 
 **Statut : correction du scénario cible agrégation DEF validée après F5 sur le pilote local uniquement.** Régressions actives/inactives, retour à zéro, restauration, agrégats analogues et autres anomalies à qualifier. Aucune intégration aux templates partagés ni publication, merge, migration ou Forge. H0D-01B et BAC-06T restent ouverts.
+
+## Recette de non-régression DEF — 16/12/2026 : PASS ciblé
+
+Export MJ `BAC-06T-regression-DEF.json` : cinq scénarios successifs sur le seul témoin addScalar (monde local, modification temporaire de l'armure rouge puis restauration) :
+
+| Scénario | Bonus Item | Agrégat | DEF | PV / max | Items |
+| --- | ---: | ---: | ---: | --- | ---: |
+| Active +2 | 2 | 2 | 13 | 12 / 18 | 12 |
+| Inactive | 2 | 0 | 11 | 12 / 18 | 12 |
+| Réactivée | 2 | 2 | 13 | 12 / 18 | 12 |
+| Amélioration à zéro | 0 | 0 | 11 | 12 / 18 | 12 |
+| Restaurée active +2 | 2 | 2 | 13 | 12 / 18 | 12 |
+
+Aucune erreur rapportée par l'export ; restauration fonctionnelle du bonus de test confirmée. PASS 5/5 des résultats attendus, conservation des PV et du nombre d'Items pour chaque scénario. Ce relevé ne certifie pas tous les champs ni les autres Actors pour cette séquence.
+
+Audit statique du corps de l'Actor Créature avant correction (sauvegarde JSON, révision 3034657913) : 15 agrégats `sum(lookup(...))` au total, dont celui DEF corrigé expérimentalement. Les 14 agrégats analogues sont 9 de modules (PV, DEF, attaque, dégâts, initiative, vitesse, Vigueur, Réflexes, Volonté), 2 d'armures (attaque, dégâts), 3 d'inventaire (DEF, attaque, dégâts). Ils constituent des candidats à contrôler, pas 14 bugs établis. Les colonnes de modules lisent des bonus avec condition active ; les armures et objets utilisent notamment des totaux de traits. Prochaine recherche : trace des retours partiels de lookup sur l'ensemble des colonnes, puis qualification par conteneur et tests à bonus non nuls si nécessaire. Examiner ultérieurement le template Machine et les autres agrégats pertinents ; ne pas appliquer un remplacement massif sans preuve. Aucun code partagé, merge, release, migration ou Forge.
