@@ -49,3 +49,20 @@ ${%{const rows=Object.values(entity.getRollData().H0D_Creature_Armures_Container
 ### Règles opérationnelles de suivi (MJ, 16/12)
 
 Les tests dans les mondes locaux dédiés sont autorisés sans demande préalable répétée, avec explication de l'objectif et de l'impact, sauvegarde avant modifications sensibles et preuves. Tenir H0D-Shared à jour aux jalons significatifs (cause identifiée, piste vérifiée, correction validée, blocage ou régression), pas à chaque étape intermédiaire. Priorité : sécuriser Forge. Aucun déploiement Forge, migration, merge ou release fonctionnel sans validation préalable ; H0D-01B reste ouvert.
+
+## Recette ciblée F5 — 16/12/2026 : PASS du défaut d'agrégation DEF
+
+Export MJ `BAC-06T-validation-F5.json`, après correction expérimentale enregistrée sur le seul témoin addScalar et rechargement du monde local :
+
+| Contrôle | Avant correction (F5) | Après correction (F5) |
+| --- | --- | --- |
+| Bonus individuel DEF_Hid/Aff Armure rouge | 2 | 2 |
+| H0D_Creature_Armure_DEF_Total_Calc | 0 | 2 |
+| H0D_Creature_DEF_Total_Calc/Aff | 11 | 13 |
+| Lame courte de fosse, attaque | 6 | 6 |
+| PV actuels / max | 12 / 18 | 12 / 18 |
+| Items embarqués | 12 | 12 |
+
+Comparaison avec `BAC-06T-addScalar-avant-correction.json` : 12/12 IDs identiques, aucune différence sur les propriétés system.props exportées des 12 Items (comparaison JSON structurelle indépendante de l'ordre des clés). Témoin Verrouillage : agrégat0, DEF11, PV12/18, 12 Items, attaques individuelles4. Témoin PV : agrégat0, DEF11, PV0/18, 11 Items ; NumberField : préparation toujours incomplète dans l'export, à traiter séparément (erreur compareText précédemment attestée). Cet export ne prouve pas l'absence de toutes les erreurs console ni l'absence de différence sur des champs non exportés. La formule candidate avait été vérifiée enregistrée avant F5 ; le nouvel export atteste le résultat mais ne réexporte pas sa définition.
+
+**Statut : correction du scénario cible agrégation DEF validée après F5 sur le pilote local uniquement.** Régressions actives/inactives, retour à zéro, restauration, agrégats analogues et autres anomalies à qualifier. Aucune intégration aux templates partagés ni publication, merge, migration ou Forge. H0D-01B et BAC-06T restent ouverts.
