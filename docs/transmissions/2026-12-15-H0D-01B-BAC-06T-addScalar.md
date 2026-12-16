@@ -165,3 +165,13 @@ Le périmètre validé concerne uniquement le planificateur appliqué aux armure
 Ce contrôle qualifie les fichiers échantillonnés au moment de la mesure. Il ne prouve ni l'identité intégrale des répertoires, ni la version utilisée pour chaque essai passé, ni la synchronisation des acteurs. Les cinq fiches contrôlées restent en révision 3034657910 (v1.28), le JSON candidat v1.29 porte 3034657913.
 
 **Champ DD.** Même définition sur les cinq fiches. Chez Eron et Sang-neuf Rouge — 3, `H0D_Creature_DD_Capacites` est absent en source et en mémoire. La menace est bien disponible (4 et 2) et le DD conseillé vaut 16 et 13. Le DD effectif est absent. Les trois autres fiches portent la chaîne `"0"`, valeur par défaut du composant, et le DD utilisé vaut 13 pour la menace 2. La formule v1.29 conserve cette dépendance. Prévoir un essai isolé en mémoire qui initialise seulement les entrées absentes et vérifie aussi la priorité d'un DD personnalisé. Aucune valeur historique déduite ou écrite. Les deux PR restent en brouillon, aucun changement fonctionnel ou déploiement.
+
+## DD effectif validé sur copies v1.28 et v1.29 — 16/12/2026
+
+**71 contrôles sur 71 réussis** sur cinq fiches du monde local, Foundry 14.368 et CSB 6.1.2. Export MJ `BAC-06T-resultats-DD-v129.json`. Le plan des deux modèles d’équipement est identique dans les quatre groupes. Le test compare la structure actuelle et celle de la PR #41, avec et sans initialisation du DD sur des copies en mémoire.
+
+- Sur les deux versions, Eron et Sang-neuf Rouge — 3 restent sans DD effectif tant que la clé `H0D_Creature_DD_Capacites` manque. Ajouter la valeur par défaut `"0"` uniquement si la clé est absente rétablit respectivement les DD 16 et 13. La structure v1.29 seule ne suffit donc pas sur ces copies.
+- Les trois autres fiches gardent leur DD 13. Une copie supplémentaire v1.29 avec un DD personnalisé de 17 conserve cette priorité. Aucun calcul manquant relevé après initialisation dans les groupes B et D.
+- PV, DEF et identifiants d’inventaire conformes aux contrôles. Les cinq sources et le nombre d’acteurs restent inchangés.
+
+**Reprise** — Vérifier ensuite la persistance après rechargement sur doublons locaux sauvegardés. La synchronisation réelle, le traitement des sommes partielles de DEF et la validation complète des PR restent ouverts. Aucune migration des originaux ni intervention sur Forge.
