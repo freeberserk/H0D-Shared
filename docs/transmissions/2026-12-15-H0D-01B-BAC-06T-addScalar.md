@@ -119,3 +119,21 @@ Contrôle suivant en lecture seule sur les fiches et leurs témoins comparables.
 **Essai du planificateur de la PR.** Exécution sous Node 24.24.0 de `scripts/h0d-equipment-defaults.js` et du modèle `data/templates/H0D_Armure-v2.0.json` à 4696063efba790c92aaeda746d8b74439fbd2cfe sur les 17 jeux de propriétés source. Script identique à celui de TM #39, c39646baf7c592b8dc9544c348ef5934c9363bf6. Neuf ajouts proposés sur chacune des sept pièces concernées (63 au total), aucun sur les dix autres. Propriétés source intactes, toutes les valeurs existantes préservées, aucun ajout au second passage. Aucun document Foundry modifié. Le recalcul CSB après initialisation des quatre fiches reste à démontrer sur copies isolées. Aucun traitement automatique des données historiques.
 
 **État des candidats.** TM #41 et Equipment #8 restent en brouillon, contrôles GitHub réussis aux SHA précédemment relevés. Le template Créature de TM #41 porte toujours la somme lookup sans la protection testée sur addScalar. Equipment #8 consomme le planificateur pour la génération, sans réparation de l'existant. Distinguer validation de la création, intégration du correctif d'agrégation et recette des fiches historiques. Aucun merge, déploiement Forge ou migration.
+
+## Recette CSB des valeurs initiales d'armure — 16/12/2026
+
+**PASS ciblé sur cinq fiches, 30 contrôles réussis sur 30.** Test comparatif du MJ sur des copies en mémoire dans h0d-test-pv-pilot, Foundry 14.368 / CSB 6.1.2. Sources locales `BAC-06T-resultats-armures.json` et `localhost-1797459190729.log`. Empreinte SHA-256 du texte normalisé de planEquipmentImprovementDefaults conforme à la fonction commune aux PR TM #39 et #41 (1adaa348c535967bc7ce8e7f98b423776e193b1d5db05f1fef15a7188e6d9df3). Ce contrôle ne certifie pas tous les fichiers du module installé. Fiches Créature de révision 3034657910, armures 937103928.
+
+| Fiche | DEF sans ajout | DEF avec plan | PV conservés | Ajouts sur la copie |
+| --- | --- | --- | --- | --- |
+| Eron des Racines | indisponible | 15 | 22/31 | 9 |
+| Sang-neuf Rouge | indisponible | 11 | 13/18 | 18 |
+| Sang-neuf Rouge — 2 | indisponible | 11 | 7/18 | 18 |
+| Sang-neuf Rouge — 3 | indisponible | 11 | 18/18 | 18 |
+| Sang-neuf Rouge — 4 | 11 | 11 | 18/18 | 0 |
+
+Les 63 entrées ajoutées sur sept pièces rétablissent la DEF dès la construction, résultat maintenu après prepareData. DEF calculée et affichée cohérentes. Aucun ajout sur les deux pièces du témoin ni lors d'un deuxième passage du planificateur. Nombre d'Items conservé, cinq sources Actor inchangées et nombre d'Actors stable. Aucune réparation persistante, aucune validation de migration ou de redémarrage par ce test.
+
+**Limites.** Lors du second passage explicite sur les copies avec plan, le journal indique encore 7, 12, 9 et 10 propriétés non calculées respectivement pour les quatre premières fiches (L6953, 8489, 9857, 11585). Les erreurs détaillées de ces passages concernent le champ Arme_Attaque_Aff. Les listes de propriétés restent repliées et ne permettent pas d'attribuer toutes les anomalies à une même cause. Comparer les copies préparées pour les seules armures avec des copies préparées pour les deux modèles pris en charge par le planificateur. Au démarrage, le journal identifie aussi explicitement les échecs de préparation de NumberField et Sang-neuf Rouge — 5 (L113 et 4391), avec le filtre de Batterie vide.
+
+Le périmètre validé concerne uniquement le planificateur appliqué aux armures des cinq fiches. Le correctif séparé d'agrégation DEF après F5 reste à intégrer au candidat Créature. BAC-06T et H0D-01B ouverts, aucun merge, aucune migration, aucun déploiement Forge.
