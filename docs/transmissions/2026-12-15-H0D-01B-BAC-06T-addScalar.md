@@ -92,3 +92,11 @@ Le journal local `BAC-06T-agregats-partiels(2).log` contient 4 773 lignes. Le lo
 **Calculs résiduels.** Neuf avertissements de propriétés non calculées concernent huit identifiants distincts, dont le Rat pâle contaminé en contexte Actor puis Token. Sont aussi concernés Brok, Eron des Racines, trois Sang-neuf Rouge, le Serpent à venin rouge et le Module de refroidissement. Distinguer les calculs encore manquants en sortie de boucle des erreurs transitoires. Les clés des listes repliées ne figurent pas dans l'export. Le message général de fin de calcul de TemplateSystem.js L310 est inconditionnel.
 
 Suivi documentaire uniquement. BAC-06T reste ouvert, aucun changement de code partagé ou déploiement Forge.
+
+## Périmètre du défaut de stockage — 16/12/2026
+
+L'export local `BAC-06T-audit-stockage.json` recense huit Items du modèle Ressource `H0DResTpl0000001` parmi les acteurs du monde et le répertoire des objets. Sur sept piles embarquées de Batterie vide (quantité 5 chacune), cinq portent PJ en source et en mémoire. Deux n'ont pas de clé `H0D_Stockage` en source et aucune valeur en mémoire, chez le témoin NumberField et chez Sang-neuf Rouge — 5. La seconde occurrence établit que le défaut de données dépasse le témoin expérimental. Le journal précédent identifie explicitement l'échec de préparation de NumberField. Il ne permet pas d'attribuer avec certitude le second message compareText à Sang-neuf Rouge — 5.
+
+La Lentille optique intacte (quantité 1, répertoire du monde) n'a pas non plus de stockage renseigné. Aucun impact sur un acteur n'est établi pour cet objet. Sur les piles du témoin addScalar, la définition du champ propose PJ par défaut et Monture comme autre choix. Cela ne permet pas de reconstituer le porteur historique des deux piles concernées.
+
+Le corps de la fiche Créature du témoin addScalar utilise aussi H0D_Stockage pour filtrer armes, armures, munitions et inventaire. Priorité au contrôle en lecture seule des Items embarqués correspondant aux filtres des acteurs. Périmètre hors Forge, hors compendiums et hors acteurs synthétiques de scène. Aucune réaffectation, migration ou modification fonctionnelle.
