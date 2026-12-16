@@ -154,3 +154,14 @@ Le périmètre validé concerne uniquement le planificateur appliqué aux armure
 - Les 36 propriétés redevenues disponibles se répartissent en 12 occurrences de chacun des champs Arme_Attaque_Aff, Amelioration_Attaque_Total et Amelioration_Degats_Total. Les 15 lignes attendues du second modèle sont renseignées. Les cinq fiches conservent leurs PV, la DEF attendue et les identifiants d'inventaire. Sources des cinq acteurs et nombre d'acteurs inchangés.
 - 28/30 contrôles valides. Seul le contrôle global de disponibilité de toutes les valeurs échoue deux fois. La même propriété acteur `H0D_Creature_DD_Effectif_Aff` manque en A et en B chez Eron et Sang-neuf — 3. La formule v1.28 dépend de DD_Capacites et Menace, à vérifier sur les sources locales avant tout traitement. Le relevé recense des valeurs absentes après préparation, pas la totalité des erreurs console.
 - Portée limitée aux copies en mémoire. La persistance, les livraisons par Equipment #8, les deux erreurs de stockage et la correction séparée de la somme DEF dans le candidat #41 restent à distinguer. Aucune migration historique, intégration fonctionnelle ou publication Forge.
+
+## Concordance des candidats et diagnostic DD — 16/12/2026
+
+**PASS des dix fichiers contrôlés.** Export MJ `BAC-06T-controle-PR-DD.json`, monde local h0d-test-pv-pilot, Foundry 14.368 / CSB 6.1.2. Les deux modules sont actifs. Les SHA-256 des fichiers servis par Foundry correspondent aux références GitHub après normalisation CRLF vers LF. Les dix fichiers présentent des fins de ligne normalisées.
+
+- Template Manager #41, 4696063efba790c92aaeda746d8b74439fbd2cfe, 8/8. Manifeste, scripts principaux Template Manager et Level Up, planificateur, registre JSON, modèles Créature v1.29, Armure v2.0 et Arme v3.0.
+- Equipment Builder #8, 815d486d59275c3283c03f1c6f8d02389b5d09ee, 2/2. Manifeste et script principal.
+
+Ce contrôle qualifie les fichiers échantillonnés au moment de la mesure. Il ne prouve ni l'identité intégrale des répertoires, ni la version utilisée pour chaque essai passé, ni la synchronisation des acteurs. Les cinq fiches contrôlées restent en révision 3034657910 (v1.28), le JSON candidat v1.29 porte 3034657913.
+
+**Champ DD.** Même définition sur les cinq fiches. Chez Eron et Sang-neuf Rouge — 3, `H0D_Creature_DD_Capacites` est absent en source et en mémoire. La menace est bien disponible (4 et 2) et le DD conseillé vaut 16 et 13. Le DD effectif est absent. Les trois autres fiches portent la chaîne `"0"`, valeur par défaut du composant, et le DD utilisé vaut 13 pour la menace 2. La formule v1.29 conserve cette dépendance. Prévoir un essai isolé en mémoire qui initialise seulement les entrées absentes et vérifie aussi la priorité d'un DD personnalisé. Aucune valeur historique déduite ou écrite. Les deux PR restent en brouillon, aucun changement fonctionnel ou déploiement.
