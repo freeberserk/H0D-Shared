@@ -137,3 +137,20 @@ Les 63 entrées ajoutées sur sept pièces rétablissent la DEF dès la construc
 **Limites.** Lors du second passage explicite sur les copies avec plan, le journal indique encore 7, 12, 9 et 10 propriétés non calculées respectivement pour les quatre premières fiches (L6953, 8489, 9857, 11585). Les erreurs détaillées de ces passages concernent le champ Arme_Attaque_Aff. Les listes de propriétés restent repliées et ne permettent pas d'attribuer toutes les anomalies à une même cause. Comparer les copies préparées pour les seules armures avec des copies préparées pour les deux modèles pris en charge par le planificateur. Au démarrage, le journal identifie aussi explicitement les échecs de préparation de NumberField et Sang-neuf Rouge — 5 (L113 et 4391), avec le filtre de Batterie vide.
 
 Le périmètre validé concerne uniquement le planificateur appliqué aux armures des cinq fiches. Le correctif séparé d'agrégation DEF après F5 reste à intégrer au candidat Créature. BAC-06T et H0D-01B ouverts, aucun merge, aucune migration, aucun déploiement Forge.
+
+## Recette comparative des deux modèles — 16/12/2026
+
+**PASS ciblé pour l'initialisation des équipements sur les cinq copies. Deux contrôles globaux restent en échec.** Source MJ `BAC-06T-resultats-deux-modeles.json` dans le monde local h0d-test-pv-pilot, Foundry 14.368 / CSB 6.1.2. Fonction conforme à l'empreinte attendue de planEquipmentImprovementDefaults commune à TM #39 et #41. Révisions des fiches 3034657910, Armure 937103928 et Arme 2945523117.
+
+| Fiche | Propriétés absentes A (Armure seule) | Propriétés absentes B (deux modèles) | DEF B | PV B |
+| --- | ---: | ---: | ---: | ---: |
+| Eron des Racines | 7 | 1 | 15 | 22/31 |
+| Sang-neuf Rouge | 12 | 0 | 11 | 13/18 |
+| Sang-neuf Rouge — 2 | 9 | 0 | 11 | 7/18 |
+| Sang-neuf Rouge — 3 | 10 | 1 | 11 | 18/18 |
+| Sang-neuf Rouge — 4 | 0 | 0 | 11 | 18/18 |
+
+- Plan B sur 24 équipements des deux modèles. 63 entrées ajoutées à 7 armures et 108 à 12 autres équipements, soit 171 entrées sur 19 pièces. Aucun ajout pour les cinq pièces du témoin — 4. Aucune valeur existante écrasée par le plan. Deuxième passage sans nouvel ajout.
+- Les 36 propriétés redevenues disponibles se répartissent en 12 occurrences de chacun des champs Arme_Attaque_Aff, Amelioration_Attaque_Total et Amelioration_Degats_Total. Les 15 lignes attendues du second modèle sont renseignées. Les cinq fiches conservent leurs PV, la DEF attendue et les identifiants d'inventaire. Sources des cinq acteurs et nombre d'acteurs inchangés.
+- 28/30 contrôles valides. Seul le contrôle global de disponibilité de toutes les valeurs échoue deux fois. La même propriété acteur `H0D_Creature_DD_Effectif_Aff` manque en A et en B chez Eron et Sang-neuf — 3. La formule v1.28 dépend de DD_Capacites et Menace, à vérifier sur les sources locales avant tout traitement. Le relevé recense des valeurs absentes après préparation, pas la totalité des erreurs console.
+- Portée limitée aux copies en mémoire. La persistance, les livraisons par Equipment #8, les deux erreurs de stockage et la correction séparée de la somme DEF dans le candidat #41 restent à distinguer. Aucune migration historique, intégration fonctionnelle ou publication Forge.
