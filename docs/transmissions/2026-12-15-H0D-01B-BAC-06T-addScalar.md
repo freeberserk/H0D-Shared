@@ -211,3 +211,22 @@ Ce contrôle qualifie les fichiers échantillonnés au moment de la mesure. Il n
 | Ordre inversé | 11 | 13 | 13 |
 
 **Proposition isolée** — [TM #42](https://github.com/freeberserk/H0D-template-manager/pull/42), brouillon vers la branche de #41, tête `3ec10529da555a5f1dac9d9249d63b7e176f4836`. Le modèle diffère seulement par la formule ciblée et sa révision interne 3034657914. Test statique adapté. Vérifications locales réussies sur les 146 composants, 21 jets, registre, 18 tests Node et sept cas isolés de la garde. Le workflow du dépôt cible les PR vers main. Aucun résultat CI pour #42 à ce stade. La validation 5/5 concerne la formule isolée et doit être complétée par la recette du JSON complet. Aucune fusion, modification des branches de #41 ou #8, migration, publication ou intervention sur Forge.
+
+## Modèle complet de TM #42 validé en mémoire — 18/12/2026
+
+**PASS ciblé sur copies** — `BAC-06T-PR42.json`, h0d-test-pv-pilot, Foundry 14.368 et CSB 6.1.2. Le JSON Créature v1.29, révision 3034657914, a été reconstruit en mémoire depuis #41. SHA-256 normalisé `89629f6e704e9310962d8d0c87de86ee7e40ef961ab521dbda1fb76a85df76f7` conforme au fichier de la [PR #42](https://github.com/freeberserk/H0D-template-manager/pull/42) au commit `3ec10529da555a5f1dac9d9249d63b7e176f4836`. Les dix fichiers contrôlés de TM #41 et Equipment #8 restent conformes.
+
+| Scénario | DEF initiale #41 | DEF initiale #42 | DEF au second passage des deux |
+| --- | ---: | ---: | ---: |
+| Bonus +2 | 11 | 13 | 13 |
+| Désactivé | 11 | 11 | 11 |
+| Bonus nul | 11 | 11 | 11 |
+| Bonus +2 et +1 | 11 | 14 | 14 |
+| Ordre inversé | 11 | 13 | 13 |
+| Sans armure | 11 | 11 | 11 |
+
+- #42 réussit 6/6 à la construction et après préparation, contre 3/6 pour #41 sur les deux passages exigés. Le témoin reste à 12/18 PV. Le retrait simulé des quatre armures laisse les huit autres objets.
+- 5/5 doublons conformes. 4/4 variantes de stockage sur NumberField et Sang-neuf Rouge — 5. Chaque variante conserve 0/18 PV, DEF 11, DD 13, onze objets et cinq batteries. Aucun porteur historique déduit. Les treize sources contrôlées restent inchangées et la liste des acteurs est stable.
+- Hors lot, 15 calculs manquent sur quatre documents du monde. Brok (6) et Rat pâle contaminé (6 sur 7) ont chacun deux armes avec totaux d'amélioration attaque/dégâts et affichage d'attaque absents. Rat et Serpent à venin rouge ont chacun un libellé de niveau/statut indisponible. Le Module de refroidissement a une charge totale indisponible. Les entrées responsables restent à vérifier, de même que le cas du token du Rat. Ne pas compter les quatre documents comme des régressions attribuées à #42.
+
+Le test de #42 porte sur des copies temporaires, sans installation persistante de cette révision. La synchronisation, le rendu et les livraisons réelles restent distincts de ce résultat. Les PR sont en brouillon. Aucune fusion, migration ou publication sur Forge.
