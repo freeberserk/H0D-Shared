@@ -175,3 +175,19 @@ Ce contrôle qualifie les fichiers échantillonnés au moment de la mesure. Il n
 - PV, DEF et identifiants d’inventaire conformes aux contrôles. Les cinq sources et le nombre d’acteurs restent inchangés.
 
 **Reprise** — Vérifier ensuite la persistance après rechargement sur doublons locaux sauvegardés. La synchronisation réelle, le traitement des sommes partielles de DEF et la validation complète des PR restent ouverts. Aucune migration des originaux ni intervention sur Forge.
+
+## Persistance après F5 sur cinq doublons v1.29 — 18/12/2026
+
+**PASS ciblé** dans h0d-test-pv-pilot, Foundry 14.368 et CSB 6.1.2. Export MJ `BAC-06T-persistance-F5.json`, phase lecture après rechargement. Les dix fichiers contrôlés concordent avec TM #41 (4696063e) et Equipment #8 (815d486d) après normalisation des fins de ligne.
+
+| Doublon | PV | DEF | DD utilisé | Objets | Ajouts équipement | DD initialisé |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| Eron des Racines | 22/31 | 15 | 16 | 5 | 27 | oui |
+| Sang-neuf Rouge | 13/18 | 11 | 13 | 6 | 54 | non |
+| Sang-neuf Rouge — 2 | 7/18 | 11 | 13 | 5 | 45 | non |
+| Sang-neuf Rouge — 3 | 18/18 | 11 | 13 | 5 | 45 | oui |
+| Sang-neuf Rouge — 4 | 18/18 | 11 | 13 | 5 | 0 | non |
+
+- 50/50 contrôles à la création et 60/60 après F5, dont les comparaisons des signatures de données et des mesures. Les 171 ajouts du plan et les deux entrées DD sont conservés. Aucun calcul manquant relevé sur ce périmètre. Les cinq sources sont inchangées et seuls les cinq doublons attendus s'ajoutent à la liste des acteurs.
+- Le journal transmis reprend le script saisi et une promesse en attente. Il ne couvre pas les messages de démarrage. La recette porte sur des copies préparées avant création. Elle ne qualifie ni la synchronisation en place, ni les livraisons du Builder, ni la migration historique.
+- Suite prévue sur le pilote local, contrôle après arrêt complet, isolation des deux batteries sans stockage et vérification de la somme DEF avec contributions différées. Ne pas déduire le porteur historique du défaut du modèle. BAC-06T reste ouvert. Aucune intervention sur Forge.
