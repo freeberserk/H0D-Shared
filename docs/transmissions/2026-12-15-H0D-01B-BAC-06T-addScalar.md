@@ -191,3 +191,23 @@ Ce contrôle qualifie les fichiers échantillonnés au moment de la mesure. Il n
 - 50/50 contrôles à la création et 60/60 après F5, dont les comparaisons des signatures de données et des mesures. Les 171 ajouts du plan et les deux entrées DD sont conservés. Aucun calcul manquant relevé sur ce périmètre. Les cinq sources sont inchangées et seuls les cinq doublons attendus s'ajoutent à la liste des acteurs.
 - Le journal transmis reprend le script saisi et une promesse en attente. Il ne couvre pas les messages de démarrage. La recette porte sur des copies préparées avant création. Elle ne qualifie ni la synchronisation en place, ni les livraisons du Builder, ni la migration historique.
 - Suite prévue sur le pilote local, contrôle après arrêt complet, isolation des deux batteries sans stockage et vérification de la somme DEF avec contributions différées. Ne pas déduire le porteur historique du défaut du modèle. BAC-06T reste ouvert. Aucune intervention sur Forge.
+
+## Relecture des doublons, stockage et erreur de DEF au premier calcul — 18/12/2026
+
+**Sources** — `BAC-06T-relecture-stockage-DEF.json` et journal de démarrage `localhost-1797617515954.log`, 5 760 lignes. Pilote local uniquement, Foundry 14.368 / CSB 6.1.2. Les dix empreintes contrôlées correspondent à TM #41 (4696063e) et Equipment #8 (815d486d).
+
+**Persistance confirmée à la relecture.** Les cinq doublons F5 passent 30 contrôles sur 30. Le journal rapporte trois boucles de calcul complètes sur chacun (lignes 3994 à 4844). Aucun des 13 documents sources comparés n'a changé pendant l'essai. La liste des acteurs est stable. Des calculs restent incomplets sur les originaux d'Eron et des trois premiers Sang-neuf, ainsi que sur Brok, Rat pâle contaminé, Serpent à venin rouge et Module de refroidissement. À qualifier séparément.
+
+**Stockage manquant isolé sur deux acteurs.** Les erreurs compareText du filtre de Batterie vide précèdent les échecs de préparation de NumberField (lignes 50, 60 et 113) et Sang-neuf Rouge — 5 (3681, 3691 et 3744). Chacune des quatre variantes temporaires (deux fiches × PJ ou Monture) rétablit PV 0/18, DEF 11 et DD 13. Onze objets conservés par fiche, pile de cinq batteries incluse. Seul PJ fait apparaître la pile dans le tableau PJ. Le zéro des PV actuels est conservé. Aucune affectation historique déduite ni enregistrée. L'essai n'évalue pas une livraison réelle du Builder.
+
+**Régression reproduite dans la formule de TM #41.** Sur des copies du témoin addScalar, la DEF se corrige au second passage. Un contrôle limité à ce second passage masquerait le défaut.
+
+| Cas | #41 à la construction | #41 au second passage | Formule avec attente aux deux passages |
+| --- | ---: | ---: | ---: |
+| Bonus +2 | 11 | 13 | 13 |
+| Désactivé | 11 | 11 | 11 |
+| Bonus nul | 11 | 11 | 11 |
+| Bonus +2 et +1 | 11 | 14 | 14 |
+| Ordre inversé | 11 | 13 | 13 |
+
+**Proposition isolée** — [TM #42](https://github.com/freeberserk/H0D-template-manager/pull/42), brouillon vers la branche de #41, tête `3ec10529da555a5f1dac9d9249d63b7e176f4836`. Le modèle diffère seulement par la formule ciblée et sa révision interne 3034657914. Test statique adapté. Vérifications locales réussies sur les 146 composants, 21 jets, registre, 18 tests Node et sept cas isolés de la garde. Le workflow du dépôt cible les PR vers main. Aucun résultat CI pour #42 à ce stade. La validation 5/5 concerne la formule isolée et doit être complétée par la recette du JSON complet. Aucune fusion, modification des branches de #41 ou #8, migration, publication ou intervention sur Forge.
