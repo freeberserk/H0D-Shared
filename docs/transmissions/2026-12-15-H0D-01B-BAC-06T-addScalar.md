@@ -230,3 +230,16 @@ Ce contrôle qualifie les fichiers échantillonnés au moment de la mesure. Il n
 - Hors lot, 15 calculs manquent sur quatre documents du monde. Brok (6) et Rat pâle contaminé (6 sur 7) ont chacun deux armes avec totaux d'amélioration attaque/dégâts et affichage d'attaque absents. Rat et Serpent à venin rouge ont chacun un libellé de niveau/statut indisponible. Le Module de refroidissement a une charge totale indisponible. Les entrées responsables restent à vérifier, de même que le cas du token du Rat. Ne pas compter les quatre documents comme des régressions attribuées à #42.
 
 Le test de #42 porte sur des copies temporaires, sans installation persistante de cette révision. La synchronisation, le rendu et les livraisons réelles restent distincts de ce résultat. Les PR sont en brouillon. Aucune fusion, migration ou publication sur Forge.
+
+## Diagnostic des 15 calculs résiduels et du token du Rat — 21/12/2026
+
+**Décision MJ** — Résoudre les problèmes sur le serveur local, puis vérifier le serveur de test Forge. Le serveur de jeu vient en dernier avec contrôle des sauvegardes, restauration et reprise après incident. Les anomalies locales restent dans le périmètre.
+
+Export MJ `BAC-06T-hors-lot.json`, pilote local Foundry 14.368 / CSB 6.1.2. Cinq sources contrôlées sans modification. Les essais suivants ont eu lieu sur copies temporaires.
+
+- **12 calculs d'équipement** — Le plan ajoute 36 valeurs d'améliorations absentes sur quatre équipements. Brok passe de 6 calculs indisponibles à 0, le Rat de 7 à 1. Résultats identiques avec la fiche actuelle et la structure de TM #42. PV, maximum, DEF, DD et nombre d'objets stables.
+- **Écart de classement** — Le tablier de Brok utilise localement le modèle Arme et affiche une attaque de 6 après initialisation. La définition `tablier-plaques-forgeron-brok` dans le catalogue GitHub des équipements du conseil est une armure inactive avec bonus de DEF 3. La disparition des erreurs ne valide donc pas la classification. Vérifier la définition installée et identifier tout réglage propre à la fiche avant correction.
+- **Deux libellés de profil** — Rat et Serpent sont de type Creature, sans statut ni niveau de PNJ, avec menace 1 et 2. Un libellé limité à la menace résout les deux calculs sur copies. Le token non lié du Rat a lui aussi sept calculs absents et 3/5 PV. Il est compté séparément. Tester une formule conditionnelle commune avec le profil complet de Brok comme témoin.
+- **Une charge totale** — Quantité 1, charge unitaire absente sur le Module de refroidissement. La valeur par défaut du composant donne 0 sur copie. La référence `module-de-refroidissement` du catalogue GitHub consulté ne précise pas cette charge. Sa valeur métier reste à établir. Vérifier la chaîne de génération et de livraison.
+
+Le stockage des deux piles de batteries reste à arbitrer. Aucun changement de données, fusion, publication ou déploiement. BAC-06T reste ouvert.
