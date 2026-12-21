@@ -243,3 +243,15 @@ Export MJ `BAC-06T-hors-lot.json`, pilote local Foundry 14.368 / CSB 6.1.2. Cinq
 - **Une charge totale** — Quantité 1, charge unitaire absente sur le Module de refroidissement. La valeur par défaut du composant donne 0 sur copie. La référence `module-de-refroidissement` du catalogue GitHub consulté ne précise pas cette charge. Sa valeur métier reste à établir. Vérifier la chaîne de génération et de livraison.
 
 Le stockage des deux piles de batteries reste à arbitrer. Aucun changement de données, fusion, publication ou déploiement. BAC-06T reste ouvert.
+
+## Profils de créature et de PNJ sur le pilote local — 21/12/2026
+
+**Résultat sur copies** — L’export MJ `BAC-06T-profils.json` confirme 24 contrôles sur 24, avec Foundry 14.368 et CSB 6.1.2. Les dix fichiers contrôlés concordent avec TM #41 et Equipment Builder #8. Sur la base reconstruite de #42 et avec les emplacements d’amélioration vides complétés sur copies, le libellé conditionnel supprime le dernier calcul manquant du Rat, de sa copie issue du token non lié et du Serpent. Brok conserve son statut héroïque, son niveau 4 et sa menace 4. Les deux passages conservent PV, DEF, DD et inventaire. Les cinq sources contrôlées restent identiques.
+
+La [PR TM #43](https://github.com/freeberserk/H0D-template-manager/pull/43) est en brouillon sur #42. La formule testée et sept cas de sélection du libellé y sont isolés. Le test du libellé seul ne valide pas encore la révision complète 3034657915, sa synchronisation ni sa persistance.
+
+**Catalogue local 0.1.37** — Le tablier du forgeron est défini comme armure inactive de bonus DEF 3. L’exemplaire de Brok utilise un modèle Arme sans clé catalogue identifiée. La définition du module de refroidissement ne précise pas la charge unitaire. Aucun reclassement ni valeur de charge déduite. Le stockage des batteries reste ouvert.
+
+**Nouvelle piste** — Health Estimate signale des PV indéfinis pour le Watcher standard et le Rat pâle contaminé. Le Rat issu du token présente pourtant 3/5 PV. Comparer les propriétés calculées des tokens, la barre de santé et le chemin configuré dans l’extension avant de modifier un réglage commun. Ce journal ne démontre aucune perte de PV.
+
+BAC-06T reste ouvert en local. Aucune fusion ni intervention sur Forge.
