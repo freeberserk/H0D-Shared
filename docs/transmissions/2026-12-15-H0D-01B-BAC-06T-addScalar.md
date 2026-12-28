@@ -306,3 +306,19 @@ Sur les 21 pièces des quatre originaux présents, chaque jeu de propriétés co
 Le second Eron est le témoin de persistance `[BAC-06T F5]`, exclu du décompte des originaux. Son DD 16 est calculé. Les quatre simulations menées à terme, témoin inclus, sont stables et préservent les propriétés de l’acteur, ses PV et la taille de l’inventaire. Les cinq sources sont inchangées. Le JSON ne permet pas de vérifier les erreurs transitoires de console.
 
 **Suite locale** — Tester sur trois témoins distincts la réaffectation des données existantes par correspondance unique, l’initialisation des entrées d’amélioration manquantes et la valeur par défaut du DD uniquement si absente chez Eron. Contrôler la persistance après rechargement. Ni migration des originaux, ni validation complète du parcours de création du générateur, ni feu vert Forge.
+
+## Persistance du Conseil après F5 — 28/12/2026
+
+**Jalon validé sur trois témoins persistants du pilote local.** L’export MJ `BAC-06T-Conseil-F5.json` confirme 30 contrôles sur 30 après rechargement de Foundry 14.368 / CSB 6.1.2. Les dix réaffectations ont tenu, les trois originaux ont conservé leurs empreintes et la liste du monde ne présente que les ajouts attendus. Aucun calcul manquant au relevé final.
+
+| Témoin | Réaffectations | PV | DEF | DD effectif |
+|---|---:|---:|---:|---:|
+| Brok | 3 | 32/46 | 15 | 16 |
+| Eron des Racines | 3 | 22/31 | 15 | 16 |
+| Kael | 4 | 38/38 | 17 | 16 |
+
+Le tablier de Brok fournit à lui seul +3. Kael bénéficie de +3 et +1. Seule la copie d’Eron a reçu la valeur par défaut du champ DD absent. Les deux fichiers contrôlés de Faction Builder (script principal et Conseil) concordent avec la [PR #27](https://github.com/freeberserk/h0d-faction-builder/pull/27) au commit `42831e73`. Les témoins utilisent la structure reconstruite de TM #43. Le test a créé les témoins directement à partir de copies, sans appeler le parcours de création du Conseil.
+
+**Maela, lecture seule.** La référence canonique `fleches-renforcees` donne un nom finissant par « ×10 » et une quantité de catalogue de 10. Les paramètres du Conseil imposent 20, et la fiche en contient effectivement 20, sans écart sur les propriétés comparées. L’ancien contrôle du nom était trop strict. Distinguer identité, libellé et quantité effective. Ne pas doubler ni réduire la pile.
+
+Le JSON ne permet pas de trancher sur les éventuelles erreurs transitoires du journal. Prochaine vérification sur un conseiller absent via le générateur installé, avec relecture des objets par clé. Aucune migration des originaux, fusion ou livraison Forge.
