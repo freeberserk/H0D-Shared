@@ -31,7 +31,7 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 | Date / chantier | Document | Limite |
 |---|---|---|
 | 2026-12-28 H0D-01B | [BAC-06T, persistance du Conseil](2026-12-28-H0D-01B-BAC-06T-conseil.md) | 30/30 sur trois témoins locaux. Création de Tarek à vérifier. Forge en attente. |
-| 2026-12-28 H0D-01B | [BAC-06T, création de Tarek](2026-12-28-H0D-01B-BAC-06T-tarek.md) | 6/6 équipements après F5, DD absent, PR #28 en brouillon. |
+| 2026-12-28 H0D-01B | [BAC-06T, création de Tarek](2026-12-28-H0D-01B-BAC-06T-tarek.md) | 6/6 équipements après F5 avec #27. DD sur copies 18/18. Création avec #28 et journal à vérifier. |
 
 ## Format pour les prochains bilans
 

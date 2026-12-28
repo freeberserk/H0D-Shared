@@ -2,9 +2,9 @@
 
 **28 décembre 2026 — H0D-01B et BAC-06T restent ouverts sur le pilote local.** [Jalon Conseil du 28 décembre](transmissions/2026-12-28-H0D-01B-BAC-06T-conseil.md). Les trois témoins du Conseil passent 30 contrôles sur 30 après F5. Les dix réaffectations persistent sur ces copies. Les trois originaux restent inchangés.
 
-**Création de Tarek effectuée sur le pilote.** [Bilan Tarek](transmissions/2026-12-28-H0D-01B-BAC-06T-tarek.md). Les six équipements sont correctement associés après F5 avec Faction #27. Le DD effectif reste absent et six erreurs addScalar sont visibles pendant la préparation. La [PR Faction #28](https://github.com/freeberserk/h0d-faction-builder/pull/28) propose une initialisation ciblée du DD pour les nouvelles fiches du Conseil. Les tests GitHub passent. Le contrôle dans Foundry reste à faire.
+**DD de Tarek reproduit et corrigé sur copies temporaires.** [Bilan Tarek](transmissions/2026-12-28-H0D-01B-BAC-06T-tarek.md). Avec Faction #27, six équipements corrects après F5, DD absent et six erreurs `addScalar` au rechargement. La fonction de la [PR Faction #28](https://github.com/freeberserk/h0d-faction-builder/pull/28) passe les 18 contrôles locaux sur copies. Le DD conseillé est utilisé par défaut et le DD explicite est conservé. La fiche initiale reste inchangée.
 
-**Reprise immédiate** — Tester le DD sur des copies temporaires du Tarek existant, sans recréer la fiche. Distinguer une entrée absente d’une valeur fournie. Traiter séparément les erreurs transitoires des deux armes et des deux protections.
+**Reprise immédiate** — Vérifier la création d’un conseiller absent avec Faction #28 sur le pilote sauvegardé, puis la persistance après F5. Examiner le journal complet pour distinguer les erreurs de préparation des résultats finaux.
 
 **Forge Test en attente.** Terminer les contrôles locaux, qualifier les limites de la protection des PV et les autres anomalies, vérifier la restauration et faire valider les versions candidates avant tout déploiement. La campagne vient après le test hébergé. Aucun changement de feuille de route.
 
@@ -26,7 +26,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD, erreurs de préparation et validation transversale en attente. PR fonctionnelles en brouillon. |
+| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies. Création avec #28, erreurs de préparation et validation transversale en attente. PR fonctionnelles en brouillon. |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |

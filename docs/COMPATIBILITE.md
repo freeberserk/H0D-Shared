@@ -96,4 +96,4 @@ Pilote local Foundry 14.368 et CSB 6.1.2. Les deux scripts contrôlés de Factio
 
 ## Faction Builder — création du Conseil, 28 décembre 2026
 
-Sur le pilote local, Faction #27 avec la révision Créature 3034657913 a créé Tarek. Six équipements conformes et persistants, 45/45 PV, DEF 19, DD manquant. Faction #28 a passé les contrôles GitHub, sans publication. Vérification du candidat dans Foundry encore attendue. [Bilan Tarek](transmissions/2026-12-28-H0D-01B-BAC-06T-tarek.md).
+Sur le pilote local, Faction #27 avec la révision Créature 3034657913 a créé Tarek. Six équipements conformes et persistants, 45/45 PV, DEF 19, DD manquant. Faction #28 a passé les contrôles GitHub, sans publication. La fonction d’initialisation de #28 passe 18/18 contrôles dans Foundry sur copies temporaires de Tarek. Installation complète, création puis F5 à vérifier. [Bilan Tarek](transmissions/2026-12-28-H0D-01B-BAC-06T-tarek.md).

@@ -133,3 +133,5 @@ Le scénario DEF +2 passe après F5 sur le pilote. Les erreurs addScalar en pré
 ## Création de Tarek — 28 décembre 2026
 
 Le générateur du Conseil associe les six pièces correctement. Le DD effectif reste indisponible sur le nouvel acteur avant et après F5. Les contrôles DD et calculs échouent sur la même propriété. La PR Faction #28 vise cette entrée. Six erreurs addScalar de préparation restent à qualifier malgré la disponibilité finale des lignes d’armure et d’attaque. [Bilan Tarek](transmissions/2026-12-28-H0D-01B-BAC-06T-tarek.md).
+
+**DD isolé sur copies de Tarek le 28 décembre.** L’entrée `H0D_Creature_DD_Capacites` manque. Avec la chaîne `"0"` du modèle, le DD utilisé vaut 16. Avec `"19"`, il vaut 19. La création et la persistance avec #28 restent à confirmer. Les six erreurs `addScalar` restent ouvertes.
