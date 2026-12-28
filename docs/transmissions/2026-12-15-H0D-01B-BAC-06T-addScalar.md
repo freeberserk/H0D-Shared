@@ -289,3 +289,20 @@ Les trois essais terminent à 32/46 PV et cinq objets, sans calcul manquant au r
 **Lien avec BAC-06R** — L’association par position de la base de [Faction Builder #27](https://github.com/freeberserk/h0d-faction-builder/pull/27) reproduit exactement les cinq modèles observés dans l’ordre exporté, y compris les trois erreurs. Cette concordance ne prouve pas l’ordre de retour historique. La fonction `matchCouncilItems` au commit `42831e73` a été testée hors Foundry avec les identifiants exportés. Les 120 permutations de Brok passent, ainsi que l’ordre inversé des 52 équipements des neuf conseillers et quatre refus de données invalides. La PR protège la création, sans réparer les fiches existantes.
 
 **Suite locale** — Identifier le script installé, distinguer les fiches par ID et simuler le rapprochement par type et clé sur copies, avec le catalogue local et les propriétés du Conseil. Vérifier en particulier que les 3 points viennent du seul tablier et que le total reste à 15. Ne pas écraser les adaptations de jeu. Aucune migration, fusion ni livraison Forge.
+
+## Conseil — dix jeux de propriétés mal attribués sur trois originaux, 28/12/2026
+
+**Résultat du pilote** — L’export MJ `BAC-06T-Conseil.json` confirme que le fichier local `h0d-council-unique.js` correspond à la [PR Faction #27](https://github.com/freeberserk/h0d-faction-builder/pull/27) au commit `42831e73`. Il associe par type et clé. Cette empreinte ne couvre pas à elle seule le module complet. Des fiches existantes conservent les permutations. La présence du correctif n’établit pas à quel moment elles ont été créées.
+
+Sur les 21 pièces des quatre originaux présents, chaque jeu de propriétés comparées correspond exactement à une seule référence de son conseiller après application des paramètres du Conseil. Dix correspondent à la mauvaise clé. Sept de ces écarts changent de modèle et trois restent invisibles à un contrôle du seul type.
+
+| Fiche | Écarts de modèle | Jeux mal attribués | Résultat de la simulation |
+|---|---:|---:|---|
+| Brok | 3 | 3 | 32/46 PV, DEF 15, DD 16. Le tablier seul fournit +3. Marteau et hache reconnus. |
+| Eron des Racines | 2 | 3 | 22/31 PV, DEF 15. Le DD effectif reste absent sur la copie de l’original. La lance porte les propriétés du bâton. |
+| Kael | 2 | 4 | 38/38 PV, DEF 17, DD 16. L’armure et le bouclier donnent respectivement +3 et +1. L’armure et le kit avaient aussi reçu les propriétés d’autres objets de même type. |
+| Maela | 0 | 0 | Simulation interrompue au contrôle du libellé des flèches. Clé et 26 propriétés comparées concordantes. Conserver les quantités et vérifier séparément les noms du catalogue et du manifeste. |
+
+Le second Eron est le témoin de persistance `[BAC-06T F5]`, exclu du décompte des originaux. Son DD 16 est calculé. Les quatre simulations menées à terme, témoin inclus, sont stables et préservent les propriétés de l’acteur, ses PV et la taille de l’inventaire. Les cinq sources sont inchangées. Le JSON ne permet pas de vérifier les erreurs transitoires de console.
+
+**Suite locale** — Tester sur trois témoins distincts la réaffectation des données existantes par correspondance unique, l’initialisation des entrées d’amélioration manquantes et la valeur par défaut du DD uniquement si absente chez Eron. Contrôler la persistance après rechargement. Ni migration des originaux, ni validation complète du parcours de création du générateur, ni feu vert Forge.
