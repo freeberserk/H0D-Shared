@@ -8,7 +8,9 @@
 
 **Dix erreurs addScalar reproduites puis évitées sur copies de Nerys et Tarek.** [Bilan des bonus CSB](transmissions/2026-12-28-H0D-01B-BAC-06T-bonus.md). Les totaux d’amélioration manquaient lors de la première lecture. La [PR TM #44](https://github.com/freeberserk/H0D-template-manager/pull/44) reprend les trois formules testées.
 
-**Reprise immédiate** — Vérifier le modèle complet de #44 sur copies avec des bonus non nuls et une protection désactivée. Élargir ensuite la vérification au pilote et au rechargement.
+**Modèle complet de #44 vérifié sur copies.** Six scénarios conformes, y compris les améliorations non nulles et la désactivation d’une protection. Aucune erreur addScalar aux douze passages observés. Le DD historique de Tarek reste absent.
+
+**Reprise immédiate** — Comparer les préparations sur le pilote et recenser les dépendances des personnages de test avant nettoyage. Conserver les témoins utiles à la reproduction des défauts. La persistance après installation reste à vérifier.
 
 **Forge Test en attente.** Terminer les contrôles locaux, qualifier les limites de la protection des PV et les autres anomalies, vérifier la restauration et faire valider les versions candidates avant tout déploiement. La campagne vient après le test hébergé. Aucun changement de feuille de route.
 
@@ -30,7 +32,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies et à la création de Nerys avec #28. Correction ciblée des erreurs de préparation sur copies. Modèle complet et validation transversale en attente. PR fonctionnelles en brouillon. |
+| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies et à la création de Nerys avec #28. Correction ciblée des erreurs de préparation sur copies. Modèle complet de #44 testé sur deux copies. Validation transversale en attente. PR fonctionnelles en brouillon. |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |
