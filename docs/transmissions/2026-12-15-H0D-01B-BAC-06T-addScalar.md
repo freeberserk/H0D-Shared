@@ -271,3 +271,21 @@ Le premier script indique `codeReconnu: false` car ses références provenaient 
 **Décision MJ** — Health Estimate est volontairement non configuré sur le pilote et sort des critères de validation locale. Le précontrôle a arrêté l’essai avant écriture, chemin vide avant et après. Ses deux alertes agrégées ne permettent pas d’identifier des acteurs ni de conclure à une perte de PV. Reporter la configuration au serveur concerné.
 
 **Brok** — Le [manifeste du Conseil](https://github.com/freeberserk/h0d-faction-builder/blob/main/data/conseil-dent-ambre.json) consulté avec Faction Builder 0.6.17 classe le tablier en armure et précise `H0D_Armure_Active: true` pour Brok. Le [générateur du Conseil](https://github.com/freeberserk/h0d-faction-builder/blob/main/scripts/h0d-council-unique.js) applique ces propriétés par-dessus celles du catalogue. L’état inactif de l’armure générique et l’état prévu pour ce PNJ ont donc deux usages distincts. La référence du Conseil prévoit une DEF de base de 12, la fiche locale affiche déjà 15 au total. Vérifier la contribution des cinq équipements et les identifiants du générateur avant tout reclassement, pour éviter de compter deux fois le bonus. L’origine de l’écart local reste à établir. Aucun changement de fiche.
+
+## Conseil — permutation des équipements confirmée sur Brok, 28/12/2026
+
+**Diagnostic local** — L’export MJ `BAC-06T-Brok.json` et le journal associé confirment 12 de base, 0 de divers et **3 points fournis par le Kit de forge itinérant**, seul porteur du modèle Armure. Le tablier porte le modèle Arme et la hache celui d’Objet. Les cinq noms et les identifiants Faction Builder concordent avec le manifeste. La clé de catalogue du tablier est bien présente dans les métadonnées Faction Builder, alors que le contrôle précédent ne lisait que la clé Equipment Builder.
+
+| Copie testée | Contribution du kit | Contribution du tablier | DEF |
+|---|---:|---:|---:|
+| Témoin après initialisation des améliorations | 3 | — | 15 |
+| Tablier seul, armure inactive | 3 | 0 | 15 |
+| Tablier seul, armure active | 3 | 3 | 18 |
+
+Les trois essais terminent à 32/46 PV et cinq objets, sans calcul manquant au relevé final. Le journal contient encore des erreurs addScalar pendant les préparations. Les contrôles finaux ne suffisent donc pas à garantir un journal sans erreur ni l’identité des objets. La source de Brok et la liste des documents sont restées stables. Ne pas corriger le tablier isolément.
+
+**Portée du constat** — Neuf lignes d’écart de modèle, soit sept couples distincts conseiller/pièce. Trois pour Brok, deux pour Kael, deux pour Eron signalés deux fois. L’export initial ne distingue pas les identifiants des fiches d’Eron. Des échanges entre objets de même modèle peuvent aussi échapper au contrôle par type.
+
+**Lien avec BAC-06R** — L’association par position de la base de [Faction Builder #27](https://github.com/freeberserk/h0d-faction-builder/pull/27) reproduit exactement les cinq modèles observés dans l’ordre exporté, y compris les trois erreurs. Cette concordance ne prouve pas l’ordre de retour historique. La fonction `matchCouncilItems` au commit `42831e73` a été testée hors Foundry avec les identifiants exportés. Les 120 permutations de Brok passent, ainsi que l’ordre inversé des 52 équipements des neuf conseillers et quatre refus de données invalides. La PR protège la création, sans réparer les fiches existantes.
+
+**Suite locale** — Identifier le script installé, distinguer les fiches par ID et simuler le rapprochement par type et clé sur copies, avec le catalogue local et les propriétés du Conseil. Vérifier en particulier que les 3 points viennent du seul tablier et que le total reste à 15. Ne pas écraser les adaptations de jeu. Aucune migration, fusion ni livraison Forge.
