@@ -255,3 +255,13 @@ La [PR TM #43](https://github.com/freeberserk/H0D-template-manager/pull/43) est 
 **Nouvelle piste** — Health Estimate signale des PV indéfinis pour le Watcher standard et le Rat pâle contaminé. Le Rat issu du token présente pourtant 3/5 PV. Comparer les propriétés calculées des tokens, la barre de santé et le chemin configuré dans l’extension avant de modifier un réglage commun. Ce journal ne démontre aucune perte de PV.
 
 BAC-06T reste ouvert en local. Aucune fusion ni intervention sur Forge.
+
+## Révision TM #43 sur copies et diagnostic Health Estimate — 28/12/2026
+
+L’export MJ `BAC-06T-PV-tokens.json` confirme la révision 3034657915 de la [PR TM #43](https://github.com/freeberserk/H0D-template-manager/pull/43) au commit `cc7938d7`. Le modèle reconstruit correspond au fichier de la PR (SHA-256 `c6b12f342700ab21c8a26da78c4b9ad0784a5ed1678c83e8cb2d8b36de2c2cd4`). Les dix fichiers du pilote contrôlés concordent. Les 28 contrôles passent sur les quatre copies temporaires, après initialisation des emplacements d’amélioration vides sur copies. Cinq sources inchangées. Ce résultat valide les calculs testés, sans installation persistante de la PR ni synchronisation des originaux.
+
+**Diagnostic des deux tokens non liés** — Sur le pilote, Health Estimate 35.2.0 est actif avec `core.custom.FractionHP` vide, `custom-system-builder.tempHP` vide et `core.custom.FractionMath` à 0. Les deux chemins de repli sont absents sur les deux tokens. Les valeurs de `actor.system.attributeBar.H0D_Health` concordent avec les acteurs et les tokens, soit 3/5 pour le Rat et 12/18 pour le Watcher. Aucun signe de perte des PV sur ces deux cas.
+
+Le premier script indique `codeReconnu: false` car ses références provenaient d’une autre révision. Les empreintes normalisées des deux fonctions relevées concordent avec le [fournisseur CSB](https://github.com/mclemente/healthEstimate/blob/35.2.0/src/module/providers/custom-system-builder.js) et la [validation de base](https://github.com/mclemente/healthEstimate/blob/35.2.0/src/module/providers/templates/Base.js) de la version 35.2.0. Les calculs du fournisseur et de `getFraction` reproduits hors Foundry avec les données exportées donnent 60 % et 66,67 % via la barre commune.
+
+**À valider sur le pilote** — Sauvegarder puis renseigner uniquement le chemin des PV de Health Estimate dans ce monde. Relire les fractions dans le module après F5 et vérifier le survol des deux tokens. La simulation ne valide ni le rendu ni la couverture de toutes les scènes. Aucune intervention sur Forge. BAC-06T reste ouvert.
