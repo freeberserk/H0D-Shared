@@ -4,7 +4,9 @@
 
 **DD de Tarek reproduit et corrigé sur copies temporaires.** [Bilan Tarek](transmissions/2026-12-28-H0D-01B-BAC-06T-tarek.md). Avec Faction #27, six équipements corrects après F5, DD absent et six erreurs `addScalar` au rechargement. La fonction de la [PR Faction #28](https://github.com/freeberserk/h0d-faction-builder/pull/28) passe les 18 contrôles locaux sur copies. Le DD conseillé est utilisé par défaut et le DD explicite est conservé. La fiche initiale reste inchangée.
 
-**Reprise immédiate** — Vérifier la création d’un conseiller absent avec Faction #28 sur le pilote sauvegardé, puis la persistance après F5. Examiner le journal complet pour distinguer les erreurs de préparation des résultats finaux.
+**Création de Nerys avec Faction #28 validée sur le pilote.** [Bilan Nerys](transmissions/2026-12-28-H0D-01B-BAC-06T-nerys.md). Les 18 contrôles passent, DD 16 et six équipements stables après F5. Le journal montre 19 occurrences `addScalar` à la création et quatre autres pour Nerys après F5.
+
+**Reprise immédiate** — Isoler les lectures de bonus indisponibles pendant la préparation des attaques et de la DEF sur copies temporaires. Vérifier les valeurs finales et les erreurs intermédiaires.
 
 **Forge Test en attente.** Terminer les contrôles locaux, qualifier les limites de la protection des PV et les autres anomalies, vérifier la restauration et faire valider les versions candidates avant tout déploiement. La campagne vient après le test hébergé. Aucun changement de feuille de route.
 
@@ -26,7 +28,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies. Création avec #28, erreurs de préparation et validation transversale en attente. PR fonctionnelles en brouillon. |
+| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies et à la création de Nerys avec #28. Erreurs de préparation et validation transversale en attente. PR fonctionnelles en brouillon. |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |

@@ -134,4 +134,7 @@ Le scénario DEF +2 passe après F5 sur le pilote. Les erreurs addScalar en pré
 
 Le générateur du Conseil associe les six pièces correctement. Le DD effectif reste indisponible sur le nouvel acteur avant et après F5. Les contrôles DD et calculs échouent sur la même propriété. La PR Faction #28 vise cette entrée. Six erreurs addScalar de préparation restent à qualifier malgré la disponibilité finale des lignes d’armure et d’attaque. [Bilan Tarek](transmissions/2026-12-28-H0D-01B-BAC-06T-tarek.md).
 
-**DD isolé sur copies de Tarek le 28 décembre.** L’entrée `H0D_Creature_DD_Capacites` manque. Avec la chaîne `"0"` du modèle, le DD utilisé vaut 16. Avec `"19"`, il vaut 19. La création et la persistance avec #28 restent à confirmer. Les six erreurs `addScalar` restent ouvertes.
+**DD isolé sur copies de Tarek le 28 décembre.** L’entrée `H0D_Creature_DD_Capacites` manque. Avec la chaîne `"0"` du modèle, le DD utilisé vaut 16. Avec `"19"`, il vaut 19. La création et la persistance avec #28 ont été vérifiées sur Nerys. Les six erreurs `addScalar` restent ouvertes.
+
+
+**Nerys le 28 décembre.** Le DD est stable à 16 avec #28. Les deux attaques et les deux calculs de DEF de la tenue déclenchent encore `addScalar` pendant la préparation, malgré des relevés finaux complets. [Bilan Nerys](transmissions/2026-12-28-H0D-01B-BAC-06T-nerys.md).
