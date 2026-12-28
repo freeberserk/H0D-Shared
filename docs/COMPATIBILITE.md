@@ -100,3 +100,7 @@ Sur le pilote local, Faction #27 avec la révision Créature 3034657913 a créé
 
 
 [Bilan Nerys](transmissions/2026-12-28-H0D-01B-BAC-06T-nerys.md). 18 contrôles sur 18, DD 16 et six équipements persistants. Les erreurs intermédiaires CSB restent ouvertes. Forge Test en attente.
+
+## Template Manager #44 — 28 décembre 2026
+
+Les trois formules substituées sur 3034657913 passent les contrôles ciblés sous Foundry 14.368 et CSB 6.1.2. La révision complète 3034657916 basée sur #43 reste à vérifier dans Foundry. [Bilan des bonus CSB](transmissions/2026-12-28-H0D-01B-BAC-06T-bonus.md).

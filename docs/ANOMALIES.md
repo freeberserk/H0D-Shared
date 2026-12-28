@@ -138,3 +138,5 @@ Le générateur du Conseil associe les six pièces correctement. Le DD effectif 
 
 
 **Nerys le 28 décembre.** Le DD est stable à 16 avec #28. Les deux attaques et les deux calculs de DEF de la tenue déclenchent encore `addScalar` pendant la préparation, malgré des relevés finaux complets. [Bilan Nerys](transmissions/2026-12-28-H0D-01B-BAC-06T-nerys.md).
+
+**Lecture prématurée des améliorations le 28 décembre.** Sur les copies de Nerys et Tarek, quatre erreurs d’attaque et six de DEF surviennent avant que le total d’amélioration soit disponible. La variante de TM #44 les évite sans masquer une dépendance manquante. Les bonus d’amélioration finaux étaient tous nuls. [Bilan des bonus CSB](transmissions/2026-12-28-H0D-01B-BAC-06T-bonus.md).
