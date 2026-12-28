@@ -28,6 +28,10 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 
 | 2026-12-15 H0D-01B | [BAC-06T addScalar et agrégation DEF](2026-12-15-H0D-01B-BAC-06T-addScalar.md) | Stockage PASS ciblé ; DEF +2 non agrégée après F5, BAC ouvert |
 
+| Date / chantier | Document | Limite |
+|---|---|---|
+| 2026-12-28 H0D-01B | [BAC-06T, persistance du Conseil](2026-12-28-H0D-01B-BAC-06T-conseil.md) | 30/30 sur trois témoins locaux. Création de Tarek à vérifier. Forge en attente. |
+
 ## Format pour les prochains bilans
 
 Nom : AAAA-MM-JJ-H0D-XX[-suffixe].md. Inclure :

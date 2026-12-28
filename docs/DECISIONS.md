@@ -45,3 +45,9 @@ Le MJ a répondu « c'est tout bon de mon coté » à la demande explicite de va
 ## Retour MJ du 15/12/2026 — ergonomie validée, politique Tokens proposée
 
 Le MJ valide l'ergonomie générale PNJ v1.29 et demande l'ouverture par défaut des catégories Combat (implémentation #41 1531778b, CI verte, template actualisé et conservation Maela testée). Le MJ indique ne pas être censé utiliser de Tokens non liés et suggère la liaison automatique des nouvelles créations PNJ/créatures/machines. Proposition technique à arbitrer : liaison par défaut à la création, identité indépendante par individu, pas de relink automatique existant. Ne pas assimiler cette suggestion à une autorisation de migration ou à une décision finale sur tous les cas. [bilan ciblé PNJ v1.29](transmissions/2026-12-15-H0D-01B-BAC-PNJ-bilan.md).
+
+## BAC-06T — 28 décembre 2026
+
+Consignes MJ reprises du suivi BAC-06T. Stabiliser d’abord le pilote local, puis vérifier le serveur de test Forge et enfin sécuriser la campagne. Health Estimate est volontairement hors périmètre sur ce pilote. Les remontées dans H0D-Shared portent sur les jalons significatifs. Aucune autorisation de fusion, publication ou migration ne découle de ces essais.
+
+[Jalon Conseil du 28 décembre](transmissions/2026-12-28-H0D-01B-BAC-06T-conseil.md).

@@ -1,9 +1,12 @@
 # Avancement H0D V2 — point de reprise
 
-État arrêté au 15 décembre 2026. **H0D-01B en cours. Reprendre au correctif BAC-06T : clamp PV démontré, candidat stockage CI verte, protection expérimentale qualifiée sur PNJ, intégration permanente à concevoir**, pas à l'import Git ou aux tests P0 déjà réussis. Aucun nouveau chantier fonctionnel autorisé. Les résultats BAC sont des observations du MJ dans les mondes locaux h0d-test et h0d-test-v129, pas des tests sur Forge.
+**28 décembre 2026 — H0D-01B et BAC-06T restent ouverts sur le pilote local.** [Jalon Conseil du 28 décembre](transmissions/2026-12-28-H0D-01B-BAC-06T-conseil.md). Les trois témoins du Conseil passent 30 contrôles sur 30 après F5. Les dix réaffectations persistent sur ces copies. Les trois originaux restent inchangés.
 
+**Reprise immédiate** — Vérifier la création de Tarek par Faction Builder #27 s’il est absent du pilote. Contrôler ses six équipements et le journal avant et après rechargement. Le script est prêt, le résultat Foundry reste attendu. Les tests de Maela et les contrôles déjà réussis restent acquis dans leur périmètre.
 
-## Actualisation — reprise BAC-06T (15/12, après diagnostic PV)
+**Forge Test en attente.** Terminer les contrôles locaux, qualifier les limites de la protection des PV et les autres anomalies, vérifier la restauration et faire valider les versions candidates avant tout déploiement. La campagne vient après le test hébergé. Aucun changement de feuille de route.
+
+## Historique du 15 décembre, avant les corrections du pilote
 
 [Transmission addScalar et DEF](transmissions/2026-12-15-H0D-01B-BAC-06T-addScalar.md) : pilote TM #41 4696063e intégré et recette ciblée positive selon transmission précédente ; stockage PJ et quantité5 des deux piles, PV12 et inventaire12 conservés après F5, redémarrage conforme (contrôle SHA Equipment installé à rapprocher). Erreur addScalar reproduite, total amélioration attaque absent sur Item malgré 9 inputs présents, puis calculs finaux conformes à bonus nul. Test +2 attaque : 4→6, persistant. **Nouveau blocage : amélioration DEF +2 calculée sur Item et lignes DEF_Aff/Hid, mais agrégat0 et DEF11 au lieu de 2/13, défaut persistant après F5.** Prochaine action : inspecter lookup local CSB6.1.2 et son contexte d'évaluation ; arbitrer avant correctif. BAC-06T ouvert, aucun nouveau chantier, Forge bloqué.
 
@@ -21,7 +24,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | Bibliothèque importée ; 25 tests ; pilote et 3 P0 en brouillons, CI vertes, recette locale ciblée réussie ; stabilisation CSB : diagnostic 06F–Q achevé dans son périmètre, deux PR candidates #39/#27 ; BAC-06R ciblé réussi : générique sur head initial, Conseil Maela et P0 sur head 42831e73 ; Creature #8 BAC-06S ciblé réussi ; TM #41 révision panneaux 1531778b installée sur copie h0d-test-v129, recette ciblée Maela réussie ; limites fonctionnelles et divergence macro/fiche ouvertes ; Equipment #8 installée, contrôles ciblés positifs, BAC-06T bloqué par clamp PV démontré ; correctif stockage 815d486d CI verte non installé ; erreurs de génération, réparation historique et décisions finales ouvertes |
+| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek, autres anomalies et validation transversale en attente. PR fonctionnelles en brouillon. |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |
@@ -39,7 +42,9 @@
 
 « Non lancé » signifie aucun démarrage V2 attesté, pas absence de fonctionnalités historiques.
 
-## Prochaines étapes ordonnées (plan de reprise, pas modification de ROADMAP)
+## Plan de reprise et historique
+
+Les points 1 à 3 décrivent les essais du 15 décembre. Pour le stockage et la DEF, suivre le [journal BAC-06T actualisé](transmissions/2026-12-15-H0D-01B-BAC-06T-addScalar.md).
 
 1. Lire [bilan initial](transmissions/2026-12-14-H0D-01B.md) et [suite stabilisation](transmissions/2026-12-14-H0D-01B-stabilisation.md). CSB 6.1.2 installé selon MJ ; sauvegarde préalable non attestée. 06F–Q montrent que génération reste défectueuse mais réparation explicite permet DEF/ATK/DMG, jets indépendants et combinés testés. Ne pas répéter ces essais sans raison de non-régression.
 2. BAC-06R : recette ciblée réalisée, [bilan BAC-06R](transmissions/2026-12-15-H0D-01B-BAC-06R.md). Maela conforme après F5, doublons 7/7 et non-régression P0 12/12 (un Token). Générique validé au head initial ; Conseil et protections au head 42831e73a68d4cbc5b649faf3c6d2dfa1b3ec53a. Erreurs CSB de création et tests complémentaires restent ouverts. Kael conservé comme témoin. Ne pas fusionner.

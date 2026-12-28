@@ -123,3 +123,9 @@ Validation de type 15/15, double borne 11/11 en simulation, interception tempora
 - addScalar : cause immédiate démontrée sur attaque (total amélioration undefined sur Item et contexte malgré 9 inputs présents) ; valeurs finales à zéro et attaque +2 conformes, mais erreurs persistantes. Ne pas généraliser à toutes les formules.
 - Nouveau défaut fonctionnel : DEF +2 d'armure active enregistrée/calculée, DEF_Aff/Hid2, agrégat0 et DEF11 au lieu de13, persistant après F5. Cause exacte ouverte ; ne pas inventer d'identifiant Axx ni de lien causal avec addScalar. Examiner lookup/contexte et ordre de calcul.
 - Health Estimate : HP undefined sur Watcher standard, observation ponctuelle, cause ouverte. Types numériques hétérogènes observés, causalité non démontrée. Aucune clôture historique. [Transmission](transmissions/2026-12-15-H0D-01B-BAC-06T-addScalar.md).
+
+## BAC-06T — 28 décembre 2026
+
+Le scénario DEF +2 passe après F5 sur le pilote. Les erreurs addScalar en préparation restent à qualifier. Pour BAC-ANO-09, dix réaffectations persistent sur les trois témoins du Conseil, sans réparation des originaux. Les flèches de Maela ont la quantité attendue de 20 malgré le nom du lot de 10. Les deux piles sans stockage et la charge du module de refroidissement restent à arbitrer. Aucune clôture générale.
+
+[Jalon Conseil du 28 décembre](transmissions/2026-12-28-H0D-01B-BAC-06T-conseil.md).
