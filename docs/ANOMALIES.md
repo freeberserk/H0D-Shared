@@ -129,3 +129,7 @@ Validation de type 15/15, double borne 11/11 en simulation, interception tempora
 Le scénario DEF +2 passe après F5 sur le pilote. Les erreurs addScalar en préparation restent à qualifier. Pour BAC-ANO-09, dix réaffectations persistent sur les trois témoins du Conseil, sans réparation des originaux. Les flèches de Maela ont la quantité attendue de 20 malgré le nom du lot de 10. Les deux piles sans stockage et la charge du module de refroidissement restent à arbitrer. Aucune clôture générale.
 
 [Jalon Conseil du 28 décembre](transmissions/2026-12-28-H0D-01B-BAC-06T-conseil.md).
+
+## Création de Tarek — 28 décembre 2026
+
+Le générateur du Conseil associe les six pièces correctement. Le DD effectif reste indisponible sur le nouvel acteur avant et après F5. Les contrôles DD et calculs échouent sur la même propriété. La PR Faction #28 vise cette entrée. Six erreurs addScalar de préparation restent à qualifier malgré la disponibilité finale des lignes d’armure et d’attaque. [Bilan Tarek](transmissions/2026-12-28-H0D-01B-BAC-06T-tarek.md).

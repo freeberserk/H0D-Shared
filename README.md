@@ -1,6 +1,6 @@
 # H0D-Shared — fondations techniques
 
-**Point d’entrée documentaire H0D V2, 28 décembre 2026.** Commencer par [AVANCEMENT.md](docs/AVANCEMENT.md) et le [bilan du Conseil](docs/transmissions/2026-12-28-H0D-01B-BAC-06T-conseil.md). H0D-01B reste en cours sur le pilote local. Le passage sur Forge Test est en attente. Ce dépôt n’est pas un module Foundry.
+**Point d’entrée documentaire H0D V2, 28 décembre 2026.** Commencer par [AVANCEMENT.md](docs/AVANCEMENT.md) et le [bilan de Tarek](docs/transmissions/2026-12-28-H0D-01B-BAC-06T-tarek.md). H0D-01B reste en cours sur le pilote local. Le passage sur Forge Test est en attente. Ce dépôt n’est pas un module Foundry.
 
 | Registre | Rôle |
 |---|---|

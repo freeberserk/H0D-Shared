@@ -93,3 +93,7 @@ Foundry 14.368 / CSB 6.1.2, h0d-test-pv-pilot, TM #41 4696063e, révision 303465
 Pilote local Foundry 14.368 et CSB 6.1.2. Les deux scripts contrôlés de Faction Builder correspondent à #27. Sur la base contrôlée de Template Manager #41 et Equipment Builder #8, la structure de TM #43 a été reconstruite et vérifiée sur trois témoins après F5. Ces mesures ne certifient ni une installation intégrée de #43 ni la compatibilité Forge.
 
 [Jalon Conseil du 28 décembre](transmissions/2026-12-28-H0D-01B-BAC-06T-conseil.md).
+
+## Faction Builder — création du Conseil, 28 décembre 2026
+
+Sur le pilote local, Faction #27 avec la révision Créature 3034657913 a créé Tarek. Six équipements conformes et persistants, 45/45 PV, DEF 19, DD manquant. Faction #28 a passé les contrôles GitHub, sans publication. Vérification du candidat dans Foundry encore attendue. [Bilan Tarek](transmissions/2026-12-28-H0D-01B-BAC-06T-tarek.md).
