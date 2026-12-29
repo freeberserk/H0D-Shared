@@ -104,3 +104,7 @@ Sur le pilote local, Faction #27 avec la révision Créature 3034657913 a créé
 ## Template Manager #44 — 28 décembre 2026
 
 Les trois formules substituées sur 3034657913 passent les contrôles ciblés sous Foundry 14.368 et CSB 6.1.2. La révision complète 3034657916 basée sur #43 passe six scénarios sur copies temporaires, avec et sans améliorations. Comparaison étendue à 26 cas en mémoire. Les erreurs addScalar d’attaque et de DEF disparaissent, la portée et le délai restent à traiter. Persistance en attente. [Bilan des bonus CSB](transmissions/2026-12-28-H0D-01B-BAC-06T-bonus.md).
+
+## Template Manager #45 — 29 décembre 2026
+
+Sur trois copies du pilote avec #44, les deux formules de portée et de délai de #45 passent les 15 contrôles. Révision complète 3034657917, traits positifs et persistance à vérifier. [Bilan portée et Eron](transmissions/2026-12-29-H0D-01B-BAC-06T-portee.md).

@@ -1,6 +1,6 @@
 # Avancement H0D V2 — point de reprise
 
-**28 décembre 2026 — H0D-01B et BAC-06T restent ouverts sur le pilote local.** [Jalon Conseil du 28 décembre](transmissions/2026-12-28-H0D-01B-BAC-06T-conseil.md). Les trois témoins du Conseil passent 30 contrôles sur 30 après F5. Les dix réaffectations persistent sur ces copies. Les trois originaux restent inchangés.
+**29 décembre 2026 — H0D-01B et BAC-06T restent ouverts sur le pilote local.** [Jalon Conseil du 28 décembre](transmissions/2026-12-28-H0D-01B-BAC-06T-conseil.md). Les trois témoins du Conseil passent 30 contrôles sur 30 après F5. Les dix réaffectations persistent sur ces copies. Les trois originaux restent inchangés.
 
 **DD de Tarek reproduit et corrigé sur copies temporaires.** [Bilan Tarek](transmissions/2026-12-28-H0D-01B-BAC-06T-tarek.md). Avec Faction #27, six équipements corrects après F5, DD absent et six erreurs `addScalar` au rechargement. La fonction de la [PR Faction #28](https://github.com/freeberserk/h0d-faction-builder/pull/28) passe les 18 contrôles locaux sur copies. Le DD conseillé est utilisé par défaut et le DD explicite est conservé. La fiche initiale reste inchangée.
 
@@ -12,7 +12,9 @@
 
 **Comparaison élargie de TM #44 sur copies.** Sur 25 acteurs et un jeton non lié, les erreurs addScalar attribuées aux attaques et à la DEF passent de 185 à zéro à la construction et de 78 à zéro à la seconde préparation. Huit cas conservent des calculs manquants.
 
-**Reprise immédiate** — Tester portée et délai du Rat et du Serpent, vérifier le marqueur de conseiller de la copie F5 d’Eron et maintenir les témoins nécessaires. Les entrées historiques, le stockage et la persistance restent à traiter.
+**Portée et délai sur copies.** [Bilan portée et Eron](transmissions/2026-12-29-H0D-01B-BAC-06T-portee.md). Cinq erreurs de portée et cinq de délai évitées avec les deux formules de TM #45. Le générateur sélectionne l’original d’Eron, mais la copie F5 conserve le marqueur unique.
+
+**Reprise immédiate** — Vérifier le modèle complet de #45 avec des traits non nuls et simuler l’initialisation des emplacements vides des armes du Rat. Les entrées historiques, le stockage et la persistance restent à traiter.
 
 **Forge Test en attente.** Terminer les contrôles locaux, qualifier les limites de la protection des PV et les autres anomalies, vérifier la restauration et faire valider les versions candidates avant tout déploiement. La campagne vient après le test hébergé. Aucun changement de feuille de route.
 
@@ -34,7 +36,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies et à la création de Nerys avec #28. Correction ciblée des erreurs de préparation sur copies. Comparaison de #44 sur 26 cas. Persistance et défauts résiduels en attente. PR fonctionnelles en brouillon. |
+| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies et à la création de Nerys avec #28. Correction ciblée des erreurs de préparation sur copies. Comparaison de #44 sur 26 cas et de deux formules de #45 sur trois cas. Persistance et défauts résiduels en attente. PR fonctionnelles en brouillon. |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |
