@@ -116,3 +116,5 @@ Sous Foundry 14.368 et CSB 6.1.2, 28 simulations conformes sur les 26 cas du pil
 **Redémarrage du 29 décembre 2026.** Sur le pilote Foundry 14.368 et CSB 6.1.2, le témoin Créature 3034657917 est conforme après redémarrage. Le filtre candidat de TM #46, révision 3034657918, a passé les contrôles structurels. Essai réel sous CSB en attente. [Redémarrage et filtre des ressources](transmissions/2026-12-29-H0D-01B-BAC-06T-redemarrage.md).
 
 **TM #46, 29 décembre 2026.** Sous Foundry 14.368 et CSB 6.1.2, les deux cas historiques sans champ de stockage passent en mémoire. Dix scénarios conformes sur douze. Les valeurs null injectées restent à examiner séparément après préparation. Persistance en attente. [Essais du filtre de stockage](transmissions/2026-12-29-H0D-01B-BAC-06T-filtre-stockage.md).
+
+**TM #46 après F5, 29 décembre 2026.** Sous Foundry 14.368 et CSB 6.1.2, les huit contrôles du témoin Créature 3034657918 passent avant et après F5. Trois scénarios ciblés en mémoire passent 24 contrôles. Vérification du témoin après arrêt complet encore à faire. [Persistance du filtre de stockage](transmissions/2026-12-29-H0D-01B-BAC-06T-f5-pr46.md).
