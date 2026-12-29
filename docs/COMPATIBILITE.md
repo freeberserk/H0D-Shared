@@ -110,3 +110,5 @@ Les trois formules substituées sur 3034657913 passent les contrôles ciblés so
 Sur trois copies du pilote avec #44, les deux formules de portée et de délai de #45 passent les 15 contrôles. La révision complète 3034657917 passe ensuite huit scénarios sur copies, y compris les traits positifs et la récupération des attaques du Rat avec le plan d’initialisation. Persistance à vérifier. [Bilan portée et Eron](transmissions/2026-12-29-H0D-01B-BAC-06T-portee.md).
 
 Sous Foundry 14.368 et CSB 6.1.2, 28 simulations conformes sur les 26 cas du pilote avec le modèle de TM #45 et les entrées complétées en mémoire. Aucun calcul manquant sur les 56 passages de ces variantes. La persistance et la restauration restent à démontrer. [Recette du pilote](transmissions/2026-12-29-H0D-01B-BAC-06T-recette.md).
+
+**TM #45 après F5, 29 décembre 2026.** Sous Foundry 14.368 et CSB 6.1.2, les sept contrôles de la copie Créature 3034657917 passent avant et après F5. Cinq équipements et empreinte inchangés. Le redémarrage du serveur reste à tester. [Contrôle après F5](transmissions/2026-12-29-H0D-01B-BAC-06T-f5-pr45.md).

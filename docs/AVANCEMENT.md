@@ -16,7 +16,9 @@
 
 **Recette sur les 26 cas du pilote.** [Recette du pilote](transmissions/2026-12-29-H0D-01B-BAC-06T-recette.md). Avec le modèle seul, 213 résultats de calcul manquent dans huit cas par passage. Avec les entrées complétées sur copies, les 28 simulations passent les 338 contrôles. Les deux porteurs historiques restent inconnus.
 
-**Reprise immédiate** — Vérifier la persistance de #45 après F5 sur un témoin isolé. Contrôler ensuite le redémarrage et la restauration. Ne pas attribuer les batteries automatiquement.
+**TM #45 après F5.** [Contrôle après F5](transmissions/2026-12-29-H0D-01B-BAC-06T-f5-pr45.md). Le témoin passe les sept contrôles avant et après rechargement. Deux autres acteurs échouent à la préparation au niveau du filtre des batteries sans porteur.
+
+**Reprise immédiate** — Sauvegarder le pilote hors ligne, vérifier la recopie isolée et relire le témoin après redémarrage. Vérifier séparément l’ouverture de la restauration et traiter le filtre sans attribuer automatiquement les piles.
 
 **Forge Test en attente.** Terminer les contrôles locaux, qualifier les limites de la protection des PV et les autres anomalies, vérifier la restauration et faire valider les versions candidates avant tout déploiement. La campagne vient après le test hébergé. Aucun changement de feuille de route.
 
@@ -38,7 +40,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies et à la création de Nerys avec #28. Correction ciblée des erreurs de préparation sur copies. Comparaison de #44 sur 26 cas, huit scénarios ciblés de #45 et 28 simulations conformes sur copies complétées. Persistance et défauts résiduels en attente. PR fonctionnelles en brouillon. |
+| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies et à la création de Nerys avec #28. Correction ciblée des erreurs de préparation sur copies. Comparaison de #44 sur 26 cas, huit scénarios ciblés de #45 et 28 simulations conformes sur copies complétées. Persistance après F5 confirmée sur un témoin #45. Redémarrage, restauration et défauts résiduels en attente. PR fonctionnelles en brouillon. |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |

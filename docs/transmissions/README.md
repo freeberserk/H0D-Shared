@@ -36,6 +36,7 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 | 2026-12-28 H0D-01B | [BAC-06T, bonus d’équipement](2026-12-28-H0D-01B-BAC-06T-bonus.md) | 10 → 0 erreurs sur deux copies. TM #44 en brouillon. 26 cas comparés en mémoire. Portée, délai et persistance à vérifier. |
 | 2026-12-29 H0D-01B | [BAC-06T, portée et Eron](2026-12-29-H0D-01B-BAC-06T-portee.md) | TM #45 en brouillon. 40/40 sur le modèle complet en mémoire. Marqueur d’Eron vérifié, persistance à contrôler. |
 | 2026-12-29 H0D-01B | [BAC-06T, recette sur les 26 cas](2026-12-29-H0D-01B-BAC-06T-recette.md) | 28 simulations conformes sur copies complétées. Persistance, restauration et attribution des deux piles en attente. |
+| 2026-12-29 H0D-01B | [BAC-06T, persistance de TM #45 après F5](2026-12-29-H0D-01B-BAC-06T-f5-pr45.md) | Sept contrôles conformes avant et après. Deux autres fiches échouent sur le filtre de stockage. |
 
 ## Format pour les prochains bilans
 
