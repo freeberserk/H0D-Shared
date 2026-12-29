@@ -41,6 +41,7 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 | 2026-12-29 H0D-01B | [BAC-06T, filtre des ressources](2026-12-29-H0D-01B-BAC-06T-filtre-stockage.md) | TM #46 sur copies, 10/12. Les deux cas historiques passent. Deux écarts sur null et persistance à vérifier. |
 | 2026-12-29 H0D-01B | [BAC-06T, persistance du filtre #46](2026-12-29-H0D-01B-BAC-06T-f5-pr46.md) | Écarts sur null expliqués. Huit contrôles conformes avant et après F5. Deux fiches historiques en échec. |
 | 2026-12-29 H0D-01B | [BAC-06T, ouverture de la restauration](2026-12-29-H0D-01B-BAC-06T-restauration.md) | 12/12 sur la copie restaurée. Les deux échecs historiques de stockage sont reproduits. |
+| 2026-12-29 H0D-01B | [BAC-06T, filtre sur restauration](2026-12-29-H0D-01B-BAC-06T-filtre-restauration.md) | Deux échecs de préparation corrigés dans la copie. Erreurs de formules restantes. Ménage décidé pour la fin des tests locaux. |
 
 ## Format pour les prochains bilans
 

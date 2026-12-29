@@ -51,3 +51,7 @@ Le MJ valide l'ergonomie générale PNJ v1.29 et demande l'ouverture par défaut
 Consignes MJ reprises du suivi BAC-06T. Stabiliser d’abord le pilote local, puis vérifier le serveur de test Forge et enfin sécuriser la campagne. Health Estimate est volontairement hors périmètre sur ce pilote. Les remontées dans H0D-Shared portent sur les jalons significatifs. Aucune autorisation de fusion, publication ou migration ne découle de ces essais.
 
 [Jalon Conseil du 28 décembre](transmissions/2026-12-28-H0D-01B-BAC-06T-conseil.md).
+
+## Nettoyage des mondes locaux après validation · Décision MJ du 29 décembre 2026
+
+Après validation de l’ensemble des tests locaux, conserver **H0D Test** comme unique monde de test H0D. Retirer alors les trois mondes locaux **BAC-06T - Restauration PR45**, **H0D Test - Pilote securite PV** et **H0D Test - PNJ v1.29**. **BAC à sable**, sous worldbuilding, est explicitement exclu. Cette consigne ne vise ni les archives de sauvegarde ni Forge. Aucune suppression effectuée à ce jalon.
