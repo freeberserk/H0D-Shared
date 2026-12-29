@@ -35,6 +35,7 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 | 2026-12-28 H0D-01B | [BAC-06T, création de Nerys](2026-12-28-H0D-01B-BAC-06T-nerys.md) | 18/18 avec #28. DD 16 après F5. Erreurs de préparation encore présentes. |
 | 2026-12-28 H0D-01B | [BAC-06T, bonus d’équipement](2026-12-28-H0D-01B-BAC-06T-bonus.md) | 10 → 0 erreurs sur deux copies. TM #44 en brouillon. 26 cas comparés en mémoire. Portée, délai et persistance à vérifier. |
 | 2026-12-29 H0D-01B | [BAC-06T, portée et Eron](2026-12-29-H0D-01B-BAC-06T-portee.md) | TM #45 en brouillon. 40/40 sur le modèle complet en mémoire. Marqueur d’Eron vérifié, persistance à contrôler. |
+| 2026-12-29 H0D-01B | [BAC-06T, recette sur les 26 cas](2026-12-29-H0D-01B-BAC-06T-recette.md) | 28 simulations conformes sur copies complétées. Persistance, restauration et attribution des deux piles en attente. |
 
 ## Format pour les prochains bilans
 
