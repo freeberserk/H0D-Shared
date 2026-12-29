@@ -107,4 +107,4 @@ Les trois formules substituées sur 3034657913 passent les contrôles ciblés so
 
 ## Template Manager #45 — 29 décembre 2026
 
-Sur trois copies du pilote avec #44, les deux formules de portée et de délai de #45 passent les 15 contrôles. Révision complète 3034657917, traits positifs et persistance à vérifier. [Bilan portée et Eron](transmissions/2026-12-29-H0D-01B-BAC-06T-portee.md).
+Sur trois copies du pilote avec #44, les deux formules de portée et de délai de #45 passent les 15 contrôles. La révision complète 3034657917 passe ensuite huit scénarios sur copies, y compris les traits positifs et la récupération des attaques du Rat avec le plan d’initialisation. Persistance à vérifier. [Bilan portée et Eron](transmissions/2026-12-29-H0D-01B-BAC-06T-portee.md).

@@ -34,7 +34,7 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 | 2026-12-28 H0D-01B | [BAC-06T, création de Tarek](2026-12-28-H0D-01B-BAC-06T-tarek.md) | 6/6 équipements après F5 avec #27. DD sur copies 18/18. Cas de création avec #28 ci-dessous. |
 | 2026-12-28 H0D-01B | [BAC-06T, création de Nerys](2026-12-28-H0D-01B-BAC-06T-nerys.md) | 18/18 avec #28. DD 16 après F5. Erreurs de préparation encore présentes. |
 | 2026-12-28 H0D-01B | [BAC-06T, bonus d’équipement](2026-12-28-H0D-01B-BAC-06T-bonus.md) | 10 → 0 erreurs sur deux copies. TM #44 en brouillon. 26 cas comparés en mémoire. Portée, délai et persistance à vérifier. |
-| 2026-12-29 H0D-01B | [BAC-06T, portée et Eron](2026-12-29-H0D-01B-BAC-06T-portee.md) | 15 contrôles sur 15 sur copies. TM #45 en brouillon. Traits non nuls et armes du Rat à vérifier. |
+| 2026-12-29 H0D-01B | [BAC-06T, portée et Eron](2026-12-29-H0D-01B-BAC-06T-portee.md) | TM #45 en brouillon. 40/40 sur le modèle complet en mémoire. Marqueur d’Eron vérifié, persistance à contrôler. |
 
 ## Format pour les prochains bilans
 
