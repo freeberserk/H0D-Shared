@@ -38,6 +38,7 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 | 2026-12-29 H0D-01B | [BAC-06T, recette sur les 26 cas](2026-12-29-H0D-01B-BAC-06T-recette.md) | 28 simulations conformes sur copies complétées. Persistance, restauration et attribution des deux piles en attente. |
 | 2026-12-29 H0D-01B | [BAC-06T, persistance de TM #45 après F5](2026-12-29-H0D-01B-BAC-06T-f5-pr45.md) | Sept contrôles conformes avant et après. Deux autres fiches échouent sur le filtre de stockage. |
 | 2026-12-29 H0D-01B | [BAC-06T, redémarrage et filtre des ressources](2026-12-29-H0D-01B-BAC-06T-redemarrage.md) | TM #45 conforme sur le témoin. 127 fichiers vérifiés. Ouverture de la restauration et filtre #46 à tester. |
+| 2026-12-29 H0D-01B | [BAC-06T, filtre des ressources](2026-12-29-H0D-01B-BAC-06T-filtre-stockage.md) | TM #46 sur copies, 10/12. Les deux cas historiques passent. Deux écarts sur null et persistance à vérifier. |
 
 ## Format pour les prochains bilans
 

@@ -20,7 +20,9 @@
 
 **TM #45 après redémarrage.** [Redémarrage et filtre des ressources](transmissions/2026-12-29-H0D-01B-BAC-06T-redemarrage.md). Neuf contrôles conformes, 26 empreintes stables, 127 fichiers identiques en sauvegarde et recopie isolée. L’ouverture de cette recopie reste à vérifier.
 
-**Reprise immédiate** — Tester le filtre de la [PR TM #46](https://github.com/freeberserk/H0D-template-manager/pull/46) sur les deux fiches dont les batteries sont sans stockage. Aucune attribution automatique. Vérifier ensuite persistance et ouverture de la restauration isolée.
+**TM #46 en mémoire.** [Essais du filtre de stockage](transmissions/2026-12-29-H0D-01B-BAC-06T-filtre-stockage.md). Les deux cas réels sans champ passent. Verdict strict de 10/12, avec deux écarts sur la présence de la propriété préparée pour les valeurs null injectées.
+
+**Reprise immédiate** — Vérifier séparément les données sérialisées et préparées pour null, puis la persistance du cas réel sur un témoin après F5. Vérifier ensuite l’ouverture de la restauration isolée.
 
 **Forge Test en attente.** Terminer les contrôles locaux, qualifier les limites de la protection des PV et les autres anomalies, vérifier la restauration et faire valider les versions candidates avant tout déploiement. La campagne vient après le test hébergé. Aucun changement de feuille de route.
 
@@ -42,7 +44,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies et à la création de Nerys avec #28. Correction ciblée des erreurs de préparation sur copies. Comparaison de #44 sur 26 cas, huit scénarios ciblés de #45 et 28 simulations conformes sur copies complétées. Persistance après F5 et redémarrage confirmée sur un témoin #45. Filtre #46 et ouverture de la restauration à tester. PR fonctionnelles en brouillon. |
+| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies et à la création de Nerys avec #28. Correction ciblée des erreurs de préparation sur copies. Comparaison de #44 sur 26 cas, huit scénarios ciblés de #45 et 28 simulations conformes sur copies complétées. Persistance après F5 et redémarrage confirmée sur un témoin #45. Filtre #46 testé en mémoire, deux écarts sur null. Persistance du filtre et ouverture de la restauration en attente. PR fonctionnelles en brouillon. |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |
