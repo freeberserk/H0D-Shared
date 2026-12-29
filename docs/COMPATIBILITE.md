@@ -112,3 +112,5 @@ Sur trois copies du pilote avec #44, les deux formules de portée et de délai d
 Sous Foundry 14.368 et CSB 6.1.2, 28 simulations conformes sur les 26 cas du pilote avec le modèle de TM #45 et les entrées complétées en mémoire. Aucun calcul manquant sur les 56 passages de ces variantes. La persistance et la restauration restent à démontrer. [Recette du pilote](transmissions/2026-12-29-H0D-01B-BAC-06T-recette.md).
 
 **TM #45 après F5, 29 décembre 2026.** Sous Foundry 14.368 et CSB 6.1.2, les sept contrôles de la copie Créature 3034657917 passent avant et après F5. Cinq équipements et empreinte inchangés. Le redémarrage du serveur reste à tester. [Contrôle après F5](transmissions/2026-12-29-H0D-01B-BAC-06T-f5-pr45.md).
+
+**Redémarrage du 29 décembre 2026.** Sur le pilote Foundry 14.368 et CSB 6.1.2, le témoin Créature 3034657917 est conforme après redémarrage. Le filtre candidat de TM #46, révision 3034657918, a passé les contrôles structurels. Essai réel sous CSB en attente. [Redémarrage et filtre des ressources](transmissions/2026-12-29-H0D-01B-BAC-06T-redemarrage.md).
