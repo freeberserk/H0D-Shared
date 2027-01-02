@@ -184,3 +184,7 @@ Les 52 préparations observées sur copies avec le modèle complet de #46 ne sig
 ### BAC-06T · 2 janvier 2027 · Écart entre le fichier servi et le modèle enregistré
 
 Le changement du fichier du module laisse le modèle du monde inchangé, conformément à l’absence de synchronisation automatique. Huit expressions connues et la révision diffèrent. Aucune autre différence dans les données système comparées. Le contrôle distinct de charge d’objet reste ouvert. [Fichier #46 servi et modèle du monde](transmissions/2027-01-02-H0D-01B-BAC-06T-service-pr46.md).
+
+### BAC-06T · 2 janvier 2027 · Écart du modèle résolu dans la restauration
+
+La révision et le bloc `system` du modèle Créature de la restauration correspondent au fichier #46 après F5. Les erreurs `addScalar` et `larger` ne réapparaissent pas. L’avertissement de charge d’objet demeure. Les autres mondes n’ont pas été contrôlés dans cet essai. [Modèle Créature #46 enregistré dans la restauration](transmissions/2027-01-02-H0D-01B-BAC-06T-modele-monde-pr46.md).

@@ -48,6 +48,7 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 | 2027-01-02 H0D-01B | [BAC-06T, journal après correction du lot](2027-01-02-H0D-01B-BAC-06T-chargement-lot.md) | 46 mêmes documents. Les erreurs addScalar et larger passent de 195 à zéro au chargement. Charge d’un objet encore absente. |
 | 2027-01-02 H0D-01B | [BAC-06T, relecture et modèle complet #46](2027-01-02-H0D-01B-BAC-06T-redemarrage-pr46.md) | 26 bilans stables et 52 préparations temporaires conformes avec #46. Fichier servi identifié comme #41. |
 | 2027-01-02 H0D-01B | [BAC-06T, fichier #46 servi](2027-01-02-H0D-01B-BAC-06T-service-pr46.md) | Fichier #46 confirmé par deux lectures. Le modèle enregistré dans la restauration correspond à #41. 26 bilans inchangés. |
+| 2027-01-02 H0D-01B | [BAC-06T, modèle #46 du monde](2027-01-02-H0D-01B-BAC-06T-modele-monde-pr46.md) | Persistance confirmée dans la restauration. 26 bilans stables et aucune des deux erreurs ciblées sur 46 documents. |
 
 ## Format pour les prochains bilans
 

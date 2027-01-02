@@ -146,3 +146,7 @@ Foundry 14.368 et CSB 6.1.2, restauration locale. Les 26 bilans relus concordent
 ### BAC-06T · 2 janvier 2027 · Fichier #46 servi par le module local
 
 Foundry 14.368, CSB 6.1.2 et Template Manager 1.7.47. Les deux lectures du fichier v1.29 donnent l’empreinte de #46. Les données système du modèle enregistré dans la restauration restent à la révision 3034657913 de #41. Les 26 bilans relus restent conformes. [Fichier #46 servi et modèle du monde](transmissions/2027-01-02-H0D-01B-BAC-06T-service-pr46.md).
+
+### BAC-06T · 2 janvier 2027 · Modèle Créature enregistré dans la restauration
+
+Foundry 14.368, CSB 6.1.2 et Template Manager 1.7.47. La mise à jour ciblée du corps du modèle Créature et de sa révision passe les huit contrôles immédiats puis les huit contrôles après F5. Les 26 bilans restent identiques. [Modèle Créature #46 enregistré dans la restauration](transmissions/2027-01-02-H0D-01B-BAC-06T-modele-monde-pr46.md).
