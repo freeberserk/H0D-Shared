@@ -30,7 +30,9 @@
 
 **2 janvier 2027 · [Persistance de la DEF](transmissions/2027-01-02-H0D-01B-BAC-06T-def-f5.md)** — Les quatre copies ciblées passent les 20 contrôles après F5 avec les mêmes bilans qu’avant. Les 26 sources contrôlées restent intactes. Le chargement comporte toujours 190 erreurs `addScalar` et cinq `larger` pendant les préparations historiques.
 
-**Reprise immédiate** — Tester les corrections ciblées sur les 25 fiches de la restauration isolée. Contrôler séparément le jeton non lié sans modifier sa liaison ni ses données propres. Comparer les journaux après F5. BAC-06T reste ouvert. Après validation locale, transférer les données du pilote dans H0D Test et en vérifier la reprise avant le [nettoyage](DECISIONS.md).
+**2 janvier 2027 · [Essai intégré sur la restauration](transmissions/2027-01-02-H0D-01B-BAC-06T-restauration-lot.md)** — Après F5, le stockage des 25 fiches historiques de la restauration est conforme. Leurs calculs et ceux du jeton non lié correspondent aux 26 références. Une charge totale reste absente sur un objet du monde, hors du lot.
+
+**Reprise immédiate** — Comparer le journal de ce chargement aux 190 erreurs `addScalar` et cinq `larger` du relevé précédent. Ne pas rejouer le script d’écriture. BAC-06T reste ouvert. Après validation locale, transférer les données du pilote dans H0D Test et en vérifier la reprise avant le [nettoyage](DECISIONS.md).
 
 **Forge Test en attente.** Terminer les contrôles locaux, qualifier les limites de la protection des PV et les autres anomalies, vérifier la restauration et faire valider les versions candidates avant tout déploiement. La campagne vient après le test hébergé. Aucun changement de feuille de route.
 

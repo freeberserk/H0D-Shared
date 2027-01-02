@@ -168,3 +168,7 @@ Sur quatre fiches, `H0D_Creature_DEF_Armure_Aff` rejoint la liste des calculs ma
 ### BAC-06T · 2 janvier 2027 · DEF stable sur les quatre copies après F5
 
 Les quatre témoins complétés terminent leurs calculs sans valeur manquante. Les fiches historiques demeurent inchangées. Le journal de démarrage conserve 190 erreurs `addScalar`, cinq `larger` et dix avertissements de calcul incomplet, dont un sur un objet du monde. Vérification du traitement des fiches historiques encore ouverte. [Persistance de la DEF](transmissions/2027-01-02-H0D-01B-BAC-06T-def-f5.md).
+
+### BAC-06T · 2 janvier 2027 · Calculs historiques et charge d’un objet du monde
+
+Après F5, aucun résultat manquant dans les 26 bilans ciblés. Il reste à compter les erreurs transitoires au démarrage. Sur un objet indépendant contrôlé en lecture seule, `H0D_Objet_Charge_Totale` reste absent. La donnée unitaire ne figure pas dans l’entrée correspondante du Catalogue. Ne pas déduire une charge métier du défaut du modèle. [Essai intégré sur la restauration](transmissions/2027-01-02-H0D-01B-BAC-06T-restauration-lot.md).

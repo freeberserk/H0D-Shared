@@ -130,3 +130,7 @@ Sous Foundry 14.368 et CSB 6.1.2, 18 cas atteignent le bilan attendu avec les fo
 ### BAC-06T · 2 janvier 2027 · Persistance des quatre témoins de DEF
 
 Sous Foundry 14.368 et CSB 6.1.2, les sept expressions ajustées par fiche et les entrées manquantes complétées sur quatre copies ont donné des bilans strictement identiques avant et après F5. Les 19 équipements concernés sont conformes. [Persistance de la DEF](transmissions/2027-01-02-H0D-01B-BAC-06T-def-f5.md).
+
+### BAC-06T · 2 janvier 2027 · Essai intégré sur la restauration
+
+Foundry 14.368 et CSB 6.1.2. Les 25 fiches des trois révisions historiques passent les contrôles de stockage avant et après F5. Les 25 bilans et celui du jeton non lié correspondent aux références après F5. La persistance des corrections ciblées est établie sur cette restauration. Le journal de démarrage reste à vérifier. [Essai intégré sur la restauration](transmissions/2027-01-02-H0D-01B-BAC-06T-restauration-lot.md).
