@@ -160,3 +160,7 @@ Le générateur du Conseil associe les six pièces correctement. Le DD effectif 
 **Restauration du 29 décembre 2026.** Les deux échecs de préparation associés aux batteries sans stockage sont reproduits dans la copie restaurée. Les messages addScalar et larger restent présents aux mêmes fréquences que dans le relevé à froid. Aucune clôture de ces anomalies. [Ouverture de la restauration](transmissions/2026-12-29-H0D-01B-BAC-06T-restauration.md).
 
 **Filtre sur restauration, 29 décembre 2026.** Les deux erreurs compareText et les deux échecs de préparation disparaissent après F5. Le journal contient encore 190 messages addScalar et cinq larger. Les huit messages addScalar supplémentaires correspondent aux calculs de DEF des deux fiches qui terminent désormais leur chargement. Aucune réparation des autres mondes. [Filtre sur les deux fiches restaurées](transmissions/2026-12-29-H0D-01B-BAC-06T-filtre-restauration.md).
+
+### BAC-06T · 2 janvier 2027 · Affichage de DEF sur quatre fiches historiques · Ouvert
+
+Sur quatre fiches, `H0D_Creature_DEF_Armure_Aff` rejoint la liste des calculs manquants à la seconde préparation avec les seules formules ajustées. Aucun écart numérique de DEF totale observé entre les deux passages. Avec les entrées absentes complétées en mémoire, les deux bilans concordent et aucun calcul ne manque. Vérifier le chargement réel sur quatre témoins. [Formules historiques et DEF](transmissions/2027-01-02-H0D-01B-BAC-06T-formules-historiques.md).

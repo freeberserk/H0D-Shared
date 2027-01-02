@@ -55,3 +55,7 @@ Consignes MJ reprises du suivi BAC-06T. Stabiliser d’abord le pilote local, pu
 ## Nettoyage des mondes locaux après validation · Décision MJ du 29 décembre 2026
 
 Après validation de l’ensemble des tests locaux, conserver **H0D Test** comme unique monde de test H0D. Retirer alors les trois mondes locaux **BAC-06T - Restauration PR45**, **H0D Test - Pilote securite PV** et **H0D Test - PNJ v1.29**. **BAC à sable**, sous worldbuilding, est explicitement exclu. Cette consigne ne vise ni les archives de sauvegarde ni Forge. Aucune suppression effectuée à ce jalon.
+
+### Transfert préalable au nettoyage · Précision du MJ consignée le 2 janvier 2027
+
+**H0D Test** doit recevoir les données du **pilote sécurité PV** après validation locale. Conserver les deux mondes et leurs sauvegardes jusqu’à vérification du transfert. Comparer les inventaires et les références avant import pour identifier les doublons, les conflits et les témoins techniques. Préserver les données propres à H0D Test, sans écrasement implicite. Vérifier la réouverture, les références et les calculs dans H0D Test avant de retirer les trois mondes indiqués ci-dessus. **BAC à sable** reste exclu. Transfert et nettoyage en attente.

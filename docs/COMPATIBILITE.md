@@ -122,3 +122,7 @@ Sous Foundry 14.368 et CSB 6.1.2, 28 simulations conformes sur les 26 cas du pil
 **Restauration du 29 décembre 2026.** La copie isolée de la sauvegarde antérieure à #46 s’ouvre sous Foundry 14.368 et CSB 6.1.2. Les douze contrôles passent, dont la comparaison de 26 empreintes et du témoin #45. Les dépendances locales sont partagées. Ressources externes et Forge hors périmètre. [Ouverture de la restauration](transmissions/2026-12-29-H0D-01B-BAC-06T-restauration.md).
 
 **Filtre de TM #46 sur révision 3034657910, 29 décembre 2026.** Les deux fiches du monde restauré terminent leur préparation sous Foundry 14.368 et CSB 6.1.2 après F5. Seul le filtre des ressources est adapté. La révision, les objets, les PV et les porteurs absents sont conservés. [Filtre sur les deux fiches restaurées](transmissions/2026-12-29-H0D-01B-BAC-06T-filtre-restauration.md).
+
+### BAC-06T · 2 janvier 2027 · Simulation des révisions historiques
+
+Sous Foundry 14.368 et CSB 6.1.2, 18 cas atteignent le bilan attendu avec les formules ciblées seules et huit avec des valeurs par défaut pour les entrées absentes. Les 26 bilans finaux sont stables en mémoire. Quatre essais intermédiaires divergent. Persistance à contrôler. [Formules historiques et DEF](transmissions/2027-01-02-H0D-01B-BAC-06T-formules-historiques.md).
