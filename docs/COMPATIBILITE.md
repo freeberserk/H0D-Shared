@@ -150,3 +150,7 @@ Foundry 14.368, CSB 6.1.2 et Template Manager 1.7.47. Les deux lectures du fichi
 ### BAC-06T · 2 janvier 2027 · Modèle Créature enregistré dans la restauration
 
 Foundry 14.368, CSB 6.1.2 et Template Manager 1.7.47. La mise à jour ciblée du corps du modèle Créature et de sa révision passe les huit contrôles immédiats puis les huit contrôles après F5. Les 26 bilans restent identiques. [Modèle Créature #46 enregistré dans la restauration](transmissions/2027-01-02-H0D-01B-BAC-06T-modele-monde-pr46.md).
+
+### BAC-06T · 2 janvier 2027 · Comparaison des mondes locaux
+
+Les trois mondes utilisent Foundry 14.368 et CSB 6.1.2 avec les mêmes sept modules H0D actifs et les mêmes versions déclarées. Les révisions enregistrées du modèle Créature diffèrent entre H0D Test (3034657910), PNJ v1.29 (3034657912) et le pilote (3034657913). La restauration est le seul monde vérifié à la révision 3034657918. [Inventaires des trois mondes H0D](transmissions/2027-01-02-H0D-01B-BAC-06T-inventaires-locaux.md).

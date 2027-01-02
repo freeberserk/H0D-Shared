@@ -40,7 +40,9 @@
 
 **2 janvier 2027 · [Modèle Créature #46 enregistré dans la restauration](transmissions/2027-01-02-H0D-01B-BAC-06T-modele-monde-pr46.md)** — La révision 3034657918 persiste après F5. Les 26 bilans et les sources sont inchangés. Sur les 46 mêmes documents, aucune erreur `addScalar` ou `larger` observée. Le calcul de charge de l’objet indépendant reste à traiter.
 
-**Reprise immédiate** — Comparer en lecture seule les mondes locaux H0D pour cibler les différences de modèles, de données et de références. Tester les cas spécifiques sans rejouer les écritures de la restauration. Après validation locale, transférer les données du pilote dans H0D Test et en vérifier la reprise avant le [nettoyage](DECISIONS.md). BAC à sable reste exclu.
+**2 janvier 2027 · [Inventaires des trois mondes H0D](transmissions/2027-01-02-H0D-01B-BAC-06T-inventaires-locaux.md)** — Les 69 identifiants de documents inventoriés dans H0D Test sont présents dans le pilote. 65 empreintes identiques et quatre écarts, dont une scène avec quatre jetons non liés supplémentaires dans H0D Test. Le pilote contient aussi 14 documents absents de la cible.
+
+**Reprise immédiate** — Préserver la scène de H0D Test. Comparer les fiches et les jetons divergents, vérifier le compendium local et tester le modèle #46 sur copies temporaires avant toute écriture. Aucun transfert ou nettoyage à ce stade. Appliquer ensuite la [décision de consolidation](DECISIONS.md) après validation locale. BAC à sable reste exclu.
 
 **Forge Test en attente.** Terminer les contrôles locaux, qualifier les limites de la protection des PV et les autres anomalies, vérifier la restauration et faire valider les versions candidates avant tout déploiement. La campagne vient après le test hébergé. Aucun changement de feuille de route.
 

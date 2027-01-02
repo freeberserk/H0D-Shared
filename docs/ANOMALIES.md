@@ -188,3 +188,7 @@ Le changement du fichier du module laisse le modèle du monde inchangé, conform
 ### BAC-06T · 2 janvier 2027 · Écart du modèle résolu dans la restauration
 
 La révision et le bloc `system` du modèle Créature de la restauration correspondent au fichier #46 après F5. Les erreurs `addScalar` et `larger` ne réapparaissent pas. L’avertissement de charge d’objet demeure. Les autres mondes n’ont pas été contrôlés dans cet essai. [Modèle Créature #46 enregistré dans la restauration](transmissions/2027-01-02-H0D-01B-BAC-06T-modele-monde-pr46.md).
+
+### BAC-06T · 2 janvier 2027 · Risque de perte lors de la reprise du pilote
+
+Le pilote et H0D Test partagent quatre documents ayant des empreintes différentes. Une scène de H0D Test contient six jetons contre deux dans le pilote. Quatre jetons non liés seraient perdus si la scène était remplacée. Les modèles et les données de deux fiches nécessitent un traitement distinct. Aucun écrasement effectué. [Inventaires des trois mondes H0D](transmissions/2027-01-02-H0D-01B-BAC-06T-inventaires-locaux.md).
