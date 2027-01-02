@@ -164,3 +164,7 @@ Le générateur du Conseil associe les six pièces correctement. Le DD effectif 
 ### BAC-06T · 2 janvier 2027 · Affichage de DEF sur quatre fiches historiques · Ouvert
 
 Sur quatre fiches, `H0D_Creature_DEF_Armure_Aff` rejoint la liste des calculs manquants à la seconde préparation avec les seules formules ajustées. Aucun écart numérique de DEF totale observé entre les deux passages. Avec les entrées absentes complétées en mémoire, les deux bilans concordent et aucun calcul ne manque. Vérifier le chargement réel sur quatre témoins. [Formules historiques et DEF](transmissions/2027-01-02-H0D-01B-BAC-06T-formules-historiques.md).
+
+### BAC-06T · 2 janvier 2027 · DEF stable sur les quatre copies après F5
+
+Les quatre témoins complétés terminent leurs calculs sans valeur manquante. Les fiches historiques demeurent inchangées. Le journal de démarrage conserve 190 erreurs `addScalar`, cinq `larger` et dix avertissements de calcul incomplet, dont un sur un objet du monde. Vérification du traitement des fiches historiques encore ouverte. [Persistance de la DEF](transmissions/2027-01-02-H0D-01B-BAC-06T-def-f5.md).

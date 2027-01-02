@@ -126,3 +126,7 @@ Sous Foundry 14.368 et CSB 6.1.2, 28 simulations conformes sur les 26 cas du pil
 ### BAC-06T · 2 janvier 2027 · Simulation des révisions historiques
 
 Sous Foundry 14.368 et CSB 6.1.2, 18 cas atteignent le bilan attendu avec les formules ciblées seules et huit avec des valeurs par défaut pour les entrées absentes. Les 26 bilans finaux sont stables en mémoire. Quatre essais intermédiaires divergent. Persistance à contrôler. [Formules historiques et DEF](transmissions/2027-01-02-H0D-01B-BAC-06T-formules-historiques.md).
+
+### BAC-06T · 2 janvier 2027 · Persistance des quatre témoins de DEF
+
+Sous Foundry 14.368 et CSB 6.1.2, les sept expressions ajustées par fiche et les entrées manquantes complétées sur quatre copies ont donné des bilans strictement identiques avant et après F5. Les 19 équipements concernés sont conformes. [Persistance de la DEF](transmissions/2027-01-02-H0D-01B-BAC-06T-def-f5.md).

@@ -43,6 +43,7 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 | 2026-12-29 H0D-01B | [BAC-06T, ouverture de la restauration](2026-12-29-H0D-01B-BAC-06T-restauration.md) | 12/12 sur la copie restaurée. Les deux échecs historiques de stockage sont reproduits. |
 | 2026-12-29 H0D-01B | [BAC-06T, filtre sur restauration](2026-12-29-H0D-01B-BAC-06T-filtre-restauration.md) | Deux échecs de préparation corrigés dans la copie. Erreurs de formules restantes. Ménage décidé pour la fin des tests locaux. |
 | 2027-01-02 H0D-01B | [BAC-06T, formules historiques](2027-01-02-H0D-01B-BAC-06T-formules-historiques.md) | 22/26 sur tous les critères, 26 bilans finaux conformes en mémoire. Persistance de quatre cas à tester. |
+| 2027-01-02 H0D-01B | [BAC-06T, persistance de la DEF](2027-01-02-H0D-01B-BAC-06T-def-f5.md) | Quatre témoins stables après F5. Erreurs au démarrage toujours présentes sur les fiches historiques. |
 
 ## Format pour les prochains bilans
 

@@ -28,7 +28,9 @@
 
 **Filtre #46 sur la restauration après F5.** [Filtre sur les deux fiches restaurées](transmissions/2026-12-29-H0D-01B-BAC-06T-filtre-restauration.md). Les deux échecs de préparation disparaissent. Il reste 190 messages addScalar et cinq messages larger.
 
-**Reprise immédiate au 2 janvier 2027** — [Formules historiques et DEF](transmissions/2027-01-02-H0D-01B-BAC-06T-formules-historiques.md). Dans la restauration locale, 22 cas sur 26 satisfont tous les critères et les 26 bilans finaux concordent en mémoire. Contrôler après F5 les quatre fiches sensibles sur des copies techniques. BAC-06T reste ouvert. Après validation locale, transférer les données du pilote dans H0D Test et en vérifier la reprise avant le [nettoyage](DECISIONS.md).
+**2 janvier 2027 · [Persistance de la DEF](transmissions/2027-01-02-H0D-01B-BAC-06T-def-f5.md)** — Les quatre copies ciblées passent les 20 contrôles après F5 avec les mêmes bilans qu’avant. Les 26 sources contrôlées restent intactes. Le chargement comporte toujours 190 erreurs `addScalar` et cinq `larger` pendant les préparations historiques.
+
+**Reprise immédiate** — Tester les corrections ciblées sur les 25 fiches de la restauration isolée. Contrôler séparément le jeton non lié sans modifier sa liaison ni ses données propres. Comparer les journaux après F5. BAC-06T reste ouvert. Après validation locale, transférer les données du pilote dans H0D Test et en vérifier la reprise avant le [nettoyage](DECISIONS.md).
 
 **Forge Test en attente.** Terminer les contrôles locaux, qualifier les limites de la protection des PV et les autres anomalies, vérifier la restauration et faire valider les versions candidates avant tout déploiement. La campagne vient après le test hébergé. Aucun changement de feuille de route.
 
