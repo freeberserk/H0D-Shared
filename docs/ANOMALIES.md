@@ -172,3 +172,7 @@ Les quatre témoins complétés terminent leurs calculs sans valeur manquante. L
 ### BAC-06T · 2 janvier 2027 · Calculs historiques et charge d’un objet du monde
 
 Après F5, aucun résultat manquant dans les 26 bilans ciblés. Il reste à compter les erreurs transitoires au démarrage. Sur un objet indépendant contrôlé en lecture seule, `H0D_Objet_Charge_Totale` reste absent. La donnée unitaire ne figure pas dans l’entrée correspondante du Catalogue. Ne pas déduire une charge métier du défaut du modèle. [Essai intégré sur la restauration](transmissions/2027-01-02-H0D-01B-BAC-06T-restauration-lot.md).
+
+### BAC-06T · 2 janvier 2027 · Erreurs de calcul absentes au rechargement local
+
+Sur la restauration corrigée, les deux erreurs ciblées ne se reproduisent plus après F5. Les neuf avertissements de calcul incomplet liés aux acteurs ont disparu. L’avertissement de charge d’objet demeure. Les messages Foundry relatifs aux anciens accès à CanvasLayer et KeyboardManager et à la largeur de fenêtre sont distincts. Aucune clôture générale de BAC-06T. [Journal de chargement après correction](transmissions/2027-01-02-H0D-01B-BAC-06T-chargement-lot.md).

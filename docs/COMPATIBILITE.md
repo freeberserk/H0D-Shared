@@ -134,3 +134,7 @@ Sous Foundry 14.368 et CSB 6.1.2, les sept expressions ajustées par fiche et le
 ### BAC-06T · 2 janvier 2027 · Essai intégré sur la restauration
 
 Foundry 14.368 et CSB 6.1.2. Les 25 fiches des trois révisions historiques passent les contrôles de stockage avant et après F5. Les 25 bilans et celui du jeton non lié correspondent aux références après F5. La persistance des corrections ciblées est établie sur cette restauration. Le journal de démarrage reste à vérifier. [Essai intégré sur la restauration](transmissions/2027-01-02-H0D-01B-BAC-06T-restauration-lot.md).
+
+### BAC-06T · 2 janvier 2027 · Journal de la restauration après F5
+
+Foundry 14.368 et CSB 6.1.2. Les mêmes 46 préparations se terminent avant et après correction. Aucun `addScalar` ni `larger` observé au dernier rechargement. TM affiche 1.7.47 sur les six branches #41 à #46. Cette version ne suffit pas pour identifier le fichier de modèle servi. [Journal de chargement après correction](transmissions/2027-01-02-H0D-01B-BAC-06T-chargement-lot.md).
