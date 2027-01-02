@@ -46,6 +46,7 @@ Journal chronologique append-only : conserver les versions successives et leurs 
 | 2027-01-02 H0D-01B | [BAC-06T, persistance de la DEF](2027-01-02-H0D-01B-BAC-06T-def-f5.md) | Quatre témoins stables après F5. Erreurs au démarrage toujours présentes sur les fiches historiques. |
 | 2027-01-02 H0D-01B | [BAC-06T, essai intégré sur la restauration](2027-01-02-H0D-01B-BAC-06T-restauration-lot.md) | 25 fiches et un jeton conformes après F5. Journal à vérifier. Une charge d’objet reste à arbitrer. |
 | 2027-01-02 H0D-01B | [BAC-06T, journal après correction du lot](2027-01-02-H0D-01B-BAC-06T-chargement-lot.md) | 46 mêmes documents. Les erreurs addScalar et larger passent de 195 à zéro au chargement. Charge d’un objet encore absente. |
+| 2027-01-02 H0D-01B | [BAC-06T, relecture et modèle complet #46](2027-01-02-H0D-01B-BAC-06T-redemarrage-pr46.md) | 26 bilans stables et 52 préparations temporaires conformes avec #46. Fichier servi identifié comme #41. |
 
 ## Format pour les prochains bilans
 

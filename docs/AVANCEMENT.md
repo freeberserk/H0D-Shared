@@ -34,7 +34,9 @@
 
 **2 janvier 2027 · [Journal de chargement après correction](transmissions/2027-01-02-H0D-01B-BAC-06T-chargement-lot.md)** — Sur les 46 mêmes documents au chargement local, les occurrences de `addScalar` passent de 190 à zéro et celles de `larger` de cinq à zéro. Un seul avertissement de calcul incomplet demeure, sur un objet du monde.
 
-**Reprise immédiate** — Vérifier les 26 bilans après arrêt et relance du serveur local, puis comparer le modèle complet de TM #46 sur des copies en mémoire. Identifier le fichier de modèle servi, car #41 à #46 partagent le même numéro de version. Ne pas rejouer le lot d’écriture. BAC-06T reste ouvert. Après validation locale, transférer les données du pilote dans H0D Test et en vérifier la reprise avant le [nettoyage](DECISIONS.md).
+**2 janvier 2027 · [Relecture et modèle complet #46](transmissions/2027-01-02-H0D-01B-BAC-06T-redemarrage-pr46.md)** — Les 26 bilans relus concordent avec le relevé après F5. Le modèle complet de TM #46 passe les 52 préparations en mémoire. Le fichier v1.29 servi par le module local correspond à #41. Le journal fourni couvre le script et ses simulations.
+
+**Reprise immédiate** — Tester le fichier v1.29 de #46 servi par le module local avec sauvegarde et retour possible. Distinguer le fichier du module du modèle stocké dans la restauration. Contrôler le chargement, sans mise à jour générale des modèles ni synchronisation. BAC-06T reste ouvert. Après validation locale, transférer les données du pilote dans H0D Test et en vérifier la reprise avant le [nettoyage](DECISIONS.md).
 
 **Forge Test en attente.** Terminer les contrôles locaux, qualifier les limites de la protection des PV et les autres anomalies, vérifier la restauration et faire valider les versions candidates avant tout déploiement. La campagne vient après le test hébergé. Aucun changement de feuille de route.
 
@@ -56,7 +58,7 @@
 |---|---|
 | H0D-00 | Audit réalisé selon les sources ; rapport original incomplet ici ; 20 anomalies non closes |
 | H0D-01A | Architecture et D01–D06 validés selon prompt H0D-01B V1 ; formulation originale détaillée à rapprocher |
-| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies et à la création de Nerys avec #28. Correction ciblée des erreurs de préparation sur copies. Comparaison de #44 sur 26 cas, huit scénarios ciblés de #45 et 28 simulations conformes sur copies complétées. Persistance après F5 et redémarrage confirmée sur un témoin #45. Persistance après F5 confirmée sur une copie #46. Restauration locale vérifiée. Le filtre #46 corrige les deux échecs de préparation dans la copie restaurée. Après correction ciblée, les 26 bilans concordent et le journal après F5 ne montre plus d’erreur addScalar ou larger. PR fonctionnelles en brouillon. |
+| H0D-01B | En cours. Tests locaux ciblés du pilote, des protections P0 et de la stabilisation CSB. Persistance du Conseil vérifiée sur trois témoins. Génération de Tarek vérifiée partiellement. DD validé sur copies et à la création de Nerys avec #28. Correction ciblée des erreurs de préparation sur copies. Comparaison de #44 sur 26 cas, huit scénarios ciblés de #45 et 28 simulations conformes sur copies complétées. Persistance après F5 et redémarrage confirmée sur un témoin #45. Persistance après F5 confirmée sur une copie #46. Restauration locale vérifiée. Le filtre #46 corrige les deux échecs de préparation dans la copie restaurée. Après correction ciblée, les 26 bilans concordent et le journal après F5 ne montre plus d’erreur addScalar ou larger. Le modèle complet de #46 passe 26 comparaisons temporaires. Fichier servi identifié comme #41. PR fonctionnelles en brouillon. |
 | H0D-02 | Non lancé |
 | H0D-03 | Non lancé comme chantier V2 ; défauts CSB historiques diagnostiqués dans la recette 01B |
 | H0D-04 | Non lancé |

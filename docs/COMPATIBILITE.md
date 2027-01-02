@@ -138,3 +138,7 @@ Foundry 14.368 et CSB 6.1.2. Les 25 fiches des trois révisions historiques pass
 ### BAC-06T · 2 janvier 2027 · Journal de la restauration après F5
 
 Foundry 14.368 et CSB 6.1.2. Les mêmes 46 préparations se terminent avant et après correction. Aucun `addScalar` ni `larger` observé au dernier rechargement. TM affiche 1.7.47 sur les six branches #41 à #46. Cette version ne suffit pas pour identifier le fichier de modèle servi. [Journal de chargement après correction](transmissions/2027-01-02-H0D-01B-BAC-06T-chargement-lot.md).
+
+### BAC-06T · 2 janvier 2027 · Modèle complet de TM #46 en mémoire
+
+Foundry 14.368 et CSB 6.1.2, restauration locale. Les 26 bilans relus concordent avec ceux du F5. La version complète de #46 passe les 52 préparations temporaires avec les entrées complétées. Le fichier du module local est celui de #41. [Relecture et modèle complet #46](transmissions/2027-01-02-H0D-01B-BAC-06T-redemarrage-pr46.md).

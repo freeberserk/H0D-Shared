@@ -176,3 +176,7 @@ Après F5, aucun résultat manquant dans les 26 bilans ciblés. Il reste à comp
 ### BAC-06T · 2 janvier 2027 · Erreurs de calcul absentes au rechargement local
 
 Sur la restauration corrigée, les deux erreurs ciblées ne se reproduisent plus après F5. Les neuf avertissements de calcul incomplet liés aux acteurs ont disparu. L’avertissement de charge d’objet demeure. Les messages Foundry relatifs aux anciens accès à CanvasLayer et KeyboardManager et à la largeur de fenêtre sont distincts. Aucune clôture générale de BAC-06T. [Journal de chargement après correction](transmissions/2027-01-02-H0D-01B-BAC-06T-chargement-lot.md).
+
+### BAC-06T · 2 janvier 2027 · Périmètre du contrôle de redémarrage
+
+Les 52 préparations observées sur copies avec le modèle complet de #46 ne signalent aucune erreur de calcul. Le journal commence au lancement du script. Le nombre d’erreurs au démarrage complet du serveur reste indéterminé pour cet essai. La charge totale de l’objet indépendant reste manquante. [Relecture et modèle complet #46](transmissions/2027-01-02-H0D-01B-BAC-06T-redemarrage-pr46.md).
