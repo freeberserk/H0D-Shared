@@ -180,3 +180,7 @@ Sur la restauration corrigée, les deux erreurs ciblées ne se reproduisent plus
 ### BAC-06T · 2 janvier 2027 · Périmètre du contrôle de redémarrage
 
 Les 52 préparations observées sur copies avec le modèle complet de #46 ne signalent aucune erreur de calcul. Le journal commence au lancement du script. Le nombre d’erreurs au démarrage complet du serveur reste indéterminé pour cet essai. La charge totale de l’objet indépendant reste manquante. [Relecture et modèle complet #46](transmissions/2027-01-02-H0D-01B-BAC-06T-redemarrage-pr46.md).
+
+### BAC-06T · 2 janvier 2027 · Écart entre le fichier servi et le modèle enregistré
+
+Le changement du fichier du module laisse le modèle du monde inchangé, conformément à l’absence de synchronisation automatique. Huit expressions connues et la révision diffèrent. Aucune autre différence dans les données système comparées. Le contrôle distinct de charge d’objet reste ouvert. [Fichier #46 servi et modèle du monde](transmissions/2027-01-02-H0D-01B-BAC-06T-service-pr46.md).
